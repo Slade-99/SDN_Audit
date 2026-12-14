@@ -1,0 +1,113 @@
+{
+ "dataset": "aseados",
+ "protocol": "P4",
+ "model": "lr",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "C": 1.0
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 229679,
+ "split": {
+  "protocol": "P4",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 229679,
+  "n_val": 25519,
+  "n_test": 127600,
+  "val_carved_from_train": true,
+  "per_class": {
+   "Benign": {
+    "train": 151760,
+    "val": 16948,
+    "test": 22118,
+    "test_clusters": 1167,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 18507,
+    "val": 2035,
+    "test": 105482,
+    "test_clusters": 14471,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 44954,
+    "val": 4942,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 7827,
+    "val": 856,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 6631,
+    "val": 738,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 15493
+ },
+ "metrics": {
+  "n_test": 127600,
+  "seen_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.6264164275764933,
+  "macro_f1_supported": 0.6264164275764933,
+  "accuracy_seen": 0.612782131661442,
+  "balanced_accuracy_seen": 0.7431402318892253,
+  "per_class": {
+   "Benign": {
+    "support": 22118,
+    "f1": 0.5489297843772214,
+    "precision": 0.3872010102510771,
+    "recall": 0.9426711275883896,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 105482,
+    "f1": 0.7039030707757652,
+    "precision": 0.9982590832332306,
+    "recall": 0.5436093361900609,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.687169374869646,
+   "false_alarm_rate": 0.05732887241161045
+  }
+ },
+ "fit": {
+  "hp": {
+   "C": 1.0
+  },
+  "fit_s": 28.7,
+  "total_s": 28.7
+ },
+ "pred_file": "closed/aseados/P4/lr_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P4|lr|s0",
+  "runtime_s": 29.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

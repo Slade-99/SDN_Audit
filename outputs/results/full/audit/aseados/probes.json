@@ -1,0 +1,1030 @@
+{
+ "dataset": "aseados",
+ "model": "decision tree, max_depth=12, one column",
+ "splits": {
+  "P1_random_raw": {
+   "n_train": 274184,
+   "n_test": 137093,
+   "columns": {
+    "id:Flow ID": {
+     "kind": "identifier",
+     "accuracy": 0.9796780287833806,
+     "macro_f1_seen": 0.9475630840041381,
+     "macro_f1_supported": 0.9475630840041381
+    },
+    "id:Src IP": {
+     "kind": "identifier",
+     "accuracy": 0.9242266198857709,
+     "macro_f1_seen": 0.8377740989043871,
+     "macro_f1_supported": 0.8377740989043871
+    },
+    "id:Src Port": {
+     "kind": "identifier",
+     "accuracy": 0.5972587951244775,
+     "macro_f1_seen": 0.27836014997377256,
+     "macro_f1_supported": 0.27836014997377256
+    },
+    "id:Dst IP": {
+     "kind": "identifier",
+     "accuracy": 0.8850998956912461,
+     "macro_f1_seen": 0.716891981270065,
+     "macro_f1_supported": 0.716891981270065
+    },
+    "id:Dst Port": {
+     "kind": "identifier",
+     "accuracy": 0.8267891139591372,
+     "macro_f1_seen": 0.47984815049042806,
+     "macro_f1_supported": 0.47984815049042806
+    },
+    "id:Timestamp": {
+     "kind": "identifier",
+     "accuracy": 1.0,
+     "macro_f1_seen": 1.0,
+     "macro_f1_supported": 1.0
+    },
+    "Protocol": {
+     "kind": "behavioural",
+     "accuracy": 0.5912409823988096,
+     "macro_f1_seen": 0.2636079294879696,
+     "macro_f1_supported": 0.2636079294879696
+    },
+    "Flow Duration": {
+     "kind": "behavioural",
+     "accuracy": 0.6945722976373703,
+     "macro_f1_seen": 0.4166348465239995,
+     "macro_f1_supported": 0.4166348465239995
+    },
+    "Tot Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7544878294296572,
+     "macro_f1_seen": 0.324946815800805,
+     "macro_f1_supported": 0.324946815800805
+    },
+    "Tot Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7063380333058581,
+     "macro_f1_seen": 0.30354722050871935,
+     "macro_f1_supported": 0.30354722050871935
+    },
+    "TotLen Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.727287315909638,
+     "macro_f1_seen": 0.30567201350414497,
+     "macro_f1_supported": 0.30567201350414497
+    },
+    "TotLen Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.769273412938662,
+     "macro_f1_seen": 0.332914887196812,
+     "macro_f1_supported": 0.332914887196812
+    },
+    "Fwd Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7205400713384345,
+     "macro_f1_seen": 0.3007153824271445,
+     "macro_f1_supported": 0.3007153824271445
+    },
+    "Fwd Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.572414346465538,
+     "macro_f1_seen": 0.14820608531400842,
+     "macro_f1_supported": 0.14820608531400842
+    },
+    "Fwd Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7159446507115608,
+     "macro_f1_seen": 0.29998225644005616,
+     "macro_f1_supported": 0.29998225644005616
+    },
+    "Fwd Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7137782381303203,
+     "macro_f1_seen": 0.2972782828726471,
+     "macro_f1_supported": 0.2972782828726471
+    },
+    "Bwd Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7694265936262246,
+     "macro_f1_seen": 0.33298908978872027,
+     "macro_f1_supported": 0.33298908978872027
+    },
+    "Bwd Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5707074759469849,
+     "macro_f1_seen": 0.14560647558878867,
+     "macro_f1_supported": 0.14560647558878867
+    },
+    "Bwd Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7690910549772781,
+     "macro_f1_seen": 0.33283685068891755,
+     "macro_f1_supported": 0.33283685068891755
+    },
+    "Bwd Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7686825731437783,
+     "macro_f1_seen": 0.3326071978452248,
+     "macro_f1_supported": 0.3326071978452248
+    },
+    "Flow Byts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7518837577410955,
+     "macro_f1_seen": 0.324033769131067,
+     "macro_f1_supported": 0.324033769131067
+    },
+    "Flow Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7310293012772352,
+     "macro_f1_seen": 0.4455817337313289,
+     "macro_f1_supported": 0.4455817337313289
+    },
+    "Flow IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7373388867411174,
+     "macro_f1_seen": 0.4584359213918458,
+     "macro_f1_supported": 0.4584359213918458
+    },
+    "Flow IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.6939960464793972,
+     "macro_f1_seen": 0.30658486876944424,
+     "macro_f1_supported": 0.30658486876944424
+    },
+    "Flow IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6839955358771054,
+     "macro_f1_seen": 0.4195208543107417,
+     "macro_f1_supported": 0.4195208543107417
+    },
+    "Flow IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6937188623780937,
+     "macro_f1_seen": 0.43694475306419533,
+     "macro_f1_supported": 0.43694475306419533
+    },
+    "Fwd IAT Tot": {
+     "kind": "behavioural",
+     "accuracy": 0.7075415958509916,
+     "macro_f1_seen": 0.32654111375509065,
+     "macro_f1_supported": 0.32654111375509065
+    },
+    "Fwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.691362797517014,
+     "macro_f1_seen": 0.311843569368652,
+     "macro_f1_supported": 0.311843569368652
+    },
+    "Fwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.6528560903911943,
+     "macro_f1_seen": 0.258103718337313,
+     "macro_f1_supported": 0.258103718337313
+    },
+    "Fwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7092557606880001,
+     "macro_f1_seen": 0.32968736343521504,
+     "macro_f1_supported": 0.32968736343521504
+    },
+    "Fwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6467580401625174,
+     "macro_f1_seen": 0.294665465812772,
+     "macro_f1_supported": 0.294665465812772
+    },
+    "Bwd IAT Tot": {
+     "kind": "behavioural",
+     "accuracy": 0.7265068238349149,
+     "macro_f1_seen": 0.3114515907336209,
+     "macro_f1_supported": 0.3114515907336209
+    },
+    "Bwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7338303195640915,
+     "macro_f1_seen": 0.3152502230608712,
+     "macro_f1_supported": 0.3152502230608712
+    },
+    "Bwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.749265097415623,
+     "macro_f1_seen": 0.323405185518533,
+     "macro_f1_supported": 0.323405185518533
+    },
+    "Bwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7272289613619951,
+     "macro_f1_seen": 0.31194577433219683,
+     "macro_f1_supported": 0.31194577433219683
+    },
+    "Bwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6231828029148097,
+     "macro_f1_seen": 0.2502389144341143,
+     "macro_f1_supported": 0.2502389144341143
+    },
+    "Fwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Bwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.6619593998234775,
+     "macro_f1_seen": 0.26572887959388725,
+     "macro_f1_supported": 0.26572887959388725
+    },
+    "Fwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Bwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Fwd Header Len": {
+     "kind": "behavioural",
+     "accuracy": 0.7889316011758442,
+     "macro_f1_seen": 0.3448521088614389,
+     "macro_f1_supported": 0.3448521088614389
+    },
+    "Bwd Header Len": {
+     "kind": "behavioural",
+     "accuracy": 0.7948764707169585,
+     "macro_f1_seen": 0.4608701801873213,
+     "macro_f1_supported": 0.4608701801873213
+    },
+    "Fwd Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7250698430992101,
+     "macro_f1_seen": 0.44323836396852734,
+     "macro_f1_supported": 0.44323836396852734
+    },
+    "Bwd Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7589446580058792,
+     "macro_f1_seen": 0.46968067766704086,
+     "macro_f1_supported": 0.46968067766704086
+    },
+    "Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5705834725332438,
+     "macro_f1_seen": 0.14540722172488985,
+     "macro_f1_supported": 0.14540722172488985
+    },
+    "Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7849489032992203,
+     "macro_f1_seen": 0.3422384763960081,
+     "macro_f1_supported": 0.3422384763960081
+    },
+    "Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7823594202475692,
+     "macro_f1_seen": 0.3408462826297323,
+     "macro_f1_supported": 0.3408462826297323
+    },
+    "Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7814841020329265,
+     "macro_f1_seen": 0.34027794757074015,
+     "macro_f1_supported": 0.34027794757074015
+    },
+    "Pkt Len Var": {
+     "kind": "behavioural",
+     "accuracy": 0.7814841020329265,
+     "macro_f1_seen": 0.34027794757074015,
+     "macro_f1_supported": 0.34027794757074015
+    },
+    "FIN Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "SYN Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "RST Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "PSH Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.6619593998234775,
+     "macro_f1_seen": 0.26572887959388725,
+     "macro_f1_supported": 0.26572887959388725
+    },
+    "ACK Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "URG Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "CWE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "ECE Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Down/Up Ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.6604057099924868,
+     "macro_f1_seen": 0.2612473134322896,
+     "macro_f1_supported": 0.2612473134322896
+    },
+    "Pkt Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.7813163327084534,
+     "macro_f1_seen": 0.34030241093595887,
+     "macro_f1_supported": 0.34030241093595887
+    },
+    "Fwd Seg Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.7159446507115608,
+     "macro_f1_seen": 0.29998225644005616,
+     "macro_f1_supported": 0.29998225644005616
+    },
+    "Bwd Seg Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.7690910549772781,
+     "macro_f1_seen": 0.33283685068891755,
+     "macro_f1_supported": 0.33283685068891755
+    },
+    "Fwd Byts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Fwd Pkts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Fwd Blk Rate Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Bwd Byts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Bwd Pkts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Bwd Blk Rate Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Subflow Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7544878294296572,
+     "macro_f1_seen": 0.324946815800805,
+     "macro_f1_supported": 0.324946815800805
+    },
+    "Subflow Fwd Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.727287315909638,
+     "macro_f1_seen": 0.30567201350414497,
+     "macro_f1_supported": 0.30567201350414497
+    },
+    "Subflow Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7063380333058581,
+     "macro_f1_seen": 0.30354722050871935,
+     "macro_f1_supported": 0.30354722050871935
+    },
+    "Subflow Bwd Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.769273412938662,
+     "macro_f1_seen": 0.332914887196812,
+     "macro_f1_supported": 0.332914887196812
+    },
+    "Init Fwd Win Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Init Bwd Win Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.724267468069121,
+     "macro_f1_seen": 0.4227191944913084,
+     "macro_f1_supported": 0.4227191944913084
+    },
+    "Fwd Act Data Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7174181030395425,
+     "macro_f1_seen": 0.3007723745567488,
+     "macro_f1_supported": 0.3007723745567488
+    },
+    "Fwd Seg Size Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5705178236671457,
+     "macro_f1_seen": 0.14530693382008017,
+     "macro_f1_supported": 0.14530693382008017
+    },
+    "Active Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6528852676650158,
+     "macro_f1_seen": 0.2585549086079136,
+     "macro_f1_supported": 0.2585549086079136
+    },
+    "Active Std": {
+     "kind": "behavioural",
+     "accuracy": 0.5701968736551101,
+     "macro_f1_seen": 0.1466688452361436,
+     "macro_f1_supported": 0.1466688452361436
+    },
+    "Active Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6519370062658195,
+     "macro_f1_seen": 0.25852787409514144,
+     "macro_f1_supported": 0.25852787409514144
+    },
+    "Active Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6506240289438556,
+     "macro_f1_seen": 0.26012180761413617,
+     "macro_f1_supported": 0.26012180761413617
+    },
+    "Idle Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6420094388480813,
+     "macro_f1_seen": 0.3584026377308608,
+     "macro_f1_supported": 0.3584026377308608
+    },
+    "Idle Std": {
+     "kind": "behavioural",
+     "accuracy": 0.5853252901315166,
+     "macro_f1_seen": 0.17152162767599427,
+     "macro_f1_supported": 0.17152162767599427
+    },
+    "Idle Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6457878958079551,
+     "macro_f1_seen": 0.3653963074257528,
+     "macro_f1_supported": 0.3653963074257528
+    },
+    "Idle Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6541471847577922,
+     "macro_f1_seen": 0.36533845588316877,
+     "macro_f1_supported": 0.36533845588316877
+    }
+   },
+   "best_behavioural": {
+    "column": "Bwd Pkts/s",
+    "macro_f1_seen": 0.46968067766704086
+   }
+  },
+  "P3_time_dedup": {
+   "n_train": 255196,
+   "n_test": 127601,
+   "columns": {
+    "id:Flow ID": {
+     "kind": "identifier",
+     "accuracy": 0.440921309394127,
+     "macro_f1_seen": 0.3084446778966116,
+     "macro_f1_supported": 0.3084446778966116
+    },
+    "id:Src IP": {
+     "kind": "identifier",
+     "accuracy": 0.8426579728998989,
+     "macro_f1_seen": 0.6163539547028895,
+     "macro_f1_supported": 0.6163539547028895
+    },
+    "id:Src Port": {
+     "kind": "identifier",
+     "accuracy": 0.5432716044545105,
+     "macro_f1_seen": 0.1493847657247414,
+     "macro_f1_supported": 0.1493847657247414
+    },
+    "id:Dst IP": {
+     "kind": "identifier",
+     "accuracy": 0.8018589196009436,
+     "macro_f1_seen": 0.523896476660612,
+     "macro_f1_supported": 0.523896476660612
+    },
+    "id:Dst Port": {
+     "kind": "identifier",
+     "accuracy": 0.7979482919412857,
+     "macro_f1_seen": 0.35170187601944797,
+     "macro_f1_supported": 0.35170187601944797
+    },
+    "id:Timestamp": {
+     "kind": "identifier",
+     "accuracy": 0.44804507801662996,
+     "macro_f1_seen": 0.6827510135691919,
+     "macro_f1_supported": 0.6827510135691919
+    },
+    "Protocol": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Flow Duration": {
+     "kind": "behavioural",
+     "accuracy": 0.6608412159779312,
+     "macro_f1_seen": 0.3494264981780924,
+     "macro_f1_supported": 0.3494264981780924
+    },
+    "Tot Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7577056606139451,
+     "macro_f1_seen": 0.3303143489658041,
+     "macro_f1_supported": 0.3303143489658041
+    },
+    "Tot Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7097201432590654,
+     "macro_f1_seen": 0.3094448637887034,
+     "macro_f1_supported": 0.3094448637887034
+    },
+    "TotLen Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7060524604039153,
+     "macro_f1_seen": 0.2966600676006622,
+     "macro_f1_supported": 0.2966600676006622
+    },
+    "TotLen Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7998605026606375,
+     "macro_f1_seen": 0.35268171283110095,
+     "macro_f1_supported": 0.35268171283110095
+    },
+    "Fwd Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6982390420137773,
+     "macro_f1_seen": 0.29108902604134546,
+     "macro_f1_supported": 0.29108902604134546
+    },
+    "Fwd Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5485693685786162,
+     "macro_f1_seen": 0.1416970733657559,
+     "macro_f1_supported": 0.1416970733657559
+    },
+    "Fwd Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6903002327567965,
+     "macro_f1_seen": 0.28918320891410154,
+     "macro_f1_supported": 0.28918320891410154
+    },
+    "Fwd Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.6909271870910103,
+     "macro_f1_seen": 0.28949922536048883,
+     "macro_f1_supported": 0.28949922536048883
+    },
+    "Bwd Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7998761765189928,
+     "macro_f1_seen": 0.3526890683593834,
+     "macro_f1_supported": 0.3526890683593834
+    },
+    "Bwd Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5486085532245045,
+     "macro_f1_seen": 0.14170360923867936,
+     "macro_f1_supported": 0.14170360923867936
+    },
+    "Bwd Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7996097209269519,
+     "macro_f1_seen": 0.35255290077975043,
+     "macro_f1_supported": 0.35255290077975043
+    },
+    "Bwd Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7997194379354394,
+     "macro_f1_seen": 0.35260827285351415,
+     "macro_f1_supported": 0.35260827285351415
+    },
+    "Flow Byts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7631758371799594,
+     "macro_f1_seen": 0.3334459141082805,
+     "macro_f1_supported": 0.3334459141082805
+    },
+    "Flow Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.6926356376517425,
+     "macro_f1_seen": 0.3884597204118875,
+     "macro_f1_supported": 0.3884597204118875
+    },
+    "Flow IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6999004709994435,
+     "macro_f1_seen": 0.39241658559287285,
+     "macro_f1_supported": 0.39241658559287285
+    },
+    "Flow IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.6159356117898762,
+     "macro_f1_seen": 0.25700038532048386,
+     "macro_f1_supported": 0.25700038532048386
+    },
+    "Flow IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6547440850777031,
+     "macro_f1_seen": 0.3433869712553719,
+     "macro_f1_supported": 0.3433869712553719
+    },
+    "Flow IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6753081872399119,
+     "macro_f1_seen": 0.3865449364131478,
+     "macro_f1_supported": 0.3865449364131478
+    },
+    "Fwd IAT Tot": {
+     "kind": "behavioural",
+     "accuracy": 0.6635292826858724,
+     "macro_f1_seen": 0.2846258314273301,
+     "macro_f1_supported": 0.2846258314273301
+    },
+    "Fwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6129732525607167,
+     "macro_f1_seen": 0.23443505783635263,
+     "macro_f1_supported": 0.23443505783635263
+    },
+    "Fwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.593788449933778,
+     "macro_f1_seen": 0.2033155083612411,
+     "macro_f1_supported": 0.2033155083612411
+    },
+    "Fwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6484510309480334,
+     "macro_f1_seen": 0.26834310269947426,
+     "macro_f1_supported": 0.26834310269947426
+    },
+    "Fwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6088118431673732,
+     "macro_f1_seen": 0.26485033299696753,
+     "macro_f1_supported": 0.26485033299696753
+    },
+    "Bwd IAT Tot": {
+     "kind": "behavioural",
+     "accuracy": 0.7578545622683208,
+     "macro_f1_seen": 0.331083338812041,
+     "macro_f1_supported": 0.331083338812041
+    },
+    "Bwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7418515528875166,
+     "macro_f1_seen": 0.32307722076892703,
+     "macro_f1_supported": 0.32307722076892703
+    },
+    "Bwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7706052460403915,
+     "macro_f1_seen": 0.33770255957702383,
+     "macro_f1_supported": 0.33770255957702383
+    },
+    "Bwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.7631288156048934,
+     "macro_f1_seen": 0.3338359285229596,
+     "macro_f1_supported": 0.3338359285229596
+    },
+    "Bwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5734829664344323,
+     "macro_f1_seen": 0.2219397132026847,
+     "macro_f1_supported": 0.2219397132026847
+    },
+    "Fwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Bwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.7223611100226487,
+     "macro_f1_seen": 0.30935880880661415,
+     "macro_f1_supported": 0.30935880880661415
+    },
+    "Fwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Bwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Fwd Header Len": {
+     "kind": "behavioural",
+     "accuracy": 0.7886850416532786,
+     "macro_f1_seen": 0.3470108316969626,
+     "macro_f1_supported": 0.3470108316969626
+    },
+    "Bwd Header Len": {
+     "kind": "behavioural",
+     "accuracy": 0.6841952649273908,
+     "macro_f1_seen": 0.29804493229775736,
+     "macro_f1_supported": 0.29804493229775736
+    },
+    "Fwd Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.6805354190014185,
+     "macro_f1_seen": 0.37034861016518705,
+     "macro_f1_supported": 0.37034861016518705
+    },
+    "Bwd Pkts/s": {
+     "kind": "behavioural",
+     "accuracy": 0.7438578067570003,
+     "macro_f1_seen": 0.42378020666186034,
+     "macro_f1_supported": 0.42378020666186034
+    },
+    "Pkt Len Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5485693685786162,
+     "macro_f1_seen": 0.1416970733657559,
+     "macro_f1_supported": 0.1416970733657559
+    },
+    "Pkt Len Max": {
+     "kind": "behavioural",
+     "accuracy": 0.800158305969389,
+     "macro_f1_seen": 0.3528375697441379,
+     "macro_f1_supported": 0.3528375697441379
+    },
+    "Pkt Len Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.7905423938683867,
+     "macro_f1_seen": 0.34794506759373245,
+     "macro_f1_supported": 0.34794506759373245
+    },
+    "Pkt Len Std": {
+     "kind": "behavioural",
+     "accuracy": 0.7872038620386987,
+     "macro_f1_seen": 0.3462679077875498,
+     "macro_f1_supported": 0.3462679077875498
+    },
+    "Pkt Len Var": {
+     "kind": "behavioural",
+     "accuracy": 0.7872038620386987,
+     "macro_f1_seen": 0.3462679077875498,
+     "macro_f1_supported": 0.3462679077875498
+    },
+    "FIN Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "SYN Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "RST Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "PSH Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.7223611100226487,
+     "macro_f1_seen": 0.30935880880661415,
+     "macro_f1_supported": 0.30935880880661415
+    },
+    "ACK Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.6029654940008307,
+     "macro_f1_seen": 0.2568882117346219,
+     "macro_f1_supported": 0.2568882117346219
+    },
+    "URG Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "CWE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "ECE Flag Cnt": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Down/Up Ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.6760840432285014,
+     "macro_f1_seen": 0.2827605140246325,
+     "macro_f1_supported": 0.2827605140246325
+    },
+    "Pkt Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.7888261063784766,
+     "macro_f1_seen": 0.3470804553634192,
+     "macro_f1_supported": 0.3470804553634192
+    },
+    "Fwd Seg Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.6903002327567965,
+     "macro_f1_seen": 0.28918320891410154,
+     "macro_f1_supported": 0.28918320891410154
+    },
+    "Bwd Seg Size Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.7996097209269519,
+     "macro_f1_seen": 0.35255290077975043,
+     "macro_f1_supported": 0.35255290077975043
+    },
+    "Fwd Byts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Fwd Pkts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Fwd Blk Rate Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Bwd Byts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Bwd Pkts/b Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Bwd Blk Rate Avg": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Subflow Fwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7577056606139451,
+     "macro_f1_seen": 0.3303143489658041,
+     "macro_f1_supported": 0.3303143489658041
+    },
+    "Subflow Fwd Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.7060524604039153,
+     "macro_f1_seen": 0.2966600676006622,
+     "macro_f1_supported": 0.2966600676006622
+    },
+    "Subflow Bwd Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7097201432590654,
+     "macro_f1_seen": 0.3094448637887034,
+     "macro_f1_supported": 0.3094448637887034
+    },
+    "Subflow Bwd Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.7998605026606375,
+     "macro_f1_seen": 0.35268171283110095,
+     "macro_f1_supported": 0.35268171283110095
+    },
+    "Init Fwd Win Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Init Bwd Win Byts": {
+     "kind": "behavioural",
+     "accuracy": 0.7268751812289872,
+     "macro_f1_seen": 0.31734128884968843,
+     "macro_f1_supported": 0.31734128884968843
+    },
+    "Fwd Act Data Pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.6973534690167005,
+     "macro_f1_seen": 0.2925275945222753,
+     "macro_f1_supported": 0.2925275945222753
+    },
+    "Fwd Seg Size Min": {
+     "kind": "behavioural",
+     "accuracy": 0.5486477378703929,
+     "macro_f1_seen": 0.14171014478085514,
+     "macro_f1_supported": 0.14171014478085514
+    },
+    "Active Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6399479627902602,
+     "macro_f1_seen": 0.24867449016623916,
+     "macro_f1_supported": 0.24867449016623916
+    },
+    "Active Std": {
+     "kind": "behavioural",
+     "accuracy": 0.5486947594454589,
+     "macro_f1_seen": 0.14297787090934153,
+     "macro_f1_supported": 0.14297787090934153
+    },
+    "Active Max": {
+     "kind": "behavioural",
+     "accuracy": 0.6398382457817728,
+     "macro_f1_seen": 0.2477315822971773,
+     "macro_f1_supported": 0.2477315822971773
+    },
+    "Active Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6388507927053864,
+     "macro_f1_seen": 0.24856892643421497,
+     "macro_f1_supported": 0.24856892643421497
+    },
+    "Idle Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6012727172984538,
+     "macro_f1_seen": 0.2542332205619153,
+     "macro_f1_supported": 0.2542332205619153
+    },
+    "Idle Std": {
+     "kind": "behavioural",
+     "accuracy": 0.548835824170657,
+     "macro_f1_seen": 0.142862859359781,
+     "macro_f1_supported": 0.142862859359781
+    },
+    "Idle Max": {
+     "kind": "behavioural",
+     "accuracy": 0.609438797501587,
+     "macro_f1_seen": 0.26708143017257197,
+     "macro_f1_supported": 0.26708143017257197
+    },
+    "Idle Min": {
+     "kind": "behavioural",
+     "accuracy": 0.6047758246408728,
+     "macro_f1_seen": 0.2595206182715624,
+     "macro_f1_supported": 0.2595206182715624
+    }
+   },
+   "best_behavioural": {
+    "column": "Bwd Pkts/s",
+    "macro_f1_seen": 0.42378020666186034
+   }
+  }
+ },
+ "unit": {
+  "stage": "audit",
+  "dataset": "aseados",
+  "key": "probes",
+  "runtime_s": 20.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

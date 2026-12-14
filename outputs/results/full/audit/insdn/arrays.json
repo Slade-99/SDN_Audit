@@ -1,0 +1,21 @@
+{
+ "dataset": "insdn",
+ "p1_rows": 343889,
+ "kept_rows": 184527,
+ "identifiers": [
+  "id:Flow ID",
+  "id:Src IP",
+  "id:Dst IP",
+  "id:Src Port",
+  "id:Dst Port",
+  "id:Timestamp"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "insdn",
+  "key": "arrays",
+  "runtime_s": 3.0,
+  "quick": false,
+  "device": "cuda"
+ }
+}

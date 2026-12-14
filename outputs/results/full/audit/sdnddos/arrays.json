@@ -1,0 +1,19 @@
+{
+ "dataset": "sdnddos",
+ "p1_rows": 1048575,
+ "kept_rows": 1048575,
+ "identifiers": [
+  "id:switch",
+  "id:host",
+  "id:src_ip",
+  "id:dst_ip"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnddos",
+  "key": "arrays",
+  "runtime_s": 4.4,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

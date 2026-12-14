@@ -1,0 +1,72 @@
+{
+ "dataset": "sdnflow",
+ "model": "lr",
+ "protocol": "P5",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.9717848809104246,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 0.5,
+    "total_s": 0.5
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.9723553542480422,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 1.0,
+    "total_s": 1.0
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.9727649368974498,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 1.6,
+    "total_s": 1.6
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.9728222685803487,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 1.7,
+    "total_s": 1.7
+   }
+  }
+ ],
+ "best": {
+  "C": 10.0
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "sdnflow",
+  "key": "lr",
+  "runtime_s": 6.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

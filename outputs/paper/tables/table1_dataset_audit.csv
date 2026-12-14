@@ -1,0 +1,6 @@
+Dataset,Flows (raw),Kept after dedup,Duplicate share (%),Conflicting rows,Features,Classes,Best identifier (alone),Best flow feature (alone),RF raw + identifiers,"RF raw, no identifiers",RF dedup random,RF strict
+InSDN,"343,889","184,527",46.3,211,65,8,Timestamp 1.00,Init Bwd Win Byts 0.66,0.965 ± 0.063,0.903 ± 0.042,0.911 ± 0.051,0.680 ± 0.005 (Time-ordered)
+LAN-SDN-NIDS,"1,125,059","1,103,558",1.9,199,73,6,topology 0.16,fw_bytes 0.58,0.960 ± 0.001,0.951 ± 0.001,0.952 ± 0.001,0.912 ± 0.024 (Leave-one-topology-out)
+ASEADOS-SDN-IoT,"457,044","425,331",6.1,"3,730",63,5,Timestamp 1.00,Bwd Pkts/s 0.47,1.000 ± 0.000,0.685 ± 0.003,0.683 ± 0.002,0.602 ± 0.001 (Time-ordered)
+SDN-DDoS Traffic,"1,048,575","1,048,575",0.0,0,23,2,dst_ip 0.50,packet_per_massg 0.50,0.501 ± 0.000,0.499 ± 0.001,0.500 ± 0.001,0.500 ± 0.001 (Held-out switches)
+SDNFlow,"662,828","642,171",3.1,14,32,2,ipv4_src 1.00,tot_len_pkts 0.71,1.000 ± 0.000,0.999 ± 0.000,0.999 ± 0.000,0.996 ± 0.002 (Host-pair disjoint)

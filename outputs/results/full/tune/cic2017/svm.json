@@ -1,0 +1,72 @@
+{
+ "dataset": "cic2017",
+ "model": "svm",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.8068005803134852,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 105.6,
+    "total_s": 105.6
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.834720381237985,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 142.7,
+    "total_s": 142.7
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.8394003864761359,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 272.4,
+    "total_s": 272.5
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.8440791949350327,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 1003.8,
+    "total_s": 1003.9
+   }
+  }
+ ],
+ "best": {
+  "C": 10.0
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "cic2017",
+  "key": "svm",
+  "runtime_s": 1524.8,
+  "quick": false,
+  "device": "cuda"
+ }
+}

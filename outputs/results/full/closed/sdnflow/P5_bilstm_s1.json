@@ -1,0 +1,110 @@
+{
+ "dataset": "sdnflow",
+ "protocol": "P5",
+ "model": "bilstm",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 388207,
+ "split": {
+  "protocol": "P5",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 388207,
+  "n_val": 99370,
+  "n_test": 154594,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 120925,
+    "val": 19986,
+    "test": 60389,
+    "test_clusters": 1101,
+    "in_train": true
+   },
+   "Attack": {
+    "train": 267282,
+    "val": 79384,
+    "test": 94205,
+    "test_clusters": 18158,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 19259
+ },
+ "metrics": {
+  "n_test": 154594,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9967976950890496,
+  "macro_f1_supported": 0.9967976950890496,
+  "accuracy_seen": 0.9969533099602831,
+  "balanced_accuracy_seen": 0.9964093794499704,
+  "per_class": {
+   "Benign": {
+    "support": 60389,
+    "f1": 0.9960917728083641,
+    "precision": 0.9982702990386855,
+    "recall": 0.993922734272798,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 94205,
+    "f1": 0.9975036173697349,
+    "precision": 0.9961150865901681,
+    "recall": 0.9988960246271429,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9988960246271429,
+   "false_alarm_rate": 0.006077265727201974
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 2
+  },
+  "epochs_run": 8,
+  "best_epoch": 4,
+  "val_macro_f1": 0.9981696914987235,
+  "val_curve": [
+   0.99248,
+   0.99291,
+   0.99393,
+   0.99817,
+   0.99534,
+   0.96831,
+   0.99545,
+   0.99705
+  ],
+  "train_s": 6.2,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 75202,
+  "total_s": 6.3
+ },
+ "pred_file": "closed/sdnflow/P5/bilstm_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnflow",
+  "key": "P5|bilstm|s1",
+  "runtime_s": 6.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

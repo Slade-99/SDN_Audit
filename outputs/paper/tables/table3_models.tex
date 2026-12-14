@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{All ten models under the random split and the dataset's strict split (macro-F1 over the classes scored, mean over runs). * differs from the random forest in every run family tested (paired cluster bootstrap, Holm-adjusted p < 0.05, seed 0).}
+\label{tab:table3_models}
+\footnotesize
+\begin{tabular}{lllllllllll}
+\hline
+Model & InSDN random & InSDN strict & LAN-SDN-NIDS random & LAN-SDN-NIDS strict & ASEADOS-SDN-IoT random & ASEADOS-SDN-IoT strict & SDN-DDoS Traffic random & SDN-DDoS Traffic strict & SDNFlow random & SDNFlow strict \\
+\hline
+Logistic regression & 0.901* & 0.653 & 0.863* & 0.884 & 0.582* & 0.578* & 0.500 & 0.500 & 0.970* & 0.961* \\
+Linear SVM & 0.962* & 0.716 & 0.893* & 0.887 & 0.601* & 0.597 & 0.500 & 0.500 & 0.970* & 0.961* \\
+kNN & 0.976 & 0.702 & 0.946* & 0.914 & 0.627* & 0.552* & 0.501 & 0.501 & 0.999* & 0.996 \\
+Random forest & 0.981 & 0.689 & 0.952 & 0.912 & 0.683 & 0.602 & 0.500 & 0.500 & 0.999 & 0.996 \\
+Hist. gradient boosting & 0.959* & 0.705 & 0.935* & 0.914 & 0.631* & 0.585* & 0.496* & 0.499 & 1.000 & 0.996 \\
+MLP & 0.966* & 0.717 & 0.936* & 0.910 & 0.627* & 0.598 & 0.500 & 0.499 & 0.999* & 0.997 \\
+1D-CNN & 0.948* & 0.701 & 0.928* & 0.916* & 0.622* & 0.600 & 0.498 & 0.493 & 0.999 & 0.998 \\
+CNN-BiLSTM & 0.962* & 0.703 & 0.925* & 0.911 & 0.636* & 0.596 & 0.366* & 0.468* & 0.999* & 0.997 \\
+Base hybrid & 0.943* & 0.747 & 0.932* & 0.911 & 0.616* & 0.586* & 0.340* & 0.360* & 0.999* & 0.995 \\
+Extended hybrid & 0.970* & 0.732 & 0.935* & 0.920 & 0.646* & 0.607 & 0.452* & 0.496 & 0.999* & 0.997 \\
+\hline
+\end{tabular}
+\end{table}

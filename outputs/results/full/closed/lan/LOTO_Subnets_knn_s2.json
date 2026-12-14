@@ -1,0 +1,155 @@
+{
+ "dataset": "lan",
+ "protocol": "LOTO:Subnets",
+ "model": "knn",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "k": 15
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 770179,
+ "split": {
+  "protocol": "LOTO:Subnets",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 770179,
+  "n_val": 110025,
+  "n_test": 223354,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 742749,
+    "val": 106040,
+    "test": 213812,
+    "test_clusters": 112,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 4526,
+    "val": 669,
+    "test": 1632,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 3135,
+    "val": 455,
+    "test": 1147,
+    "test_clusters": 29,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 5597,
+    "val": 802,
+    "test": 2004,
+    "test_clusters": 21,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 8693,
+    "val": 1259,
+    "test": 2746,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5479,
+    "val": 800,
+    "test": 2013,
+    "test_clusters": 16,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 112
+ },
+ "metrics": {
+  "n_test": 223354,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9349979357465651,
+  "macro_f1_supported": 0.9349979357465651,
+  "accuracy_seen": 0.992129086562139,
+  "balanced_accuracy_seen": 0.9151415655318443,
+  "per_class": {
+   "Normal": {
+    "support": 213812,
+    "f1": 0.9959161384872444,
+    "precision": 0.9938473433191743,
+    "recall": 0.9979935644397883,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 1632,
+    "f1": 0.9901112484548825,
+    "precision": 0.9987531172069826,
+    "recall": 0.9816176470588235,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 1147,
+    "f1": 0.9934526407682235,
+    "precision": 0.9947552447552448,
+    "recall": 0.992153443766347,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 2004,
+    "f1": 0.9970134395221503,
+    "precision": 0.9945382323733863,
+    "recall": 0.9995009980039921,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 2746,
+    "f1": 0.6550404083368779,
+    "precision": 0.787321063394683,
+    "recall": 0.5608157319737801,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 2013,
+    "f1": 0.9784537389100126,
+    "precision": 0.9989648033126294,
+    "recall": 0.9587680079483358,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.8615594215049256,
+   "false_alarm_rate": 0.002006435560211775
+  }
+ },
+ "fit": {
+  "hp": {
+   "k": 15
+  },
+  "total_s": 85.1
+ },
+ "pred_file": "closed/lan/LOTO_Subnets/knn_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "lan",
+  "key": "LOTO:Subnets|knn|s2",
+  "runtime_s": 86.8,
+  "quick": false,
+  "device": "cuda"
+ }
+}

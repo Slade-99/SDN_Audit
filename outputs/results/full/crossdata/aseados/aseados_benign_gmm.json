@@ -1,0 +1,14 @@
+{
+ "source": "aseados",
+ "target": "aseados",
+ "score": "negative log-likelihood of an 8-component GMM on source benign flows",
+ "auroc_attack_vs_benign": 0.6248905231408012,
+ "unit": {
+  "stage": "crossdata",
+  "dataset": "aseados",
+  "key": "aseados|benign_gmm",
+  "runtime_s": 1.2,
+  "quick": false,
+  "device": "cuda"
+ }
+}

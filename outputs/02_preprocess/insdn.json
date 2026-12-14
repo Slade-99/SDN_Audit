@@ -1,0 +1,465 @@
+{
+ "dataset": "InSDN",
+ "input": {
+  "files": [
+   {
+    "file": "Normal_data.csv",
+    "rows": 68424,
+    "cols": 84,
+    "encoding": "utf-8-sig"
+   },
+   {
+    "file": "OVS.csv",
+    "rows": 138722,
+    "cols": 84,
+    "encoding": "utf-8-sig"
+   },
+   {
+    "file": "metasploitable-2.csv",
+    "rows": 136743,
+    "cols": 84,
+    "encoding": "utf-8-sig"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 343889,
+  "rows_dropped_class": 0,
+  "dropped_class_labels": {},
+  "rows_nan_inf": 0,
+  "valid_rows": 343889,
+  "dedup_precision": "float32",
+  "conflicting_rows": 211,
+  "conflicting_vectors": 80,
+  "redundant_copies_removed": 159151,
+  "kept": 184527,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 207,
+    "conflicting_vectors": 79,
+    "kept": 184667
+   },
+   "float32": {
+    "conflicting_rows": 211,
+    "conflicting_vectors": 80,
+    "kept": 184527
+   }
+  },
+  "float32_extra_collisions": 140,
+  "duplicate_share": 0.46279758875683724,
+  "conflict_share": 0.0006135700763909284,
+  "legacy_v11_paper_share": 0.46341115883322814,
+  "legacy_v1_kit_share": 0.4630817218442844
+ },
+ "classes": [
+  "Normal",
+  "DoS",
+  "DDoS",
+  "Probe",
+  "BFA",
+  "Web-Attack",
+  "BOTNET",
+  "U2R"
+ ],
+ "time": {
+  "unparsed_valid_rows": 0,
+  "rows_per_format": {
+   "%d/%m/%Y %I:%M:%S %p": 85811,
+   "%d/%m/%Y %H:%M:%S": 0,
+   "%d/%m/%Y %H:%M": 258078
+  },
+  "unparsed_examples": []
+ },
+ "order_definition": "timestamp (s), then file, then row",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "reference_check": {
+  "precision": "float64",
+  "file_rows": {
+   "got": 343889,
+   "expected": 343889,
+   "status": "PASS"
+  },
+  "valid_rows": {
+   "got": 343889,
+   "expected": 343889,
+   "status": "PASS"
+  },
+  "conflicting_rows": {
+   "got": 207,
+   "expected": 207,
+   "status": "PASS"
+  },
+  "kept": {
+   "got": 184667,
+   "expected": 184667,
+   "status": "PASS"
+  }
+ },
+ "class_counts": {
+  "file": {
+   "DDoS": 121942,
+   "Probe": 98129,
+   "Normal": 68424,
+   "DoS": 53616,
+   "BFA": 1405,
+   "Web-Attack": 192,
+   "BOTNET": 164,
+   "U2R": 17
+  },
+  "valid": {
+   "DDoS": 121942,
+   "Probe": 98129,
+   "Normal": 68424,
+   "DoS": 53616,
+   "BFA": 1405,
+   "Web-Attack": 192,
+   "BOTNET": 164,
+   "U2R": 17
+  },
+  "conflicting": {
+   "Probe": 129,
+   "BFA": 79,
+   "Normal": 2,
+   "DoS": 1
+  },
+  "kept": {
+   "Probe": 67055,
+   "Normal": 63979,
+   "DoS": 50309,
+   "DDoS": 1520,
+   "BFA": 1300,
+   "Web-Attack": 183,
+   "BOTNET": 164,
+   "U2R": 17
+  },
+  "duplicate_share": {
+   "Normal": 0.06493335671694142,
+   "DoS": 0.06166069829901522,
+   "DDoS": 0.9875350576503583,
+   "Probe": 0.31535020228474764,
+   "BFA": 0.018505338078291814,
+   "Web-Attack": 0.046875,
+   "BOTNET": 0.0,
+   "U2R": 0.0
+  }
+ },
+ "duplicates_across_groups": {
+  "host_pair": {
+   "kept_vectors_with_copies_in_more_than_one": 7961,
+   "rows_behind_them": 143832,
+   "by_class": {
+    "Probe": 6467,
+    "Normal": 856,
+    "DDoS": 637,
+    "Web-Attack": 1,
+    "BFA": 0,
+    "BOTNET": 0,
+    "DoS": 0,
+    "U2R": 0
+   }
+  },
+  "capture_group": {
+   "kept_vectors_with_copies_in_more_than_one": 71,
+   "rows_behind_them": 65205,
+   "by_class": {
+    "DDoS": 69,
+    "Probe": 2,
+    "BFA": 0,
+    "BOTNET": 0,
+    "DoS": 0,
+    "Normal": 0,
+    "U2R": 0,
+    "Web-Attack": 0
+   }
+  },
+  "date": {
+   "kept_vectors_with_copies_in_more_than_one": 826,
+   "rows_behind_them": 69445,
+   "by_class": {
+    "Normal": 755,
+    "DDoS": 69,
+    "Probe": 2,
+    "BFA": 0,
+    "BOTNET": 0,
+    "DoS": 0,
+    "U2R": 0,
+    "Web-Attack": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 27640,
+  "kept_vectors_with_copies": 13796,
+  "by_class_mean": {
+   "BFA": 1.02,
+   "BOTNET": 1.0,
+   "DDoS": 80.225,
+   "DoS": 1.0657138881711026,
+   "Normal": 1.0694446615295643,
+   "Probe": 1.461486839161882,
+   "U2R": 1.0,
+   "Web-Attack": 1.0491803278688525
+  }
+ },
+ "groups_kept": {
+  "capture_group": {
+   "BFA": {
+    "META": 216,
+    "NORMAL": 0,
+    "OVS": 1084
+   },
+   "BOTNET": {
+    "META": 0,
+    "NORMAL": 0,
+    "OVS": 164
+   },
+   "DDoS": {
+    "META": 1495,
+    "NORMAL": 0,
+    "OVS": 25
+   },
+   "DoS": {
+    "META": 864,
+    "NORMAL": 0,
+    "OVS": 49445
+   },
+   "Normal": {
+    "META": 0,
+    "NORMAL": 63979,
+    "OVS": 0
+   },
+   "Probe": {
+    "META": 45513,
+    "NORMAL": 0,
+    "OVS": 21542
+   },
+   "U2R": {
+    "META": 17,
+    "NORMAL": 0,
+    "OVS": 0
+   },
+   "Web-Attack": {
+    "META": 0,
+    "NORMAL": 0,
+    "OVS": 183
+   }
+  },
+  "date": {
+   "BFA": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 0,
+    "2020-01-01": 0,
+    "2020-01-09": 0,
+    "2020-01-10": 216,
+    "2020-01-12": 1084,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "BOTNET": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 164,
+    "2020-01-01": 0,
+    "2020-01-09": 0,
+    "2020-01-10": 0,
+    "2020-01-12": 0,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "DDoS": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 2,
+    "2020-01-01": 0,
+    "2020-01-09": 0,
+    "2020-01-10": 1495,
+    "2020-01-12": 0,
+    "2020-02-04": 23,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "DoS": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 45347,
+    "2019-12-31": 0,
+    "2020-01-01": 4098,
+    "2020-01-09": 864,
+    "2020-01-10": 0,
+    "2020-01-12": 0,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "Normal": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 708,
+    "2020-01-01": 0,
+    "2020-01-09": 0,
+    "2020-01-10": 0,
+    "2020-01-12": 0,
+    "2020-02-04": 8117,
+    "2020-02-05": 43281,
+    "2020-02-07": 11873
+   },
+   "Probe": {
+    "2019-12-25": 0,
+    "2019-12-26": 21542,
+    "2019-12-27": 0,
+    "2019-12-31": 0,
+    "2020-01-01": 0,
+    "2020-01-09": 45513,
+    "2020-01-10": 0,
+    "2020-01-12": 0,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "U2R": {
+    "2019-12-25": 0,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 0,
+    "2020-01-01": 0,
+    "2020-01-09": 1,
+    "2020-01-10": 16,
+    "2020-01-12": 0,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   },
+   "Web-Attack": {
+    "2019-12-25": 183,
+    "2019-12-26": 0,
+    "2019-12-27": 0,
+    "2019-12-31": 0,
+    "2020-01-01": 0,
+    "2020-01-09": 0,
+    "2020-01-10": 0,
+    "2020-01-12": 0,
+    "2020-02-04": 0,
+    "2020-02-05": 0,
+    "2020-02-07": 0
+   }
+  },
+  "host_pairs_per_class": {
+   "BFA": {
+    "flows": 1300,
+    "host_pairs": 3,
+    "top_pair_share": 0.8338461538461538,
+    "effective_pairs": 1.38
+   },
+   "BOTNET": {
+    "flows": 164,
+    "host_pairs": 2,
+    "top_pair_share": 0.5,
+    "effective_pairs": 2.0
+   },
+   "DDoS": {
+    "flows": 1520,
+    "host_pairs": 1520,
+    "top_pair_share": 0.0006578947368421052,
+    "effective_pairs": 1520.0
+   },
+   "DoS": {
+    "flows": 50309,
+    "host_pairs": 2,
+    "top_pair_share": 0.9828261344888588,
+    "effective_pairs": 1.03
+   },
+   "Normal": {
+    "flows": 63979,
+    "host_pairs": 1088,
+    "top_pair_share": 0.47549977336313476,
+    "effective_pairs": 4.1
+   },
+   "Probe": {
+    "flows": 67055,
+    "host_pairs": 7,
+    "top_pair_share": 0.6787413317425993,
+    "effective_pairs": 2.06
+   },
+   "U2R": {
+    "flows": 17,
+    "host_pairs": 2,
+    "top_pair_share": 0.9411764705882353,
+    "effective_pairs": 1.12
+   },
+   "Web-Attack": {
+    "flows": 183,
+    "host_pairs": 3,
+    "top_pair_share": 0.907103825136612,
+    "effective_pairs": 1.2
+   }
+  },
+  "n_host_pairs": 2616
+ },
+ "features": {
+  "n": 65,
+  "constant_dropped": [
+   "Fwd PSH Flags",
+   "Fwd URG Flags",
+   "CWE Flag Count",
+   "ECE Flag Cnt",
+   "Fwd Byts/b Avg",
+   "Fwd Pkts/b Avg",
+   "Fwd Blk Rate Avg",
+   "Bwd Byts/b Avg",
+   "Bwd Pkts/b Avg",
+   "Bwd Blk Rate Avg",
+   "Init Fwd Win Byts",
+   "Fwd Seg Size Min"
+  ]
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\insdn",
+  "X_shape": [
+   184527,
+   65
+  ],
+  "X_sha256": "a60ded0b41cc27617374fc0abdf35c9f8e3feb9f10744ac0e3c5fc4e635a5d18",
+  "meta_sha256": "d6cec36af8015049a3f5a093dff722c1b7ffffb93a9c0cf64e16a5eb32eccdcf"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:39:52+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 5.7,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.4,
+   "physical_cores": 14
+  }
+ }
+}

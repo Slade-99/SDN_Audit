@@ -1,0 +1,136 @@
+{
+ "protocol": "InSDN P3 seed 0, offline, raw features -> label",
+ "n_latency_calls": 2000,
+ "models": {
+  "lr": {
+   "latency_ms_median": 0.07879998884163797,
+   "latency_ms_p99": 0.12140599312260747,
+   "throughput_1thread": 1689931.6463483027,
+   "throughput_8threads": 1254991.6773382416,
+   "size_kb": 2.8037109375
+  },
+  "svm": {
+   "latency_ms_median": 0.07880001794546843,
+   "latency_ms_p99": 0.09140199777903035,
+   "throughput_1thread": 1736672.5140290945,
+   "throughput_8threads": 1570190.91003817,
+   "size_kb": 4.7587890625
+  },
+  "knn": {
+   "latency_ms_median": 0.6393000076059252,
+   "latency_ms_p99": 0.945811013225466,
+   "throughput_1thread": 2078.510068238439,
+   "throughput_8threads": 2114.269231944494,
+   "size_kb": 28977.3232421875
+  },
+  "rf": {
+   "latency_ms_median": 12.065650022123009,
+   "latency_ms_p99": 15.148733008827548,
+   "throughput_1thread": 71626.92445585194,
+   "throughput_8threads": 76082.82428158235,
+   "size_kb": 21212.5732421875
+  },
+  "hgb": {
+   "latency_ms_median": 1.943549985298887,
+   "latency_ms_p99": 2.594466992886737,
+   "throughput_1thread": 38636.39436417521,
+   "throughput_8threads": 165947.0854436124,
+   "size_kb": 4000.28515625
+  },
+  "mlp": {
+   "latency_ms_median": 0.07189999450929463,
+   "latency_ms_p99": 0.08360102510778233,
+   "throughput_1thread": 687302.1381832863,
+   "throughput_8threads": 1011416.2940247065,
+   "throughput_gpu": 1295710.488839562,
+   "params": 33864,
+   "size_kb": 134.9619140625
+  },
+  "cnn": {
+   "latency_ms_median": 0.12919999426230788,
+   "latency_ms_p99": 0.2077000099234283,
+   "throughput_1thread": 41681.74723925638,
+   "throughput_8threads": 101865.2076679416,
+   "throughput_gpu": 996099.2608540363,
+   "params": 46216,
+   "size_kb": 187.1103515625
+  },
+  "bilstm": {
+   "latency_ms_median": 0.31289999606087804,
+   "latency_ms_p99": 0.45221400912851095,
+   "throughput_1thread": 24788.006864887604,
+   "throughput_8threads": 62273.184063468274,
+   "throughput_gpu": 1101999.527737935,
+   "params": 75592,
+   "size_kb": 299.8095703125
+  },
+  "base": {
+   "latency_ms_median": 0.54519998957403,
+   "latency_ms_p99": 0.7417150016408414,
+   "throughput_1thread": 4889.672194946275,
+   "throughput_8threads": 16171.614946553156,
+   "throughput_gpu": 210473.52432508962,
+   "params": 88808,
+   "size_kb": 851.2001953125
+  },
+  "ext": {
+   "latency_ms_median": 1.4566000027116388,
+   "latency_ms_p99": 1.9858039868995547,
+   "throughput_1thread": 6214.868770056613,
+   "throughput_8threads": 18980.581512718392,
+   "throughput_gpu": 275636.7032405392,
+   "params": 86504,
+   "size_kb": 371.9189453125
+  }
+ },
+ "units": {
+  "latency": "ms per flow (batch 1)",
+  "throughput": "flows/s (batch 4096)",
+  "size": "kB",
+  "scores": "microseconds per flow (batch 4096, 1 thread)"
+ },
+ "score_us_per_flow": {
+  "gate_nll": 1.8031738306945044,
+  "energy": 0.1616699236706154,
+  "msp": 0.07631835785559815,
+  "mahalanobis": 22.000219729534365
+ },
+ "flow_rates": {
+  "insdn": {
+   "per_second_bins_on_second_resolution_rows": {
+    "rows": 85811,
+    "mean": 117.06821282401091,
+    "p99": 2194.1999999999844,
+    "max": 3943.0
+   },
+   "per_minute_bins_all_rows_as_flows_per_s": {
+    "mean": 8.049836142322098,
+    "p99": 202.2248333333333,
+    "max": 806.85
+   },
+   "note": "InSDN stores most timestamps at minute resolution; per-second rates use only rows with seconds"
+  },
+  "aseados": {
+   "per_second_bins_on_second_resolution_rows": {
+    "rows": 456974,
+    "mean": 20.636470375722542,
+    "p99": 266.5699999999997,
+    "max": 572.0
+   },
+   "per_minute_bins_all_rows_as_flows_per_s": {
+    "mean": 9.27677628907836,
+    "p99": 118.51666666666627,
+    "max": 308.1333333333333
+   },
+   "note": "InSDN stores most timestamps at minute resolution; per-second rates use only rows with seconds"
+  }
+ },
+ "unit": {
+  "stage": "timing",
+  "dataset": "insdn",
+  "key": "all_models",
+  "runtime_s": 158.8,
+  "quick": false,
+  "device": "cuda"
+ }
+}

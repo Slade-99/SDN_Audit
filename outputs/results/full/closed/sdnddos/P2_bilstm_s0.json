@@ -1,0 +1,107 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "P2",
+ "model": "bilstm",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 629145,
+ "split": {
+  "protocol": "P2",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 629145,
+  "n_val": 104857,
+  "n_test": 314573,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 314165,
+    "val": 52166,
+    "test": 156864,
+    "test_clusters": 158,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 314980,
+    "val": 52691,
+    "test": 157709,
+    "test_clusters": 158,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 158
+ },
+ "metrics": {
+  "n_test": 314573,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.33392972842496643,
+  "macro_f1_supported": 0.33392972842496643,
+  "accuracy_seen": 0.5013430904750249,
+  "balanced_accuracy_seen": 0.5,
+  "per_class": {
+   "Benign": {
+    "support": 156864,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 157709,
+    "f1": 0.6678594568499329,
+    "precision": 0.5013430904750249,
+    "recall": 1.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 1.0,
+   "false_alarm_rate": 1.0
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 1
+  },
+  "epochs_run": 5,
+  "best_epoch": 1,
+  "val_macro_f1": 0.33444410592327417,
+  "val_curve": [
+   0.33444,
+   0.33222,
+   0.3339,
+   0.33444,
+   0.33222
+  ],
+  "train_s": 10.6,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 21314,
+  "total_s": 11.1
+ },
+ "pred_file": "closed/sdnddos/P2/bilstm_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "P2|bilstm|s0",
+  "runtime_s": 11.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

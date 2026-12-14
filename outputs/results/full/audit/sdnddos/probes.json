@@ -1,0 +1,186 @@
+{
+ "dataset": "sdnddos",
+ "model": "decision tree, max_depth=12, one column",
+ "splits": {
+  "P1_random_raw": {
+   "n_train": 629145,
+   "n_test": 314573,
+   "columns": {
+    "id:switch": {
+     "kind": "identifier",
+     "accuracy": 0.49993165338411116,
+     "macro_f1_seen": 0.4851756205163881,
+     "macro_f1_supported": 0.4851756205163881
+    },
+    "id:host": {
+     "kind": "identifier",
+     "accuracy": 0.5006341930172011,
+     "macro_f1_seen": 0.4861026409568248,
+     "macro_f1_supported": 0.4861026409568248
+    },
+    "id:src_ip": {
+     "kind": "identifier",
+     "accuracy": 0.5011905026814126,
+     "macro_f1_seen": 0.48670054209333,
+     "macro_f1_supported": 0.48670054209333
+    },
+    "id:dst_ip": {
+     "kind": "identifier",
+     "accuracy": 0.5001192092137596,
+     "macro_f1_seen": 0.4964628177736742,
+     "macro_f1_supported": 0.4964628177736742
+    },
+    "pkt_count": {
+     "kind": "behavioural",
+     "accuracy": 0.5006850556150718,
+     "macro_f1_seen": 0.4792036018302408,
+     "macro_f1_supported": 0.4792036018302408
+    },
+    "byte_count": {
+     "kind": "behavioural",
+     "accuracy": 0.5008249277592165,
+     "macro_f1_seen": 0.5006926566525903,
+     "macro_f1_supported": 0.5006926566525903
+    },
+    "duration": {
+     "kind": "behavioural",
+     "accuracy": 0.5007740651613457,
+     "macro_f1_seen": 0.48783168805494526,
+     "macro_f1_supported": 0.48783168805494526
+    },
+    "duration_nsec": {
+     "kind": "behavioural",
+     "accuracy": 0.5004561739246535,
+     "macro_f1_seen": 0.4983277353563653,
+     "macro_f1_supported": 0.4983277353563653
+    },
+    "tot_duration": {
+     "kind": "behavioural",
+     "accuracy": 0.5000143051056511,
+     "macro_f1_seen": 0.40911945086981033,
+     "macro_f1_supported": 0.40911945086981033
+    },
+    "flows": {
+     "kind": "behavioural",
+     "accuracy": 0.500596046068798,
+     "macro_f1_seen": 0.48601924259502494,
+     "macro_f1_supported": 0.48601924259502494
+    },
+    "packet_per_massg": {
+     "kind": "behavioural",
+     "accuracy": 0.5013081224389887,
+     "macro_f1_seen": 0.5012589979571243,
+     "macro_f1_supported": 0.5012589979571243
+    },
+    "pktper_flow": {
+     "kind": "behavioural",
+     "accuracy": 0.5014416367583995,
+     "macro_f1_seen": 0.335307633249351,
+     "macro_f1_supported": 0.335307633249351
+    },
+    "byte_per_flow": {
+     "kind": "behavioural",
+     "accuracy": 0.49996980033251426,
+     "macro_f1_seen": 0.4236936058133157,
+     "macro_f1_supported": 0.4236936058133157
+    },
+    "pkt_rate": {
+     "kind": "behavioural",
+     "accuracy": 0.5001955031105657,
+     "macro_f1_seen": 0.4195410386512732,
+     "macro_f1_supported": 0.4195410386512732
+    },
+    "pair_flow": {
+     "kind": "behavioural",
+     "accuracy": 0.4994325641425043,
+     "macro_f1_seen": 0.4994317054950589,
+     "macro_f1_supported": 0.4994317054950589
+    },
+    "port_no": {
+     "kind": "behavioural",
+     "accuracy": 0.5013430904750249,
+     "macro_f1_seen": 0.33392972842496643,
+     "macro_f1_supported": 0.33392972842496643
+    },
+    "tx_bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.5014321000212987,
+     "macro_f1_seen": 0.335697298906867,
+     "macro_f1_supported": 0.335697298906867
+    },
+    "rx_bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.5014098476347303,
+     "macro_f1_seen": 0.3526902243435975,
+     "macro_f1_supported": 0.3526902243435975
+    },
+    "tx_kbps": {
+     "kind": "behavioural",
+     "accuracy": 0.5007804229860795,
+     "macro_f1_seen": 0.4637385807074262,
+     "macro_f1_supported": 0.4637385807074262
+    },
+    "rx_kbps": {
+     "kind": "behavioural",
+     "accuracy": 0.5005388256461935,
+     "macro_f1_seen": 0.48082267557010705,
+     "macro_f1_supported": 0.48082267557010705
+    },
+    "tot_kbps": {
+     "kind": "behavioural",
+     "accuracy": 0.5011142087846064,
+     "macro_f1_seen": 0.4081399413244586,
+     "macro_f1_supported": 0.4081399413244586
+    },
+    "delay": {
+     "kind": "behavioural",
+     "accuracy": 0.5004275637133511,
+     "macro_f1_seen": 0.4968398515507746,
+     "macro_f1_supported": 0.4968398515507746
+    },
+    "jitter": {
+     "kind": "behavioural",
+     "accuracy": 0.5006246562801003,
+     "macro_f1_seen": 0.4771779892067525,
+     "macro_f1_supported": 0.4771779892067525
+    },
+    "packet_loss_rate": {
+     "kind": "behavioural",
+     "accuracy": 0.5014766047944357,
+     "macro_f1_seen": 0.3441225263993309,
+     "macro_f1_supported": 0.3441225263993309
+    },
+    "Protocol=ICMP": {
+     "kind": "behavioural",
+     "accuracy": 0.5013430904750249,
+     "macro_f1_seen": 0.33392972842496643,
+     "macro_f1_supported": 0.33392972842496643
+    },
+    "Protocol=TCP": {
+     "kind": "behavioural",
+     "accuracy": 0.5013430904750249,
+     "macro_f1_seen": 0.33392972842496643,
+     "macro_f1_supported": 0.33392972842496643
+    },
+    "Protocol=UDP": {
+     "kind": "behavioural",
+     "accuracy": 0.5007994964602811,
+     "macro_f1_seen": 0.48595779086374224,
+     "macro_f1_supported": 0.48595779086374224
+    }
+   },
+   "best_behavioural": {
+    "column": "packet_per_massg",
+    "macro_f1_seen": 0.5012589979571243
+   }
+  }
+ },
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnddos",
+  "key": "probes",
+  "runtime_s": 22.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

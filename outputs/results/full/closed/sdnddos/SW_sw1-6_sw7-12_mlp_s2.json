@@ -1,0 +1,114 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "SW:sw1-6>sw7-12",
+ "model": "mlp",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 458717,
+ "split": {
+  "protocol": "SW:sw1-6>sw7-12",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 458717,
+  "n_val": 65531,
+  "n_test": 524327,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 228725,
+    "val": 32622,
+    "test": 261848,
+    "test_clusters": 263,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 229992,
+    "val": 32909,
+    "test": 262479,
+    "test_clusters": 263,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 263
+ },
+ "metrics": {
+  "n_test": 524327,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5000883145721984,
+  "macro_f1_supported": 0.5000883145721984,
+  "accuracy_seen": 0.500327085959716,
+  "balanced_accuracy_seen": 0.5003541115775139,
+  "per_class": {
+   "Benign": {
+    "support": 261848,
+    "f1": 0.5110137256292624,
+    "precision": 0.49973716680416735,
+    "recall": 0.522810943753628,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 262479,
+    "f1": 0.4891629035151345,
+    "precision": 0.5009724868105229,
+    "recall": 0.47789727940139975,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.47789727940139975,
+   "false_alarm_rate": 0.4771890562463719
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 1
+  },
+  "epochs_run": 12,
+  "best_epoch": 8,
+  "val_macro_f1": 0.5005683517478008,
+  "val_curve": [
+   0.49301,
+   0.41563,
+   0.49874,
+   0.49847,
+   0.49647,
+   0.48713,
+   0.49927,
+   0.50057,
+   0.49751,
+   0.49896,
+   0.49756,
+   0.49783
+  ],
+  "train_s": 7.2,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 11458,
+  "total_s": 7.4
+ },
+ "pred_file": "closed/sdnddos/SW_sw1-6-sw7-12/mlp_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "SW:sw1-6>sw7-12|mlp|s2",
+  "runtime_s": 8.2,
+  "quick": false,
+  "device": "cuda"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "dataset": "insdn",
+ "protocol": "P3",
+ "model": "bilstm",
+ "seed": 3,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 110714,
+ "split": {
+  "protocol": "P3",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 110714,
+  "n_val": 18451,
+  "n_test": 55362,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38387,
+    "val": 6398,
+    "test": 19194,
+    "test_clusters": 479,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30185,
+    "val": 5031,
+    "test": 15093,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 912,
+    "val": 152,
+    "test": 456,
+    "test_clusters": 456,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40233,
+    "val": 6705,
+    "test": 20117,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 780,
+    "val": 129,
+    "test": 391,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 109,
+    "val": 19,
+    "test": 55,
+    "test_clusters": 3,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 98,
+    "val": 16,
+    "test": 50,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 10,
+    "val": 1,
+    "test": 6,
+    "test_clusters": 2,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 943
+ },
+ "metrics": {
+  "n_test": 55362,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5995865348110023,
+  "macro_f1_supported": 0.700555724632619,
+  "accuracy_seen": 0.7544344496224847,
+  "balanced_accuracy_seen": 0.7349231322649679,
+  "per_class": {
+   "Normal": {
+    "support": 19194,
+    "f1": 0.9530946571727331,
+    "precision": 0.9126931146290291,
+    "recall": 0.9972387204334688,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 15093,
+    "f1": 0.7972476346860583,
+    "precision": 0.9724368144969003,
+    "recall": 0.6755449546147221,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 456,
+    "f1": 0.9795918367346939,
+    "precision": 0.96,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20117,
+    "f1": 0.7300940438871474,
+    "precision": 0.9882882118306034,
+    "recall": 0.578863647661182,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 391,
+    "f1": 0.04275045068246201,
+    "precision": 0.022117605258482855,
+    "recall": 0.6368286445012787,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 55,
+    "f1": 0.27411167512690354,
+    "precision": 0.19014084507042253,
+    "recall": 0.4909090909090909,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 50,
+    "f1": 0.9900990099009901,
+    "precision": 0.9803921568627451,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.0297029702970297,
+    "precision": 0.015306122448979591,
+    "recall": 0.5,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9493751382437514,
+   "false_alarm_rate": 0.0027612795665312075
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 20,
+  "best_epoch": 18,
+  "val_macro_f1": 0.7569321863660644,
+  "val_curve": [
+   0.4496,
+   0.57422,
+   0.56945,
+   0.62214,
+   0.71141,
+   0.65807,
+   0.72365,
+   0.71701,
+   0.73677,
+   0.71743,
+   0.72667,
+   0.74905,
+   0.75256,
+   0.75038,
+   0.75101,
+   0.75396,
+   0.75677,
+   0.75693,
+   0.75674,
+   0.75694
+  ],
+  "train_s": 41.4,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 75592,
+  "total_s": 41.7
+ },
+ "pred_file": "closed/insdn/P3/bilstm_s3_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P3|bilstm|s3",
+  "runtime_s": 41.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

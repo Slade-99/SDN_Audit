@@ -1,0 +1,68 @@
+{
+ "dataset": "aseados",
+ "model": "knn",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "k": 1
+   },
+   "val_macro_f1": 0.4260073725733652,
+   "fit": {
+    "hp": {
+     "k": 1
+    },
+    "total_s": 5.7
+   }
+  },
+  {
+   "hp": {
+    "k": 3
+   },
+   "val_macro_f1": 0.44631456424509397,
+   "fit": {
+    "hp": {
+     "k": 3
+    },
+    "total_s": 5.5
+   }
+  },
+  {
+   "hp": {
+    "k": 5
+   },
+   "val_macro_f1": 0.4661226428725542,
+   "fit": {
+    "hp": {
+     "k": 5
+    },
+    "total_s": 5.5
+   }
+  },
+  {
+   "hp": {
+    "k": 15
+   },
+   "val_macro_f1": 0.5067873062310724,
+   "fit": {
+    "hp": {
+     "k": 15
+    },
+    "total_s": 6.6
+   }
+  }
+ ],
+ "best": {
+  "k": 15
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "aseados",
+  "key": "knn",
+  "runtime_s": 23.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

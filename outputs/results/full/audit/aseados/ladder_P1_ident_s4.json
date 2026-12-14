@@ -1,0 +1,225 @@
+{
+ "dataset": "aseados",
+ "variant": "P1_ident",
+ "seed": 4,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "features": [
+  "Protocol",
+  "Flow Duration",
+  "Tot Fwd Pkts",
+  "Tot Bwd Pkts",
+  "TotLen Fwd Pkts",
+  "TotLen Bwd Pkts",
+  "Fwd Pkt Len Max",
+  "Fwd Pkt Len Min",
+  "Fwd Pkt Len Mean",
+  "Fwd Pkt Len Std",
+  "Bwd Pkt Len Max",
+  "Bwd Pkt Len Min",
+  "Bwd Pkt Len Mean",
+  "Bwd Pkt Len Std",
+  "Flow Byts/s",
+  "Flow Pkts/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Tot",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Tot",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Bwd PSH Flags",
+  "Fwd Header Len",
+  "Bwd Header Len",
+  "Fwd Pkts/s",
+  "Bwd Pkts/s",
+  "Pkt Len Min",
+  "Pkt Len Max",
+  "Pkt Len Mean",
+  "Pkt Len Std",
+  "Pkt Len Var",
+  "FIN Flag Cnt",
+  "SYN Flag Cnt",
+  "RST Flag Cnt",
+  "PSH Flag Cnt",
+  "ACK Flag Cnt",
+  "Down/Up Ratio",
+  "Pkt Size Avg",
+  "Fwd Seg Size Avg",
+  "Bwd Seg Size Avg",
+  "Subflow Fwd Pkts",
+  "Subflow Fwd Byts",
+  "Subflow Bwd Pkts",
+  "Subflow Bwd Byts",
+  "Init Bwd Win Byts",
+  "Fwd Act Data Pkts",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min",
+  "id:Flow ID",
+  "id:Src IP",
+  "id:Src Port",
+  "id:Dst IP",
+  "id:Dst Port",
+  "id:Timestamp"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "rows": "raw valid rows, duplicates kept",
+  "n_train": 274184,
+  "n_test": 137093
+ },
+ "metrics": {
+  "n_test": 137093,
+  "seen_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9999244699581447,
+  "macro_f1_supported": 0.9999244699581447,
+  "accuracy_seen": 0.9999854113630893,
+  "balanced_accuracy_seen": 0.999854121079504,
+  "per_class": {
+   "Benign": {
+    "support": 78003,
+    "f1": 0.999987180144608,
+    "precision": 0.9999743606179091,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 38587,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 15417,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 2742,
+    "f1": 0.9996351696461145,
+    "precision": 1.0,
+    "recall": 0.9992706053975201,
+    "in_train": true
+   },
+   "Prob": {
+    "support": 2344,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9999661533254358,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 227.27,
+  "max_nodes": 679
+ },
+ "top_importances": [
+  {
+   "feature": "id:Timestamp",
+   "importance": 0.3317681155489449
+  },
+  {
+   "feature": "id:Flow ID",
+   "importance": 0.23024845692888934
+  },
+  {
+   "feature": "id:Src IP",
+   "importance": 0.14379020006687324
+  },
+  {
+   "feature": "id:Dst IP",
+   "importance": 0.11909554672638575
+  },
+  {
+   "feature": "id:Dst Port",
+   "importance": 0.03249991850526566
+  },
+  {
+   "feature": "id:Src Port",
+   "importance": 0.026031781094536785
+  },
+  {
+   "feature": "Bwd Header Len",
+   "importance": 0.020682633370121214
+  },
+  {
+   "feature": "Protocol",
+   "importance": 0.019419001034073347
+  },
+  {
+   "feature": "Init Bwd Win Byts",
+   "importance": 0.014831238389652954
+  },
+  {
+   "feature": "Bwd Pkts/s",
+   "importance": 0.008032029996114617
+  },
+  {
+   "feature": "Flow Duration",
+   "importance": 0.006424495625414563
+  },
+  {
+   "feature": "Fwd Header Len",
+   "importance": 0.0038470690894430886
+  },
+  {
+   "feature": "Flow IAT Min",
+   "importance": 0.0038051643769700886
+  },
+  {
+   "feature": "Subflow Fwd Pkts",
+   "importance": 0.002988158784732748
+  },
+  {
+   "feature": "Flow IAT Max",
+   "importance": 0.0026772231183211244
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "aseados",
+  "key": "ladder|P1_ident|s4",
+  "runtime_s": 10.4,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

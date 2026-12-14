@@ -1,0 +1,77 @@
+# ===================================================================
+# SDN IDS audit - what goes to GitHub
+#   KEEP : code (*.py, sdnlib/), config.toml, README, requirements,
+#          data manifest (checksums), summary CSV/JSON, per-run result
+#          JSONs, paper tables and figures
+#   SKIP : raw datasets, caches, predictions, model files, logs,
+#          quick/test outputs, Python/IDE/OS clutter
+# ===================================================================
+
+# --- Raw datasets (large, and under their own licences: link to them in the README instead)
+Datasets/
+datasets/
+*.csv.gz
+*.zip
+*.7z
+*.rar
+*.pcap
+*.pcapng
+
+# --- Caches and intermediate arrays (rebuilt by 02_preprocess.py and the runner)
+cache/
+*.npy
+*.npz
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# --- Trained models and checkpoints (rebuilt by the runner)
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+outputs/**/models/
+outputs/**/predictions/
+outputs/**/preds/
+
+# --- Quick/smoke-test outputs (not part of the reported results)
+outputs/results/quick/
+outputs/paper_quick/
+
+# --- Logs and runner state (large and machine-specific)
+*.log
+outputs/**/*.failed.json
+outputs/**/_tmp*/
+outputs/**/*.tmp
+
+# --- Keep these even if a pattern above matches
+!outputs/02_preprocess/manifest.json
+!outputs/02_preprocess/**/columns.json
+!outputs/01_profile/*.json
+!outputs/01_profile/*.md
+
+# --- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# --- Environments and secrets
+.env
+.venv/
+venv/
+env/
+*.secret
+
+# --- Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

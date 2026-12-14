@@ -1,0 +1,7 @@
+Train → Test,Adaptation (uses unlabelled target),Binary macro-F1,AUROC,False-alarm rate,5-class macro-F1
+InSDN → ASEADOS-SDN-IoT,None,0.597 ± 0.033,0.573 ± 0.038,0.361,0.323 ± 0.023
+InSDN → ASEADOS-SDN-IoT,Drop shifted features (KS test),0.597 ± 0.031,0.581 ± 0.027,0.382,0.325 ± 0.028
+InSDN → ASEADOS-SDN-IoT,Standardise on target,0.647 ± 0.047,0.685 ± 0.033,0.578,0.282 ± 0.016
+ASEADOS-SDN-IoT → InSDN,None,0.711 ± 0.012,0.851 ± 0.005,0.021,0.261 ± 0.044
+ASEADOS-SDN-IoT → InSDN,Drop shifted features (KS test),0.722 ± 0.017,0.875 ± 0.007,0.035,0.338 ± 0.072
+ASEADOS-SDN-IoT → InSDN,Standardise on target,0.590 ± 0.019,0.710 ± 0.015,0.064,0.275 ± 0.082

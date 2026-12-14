@@ -1,0 +1,303 @@
+{
+ "dataset": "ASEADOS-SDN-IoT",
+ "input": {
+  "files": [
+   {
+    "file": "ASEADOS_SDN_IoT.csv",
+    "rows": 457044,
+    "cols": 84,
+    "encoding": "utf-8-sig"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 457044,
+  "rows_dropped_class": 0,
+  "dropped_class_labels": {},
+  "rows_nan_inf": 70,
+  "valid_rows": 456974,
+  "dedup_precision": "float32",
+  "conflicting_rows": 3730,
+  "conflicting_vectors": 723,
+  "redundant_copies_removed": 27913,
+  "kept": 425331,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 3698,
+    "conflicting_vectors": 708,
+    "kept": 425403
+   },
+   "float32": {
+    "conflicting_rows": 3730,
+    "conflicting_vectors": 723,
+    "kept": 425331
+   }
+  },
+  "float32_extra_collisions": 72,
+  "duplicate_share": 0.061082249756003626,
+  "conflict_share": 0.008162389982799896,
+  "legacy_v11_paper_share": 0.06924463973880357,
+  "legacy_v1_kit_share": 0.06158492997149434
+ },
+ "classes": [
+  "Benign",
+  "Dos",
+  "DDoS",
+  "Bot",
+  "Prob"
+ ],
+ "time": {
+  "unparsed_valid_rows": 0,
+  "rows_per_format": {
+   "%d/%m/%Y %I:%M:%S %p": 457044,
+   "%d/%m/%Y %H:%M:%S": 0,
+   "%d/%m/%Y %H:%M": 0,
+   "%Y-%m-%d %H:%M:%S.%f": 0,
+   "%Y-%m-%d %H:%M:%S": 0,
+   "%Y-%m-%dT%H:%M:%S.%f": 0,
+   "%Y-%m-%dT%H:%M:%S": 0
+  },
+  "unparsed_examples": []
+ },
+ "order_definition": "timestamp (s), then file, then row",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "reference_check": {
+  "precision": "float64",
+  "file_rows": {
+   "got": 457044,
+   "expected": 457044,
+   "status": "PASS"
+  },
+  "valid_rows": {
+   "got": 456974,
+   "expected": 456974,
+   "status": "PASS"
+  },
+  "conflicting_rows": {
+   "got": 3698,
+   "expected": 3698,
+   "status": "PASS"
+  },
+  "kept": {
+   "got": 425403,
+   "expected": 425403,
+   "status": "PASS"
+  }
+ },
+ "class_counts": {
+  "file": {
+   "Benign": 260797,
+   "Dos": 127772,
+   "DDoS": 51465,
+   "Bot": 9090,
+   "Prob": 7920
+  },
+  "valid": {
+   "Benign": 260776,
+   "Dos": 127766,
+   "DDoS": 51457,
+   "Bot": 9090,
+   "Prob": 7885
+  },
+  "conflicting": {
+   "DDoS": 1309,
+   "Dos": 969,
+   "Benign": 635,
+   "Prob": 459,
+   "Bot": 358
+  },
+  "kept": {
+   "Benign": 233359,
+   "Dos": 126024,
+   "DDoS": 49896,
+   "Bot": 8683,
+   "Prob": 7369
+  },
+  "duplicate_share": {
+   "Benign": 0.1027011688192165,
+   "Dos": 0.00605012288089163,
+   "DDoS": 0.004897292885321725,
+   "Bot": 0.00539053905390539,
+   "Prob": 0.007228915662650603
+  }
+ },
+ "duplicates_across_groups": {
+  "host_pair": {
+   "kept_vectors_with_copies_in_more_than_one": 5200,
+   "rows_behind_them": 31304,
+   "by_class": {
+    "Benign": 4888,
+    "DDoS": 120,
+    "Dos": 103,
+    "Prob": 46,
+    "Bot": 43
+   }
+  },
+  "date": {
+   "kept_vectors_with_copies_in_more_than_one": 3916,
+   "rows_behind_them": 28335,
+   "by_class": {
+    "Benign": 3905,
+    "Dos": 10,
+    "Prob": 1,
+    "Bot": 0,
+    "DDoS": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 358,
+  "kept_vectors_with_copies": 6150,
+  "by_class_mean": {
+   "Benign": 1.1147673755886853,
+   "Bot": 1.0056432108718185,
+   "DDoS": 1.005050505050505,
+   "Dos": 1.006133752301149,
+   "Prob": 1.0077351065273443
+  }
+ },
+ "groups_kept": {
+  "date": {
+   "Benign": {
+    "2023-11-22": 0,
+    "2025-02-10": 0,
+    "2025-03-10": 10974,
+    "2025-03-12": 15665,
+    "2025-03-14": 38461,
+    "2025-03-18": 92556,
+    "2025-03-24": 75703
+   },
+   "Bot": {
+    "2023-11-22": 0,
+    "2025-02-10": 0,
+    "2025-03-10": 0,
+    "2025-03-12": 8683,
+    "2025-03-14": 0,
+    "2025-03-18": 0,
+    "2025-03-24": 0
+   },
+   "DDoS": {
+    "2023-11-22": 0,
+    "2025-02-10": 0,
+    "2025-03-10": 49896,
+    "2025-03-12": 0,
+    "2025-03-14": 0,
+    "2025-03-18": 0,
+    "2025-03-24": 0
+   },
+   "Dos": {
+    "2023-11-22": 20542,
+    "2025-02-10": 0,
+    "2025-03-10": 0,
+    "2025-03-12": 0,
+    "2025-03-14": 0,
+    "2025-03-18": 0,
+    "2025-03-24": 105482
+   },
+   "Prob": {
+    "2023-11-22": 0,
+    "2025-02-10": 6947,
+    "2025-03-10": 422,
+    "2025-03-12": 0,
+    "2025-03-14": 0,
+    "2025-03-18": 0,
+    "2025-03-24": 0
+   }
+  },
+  "host_pairs_per_class": {
+   "Benign": {
+    "flows": 233359,
+    "host_pairs": 25772,
+    "top_pair_share": 0.09908338654176611,
+    "effective_pairs": 14.78
+   },
+   "Bot": {
+    "flows": 8683,
+    "host_pairs": 8388,
+    "top_pair_share": 0.0003455027064378671,
+    "effective_pairs": 8121.78
+   },
+   "DDoS": {
+    "flows": 49896,
+    "host_pairs": 48875,
+    "top_pair_share": 6.012506012506013e-05,
+    "effective_pairs": 47932.44
+   },
+   "Dos": {
+    "flows": 126024,
+    "host_pairs": 14476,
+    "top_pair_share": 0.3841887259569606,
+    "effective_pairs": 3.52
+   },
+   "Prob": {
+    "flows": 7369,
+    "host_pairs": 5119,
+    "top_pair_share": 0.0018998507260143845,
+    "effective_pairs": 3200.46
+   }
+  },
+  "n_host_pairs": 95515
+ },
+ "features": {
+  "n": 63,
+  "constant_dropped": [
+   "Fwd PSH Flags",
+   "Fwd URG Flags",
+   "Bwd URG Flags",
+   "URG Flag Cnt",
+   "CWE Flag Count",
+   "ECE Flag Cnt",
+   "Fwd Byts/b Avg",
+   "Fwd Pkts/b Avg",
+   "Fwd Blk Rate Avg",
+   "Bwd Byts/b Avg",
+   "Bwd Pkts/b Avg",
+   "Bwd Blk Rate Avg",
+   "Init Fwd Win Byts",
+   "Fwd Seg Size Min"
+  ]
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\aseados",
+  "X_shape": [
+   425331,
+   63
+  ],
+  "X_sha256": "396fe39c40eb5e5cb7bc23f2815149b5bfc847cbfc9d0fa365ddc8f2fe7407ee",
+  "meta_sha256": "5c26f2d55faeb50edce20e37796ff137f673d35ba8135e23add478480814a1d1"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:40:16+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 29.7,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.5,
+   "physical_cores": 14
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "dataset": "sdnddos",
+ "variant": "P1_noident",
+ "seed": 4,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "pkt_count",
+  "byte_count",
+  "duration",
+  "duration_nsec",
+  "tot_duration",
+  "flows",
+  "packet_per_massg",
+  "pktper_flow",
+  "byte_per_flow",
+  "pkt_rate",
+  "pair_flow",
+  "port_no",
+  "tx_bytes",
+  "rx_bytes",
+  "tx_kbps",
+  "rx_kbps",
+  "tot_kbps",
+  "delay",
+  "jitter",
+  "packet_loss_rate",
+  "Protocol=ICMP",
+  "Protocol=TCP",
+  "Protocol=UDP"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "rows": "raw valid rows, duplicates kept",
+  "n_train": 629145,
+  "n_test": 314573
+ },
+ "metrics": {
+  "n_test": 314573,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5008565240569898,
+  "macro_f1_supported": 0.5008565240569898,
+  "accuracy_seen": 0.5008980427436557,
+  "balanced_accuracy_seen": 0.5009158314034077,
+  "per_class": {
+   "Benign": {
+    "support": 157007,
+    "f1": 0.5054088620913427,
+    "precision": 0.5000093495808271,
+    "recall": 0.5109262644340699,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 157566,
+    "f1": 0.4963041860226369,
+    "precision": 0.5018230416899142,
+    "recall": 0.4909053983727454,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.4909053983727454,
+   "false_alarm_rate": 0.4890737355659302
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 49975.31,
+  "max_nodes": 53173
+ },
+ "top_importances": [
+  {
+   "feature": "jitter",
+   "importance": 0.05518415336888034
+  },
+  {
+   "feature": "byte_count",
+   "importance": 0.05507778203207052
+  },
+  {
+   "feature": "rx_kbps",
+   "importance": 0.05500161419301995
+  },
+  {
+   "feature": "byte_per_flow",
+   "importance": 0.05499731492533508
+  },
+  {
+   "feature": "delay",
+   "importance": 0.05497387090572991
+  },
+  {
+   "feature": "pktper_flow",
+   "importance": 0.054935044782163406
+  },
+  {
+   "feature": "tot_kbps",
+   "importance": 0.05492707564020529
+  },
+  {
+   "feature": "packet_loss_rate",
+   "importance": 0.05484806174012344
+  },
+  {
+   "feature": "rx_bytes",
+   "importance": 0.05482682302837708
+  },
+  {
+   "feature": "pkt_count",
+   "importance": 0.05481302307633263
+  },
+  {
+   "feature": "duration_nsec",
+   "importance": 0.054805217168624944
+  },
+  {
+   "feature": "tx_kbps",
+   "importance": 0.05479624121968102
+  },
+  {
+   "feature": "pkt_rate",
+   "importance": 0.05477911566798811
+  },
+  {
+   "feature": "tx_bytes",
+   "importance": 0.054770838371482805
+  },
+  {
+   "feature": "packet_per_massg",
+   "importance": 0.054709290338576064
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnddos",
+  "key": "ladder|P1_noident|s4",
+  "runtime_s": 28.9,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

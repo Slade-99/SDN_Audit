@@ -1,0 +1,174 @@
+{
+ "dataset": "lan",
+ "protocol": "LOTO:Mesh",
+ "model": "mlp",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 765907,
+ "split": {
+  "protocol": "LOTO:Mesh",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 765907,
+  "n_val": 109415,
+  "n_test": 228236,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 736298,
+    "val": 105170,
+    "test": 221133,
+    "test_clusters": 115,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 5163,
+    "val": 709,
+    "test": 955,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 3594,
+    "val": 503,
+    "test": 640,
+    "test_clusters": 28,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 6313,
+    "val": 921,
+    "test": 1169,
+    "test_clusters": 22,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 9145,
+    "val": 1291,
+    "test": 2262,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5394,
+    "val": 821,
+    "test": 2077,
+    "test_clusters": 19,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 115
+ },
+ "metrics": {
+  "n_test": 228236,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.8714518622768902,
+  "macro_f1_supported": 0.8714518622768902,
+  "accuracy_seen": 0.9521241171419057,
+  "balanced_accuracy_seen": 0.9793762159350355,
+  "per_class": {
+   "Normal": {
+    "support": 221133,
+    "f1": 0.9746942482294314,
+    "precision": 0.9992921884203926,
+    "recall": 0.9512781900485229,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 955,
+    "f1": 0.9979013641133263,
+    "precision": 1.0,
+    "recall": 0.9958115183246073,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 640,
+    "f1": 0.9968847352024922,
+    "precision": 0.9937888198757764,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 1169,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 2262,
+    "f1": 0.2933892419576754,
+    "precision": 0.17221752172909777,
+    "recall": 0.9898320070733864,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 2077,
+    "f1": 0.9658415841584158,
+    "precision": 0.9938869077941925,
+    "recall": 0.9393355801636977,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9790229480501197,
+   "false_alarm_rate": 0.048721809951477166
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 1
+  },
+  "epochs_run": 8,
+  "best_epoch": 4,
+  "val_macro_f1": 0.9304927986956447,
+  "val_curve": [
+   0.92456,
+   0.92787,
+   0.92765,
+   0.93049,
+   0.93018,
+   0.92976,
+   0.92741,
+   0.93013
+  ],
+  "train_s": 8.6,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 18118,
+  "total_s": 9.7
+ },
+ "pred_file": "closed/lan/LOTO_Mesh/mlp_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "lan",
+  "key": "LOTO:Mesh|mlp|s0",
+  "runtime_s": 11.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

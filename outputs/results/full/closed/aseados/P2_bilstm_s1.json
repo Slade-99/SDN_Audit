@@ -1,0 +1,160 @@
+{
+ "dataset": "aseados",
+ "protocol": "P2",
+ "model": "bilstm",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 255198,
+ "split": {
+  "protocol": "P2",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 255198,
+  "n_val": 42533,
+  "n_test": 127600,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 140153,
+    "val": 23276,
+    "test": 69930,
+    "test_clusters": 8839,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 75523,
+    "val": 12679,
+    "test": 37822,
+    "test_clusters": 4495,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 29891,
+    "val": 5007,
+    "test": 14998,
+    "test_clusters": 14890,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 5197,
+    "val": 842,
+    "test": 2644,
+    "test_clusters": 2618,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 4434,
+    "val": 729,
+    "test": 2206,
+    "test_clusters": 1935,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 31981
+ },
+ "metrics": {
+  "n_test": 127600,
+  "seen_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.6333726867566689,
+  "macro_f1_supported": 0.6333726867566689,
+  "accuracy_seen": 0.8486128526645768,
+  "balanced_accuracy_seen": 0.6684501141876532,
+  "per_class": {
+   "Benign": {
+    "support": 69930,
+    "f1": 0.9259978263313721,
+    "precision": 0.9730014964164764,
+    "recall": 0.8833261833261833,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 37822,
+    "f1": 0.9255123635553575,
+    "precision": 0.9775013234515617,
+    "recall": 0.8787742583681455,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 14998,
+    "f1": 0.6026680896478122,
+    "precision": 0.5023574415087626,
+    "recall": 0.7530337378317109,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 2644,
+    "f1": 0.2309197651663405,
+    "precision": 0.17064352856109907,
+    "recall": 0.35703479576399394,
+    "in_train": true
+   },
+   "Prob": {
+    "support": 2206,
+    "f1": 0.48176538908246225,
+    "precision": 0.4940447832301096,
+    "recall": 0.4700815956482321,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9702791746141841,
+   "false_alarm_rate": 0.11667381667381667
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 10,
+  "best_epoch": 6,
+  "val_macro_f1": 0.6332994393888589,
+  "val_curve": [
+   0.59359,
+   0.57954,
+   0.59401,
+   0.57139,
+   0.58612,
+   0.6333,
+   0.6109,
+   0.6116,
+   0.59637,
+   0.61414
+  ],
+  "train_s": 47.4,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 75397,
+  "total_s": 48.3
+ },
+ "pred_file": "closed/aseados/P2/bilstm_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P2|bilstm|s1",
+  "runtime_s": 48.9,
+  "quick": false,
+  "device": "cuda"
+ }
+}

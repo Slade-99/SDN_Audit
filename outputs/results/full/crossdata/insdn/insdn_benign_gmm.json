@@ -1,0 +1,14 @@
+{
+ "source": "insdn",
+ "target": "insdn",
+ "score": "negative log-likelihood of an 8-component GMM on source benign flows",
+ "auroc_attack_vs_benign": 0.8494239839546478,
+ "unit": {
+  "stage": "crossdata",
+  "dataset": "insdn",
+  "key": "insdn|benign_gmm",
+  "runtime_s": 0.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

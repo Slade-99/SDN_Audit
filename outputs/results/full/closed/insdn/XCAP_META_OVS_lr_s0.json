@@ -1,0 +1,160 @@
+{
+ "dataset": "insdn",
+ "protocol": "XCAP:META>OVS",
+ "model": "lr",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "C": 10.0
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 70068,
+ "split": {
+  "protocol": "XCAP:META>OVS",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 70068,
+  "n_val": 10009,
+  "n_test": 104086,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 27968,
+    "val": 4021,
+    "test": 31990,
+    "test_clusters": 611,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 776,
+    "val": 88,
+    "test": 49445,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 1298,
+    "val": 197,
+    "test": 25,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 39827,
+    "val": 5686,
+    "test": 21542,
+    "test_clusters": 6,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 199,
+    "val": 17,
+    "test": 1084,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": false
+   },
+   "BOTNET": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": false
+   },
+   "U2R": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": false
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 640
+ },
+ "metrics": {
+  "n_test": 104086,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.26886083490571444,
+  "macro_f1_supported": 0.3326788848921801,
+  "accuracy_seen": 0.42788655534846187,
+  "balanced_accuracy_seen": 0.515469548289371,
+  "per_class": {
+   "Normal": {
+    "support": 31990,
+    "f1": 0.571065944477217,
+    "precision": 0.3998648175036299,
+    "recall": 0.9986245701781806,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 49445,
+    "f1": 0.03811592032349858,
+    "precision": 0.2563585998489046,
+    "recall": 0.020588532713115584,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 25,
+    "f1": 0.013588634959851761,
+    "precision": 0.006847183317771553,
+    "recall": 0.88,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 21542,
+    "f1": 0.6335141148658044,
+    "precision": 0.7901894123360855,
+    "recall": 0.5286881440906137,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 1084,
+    "f1": 0.08801955990220049,
+    "precision": 0.06237966884867154,
+    "recall": 0.14944649446494465,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.3349700399467377,
+   "false_alarm_rate": 0.0013754298218193186
+  }
+ },
+ "fit": {
+  "hp": {
+   "C": 10.0
+  },
+  "fit_s": 5.3,
+  "total_s": 5.3
+ },
+ "pred_file": "closed/insdn/XCAP_META-OVS/lr_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "XCAP:META>OVS|lr|s0",
+  "runtime_s": 5.5,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

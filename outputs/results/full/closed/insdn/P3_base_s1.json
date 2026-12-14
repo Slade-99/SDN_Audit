@@ -1,0 +1,202 @@
+{
+ "dataset": "insdn",
+ "protocol": "P3",
+ "model": "base",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 110714,
+ "split": {
+  "protocol": "P3",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 110714,
+  "n_val": 18451,
+  "n_test": 55362,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38387,
+    "val": 6398,
+    "test": 19194,
+    "test_clusters": 479,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30185,
+    "val": 5031,
+    "test": 15093,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 912,
+    "val": 152,
+    "test": 456,
+    "test_clusters": 456,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40233,
+    "val": 6705,
+    "test": 20117,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 780,
+    "val": 129,
+    "test": 391,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 109,
+    "val": 19,
+    "test": 55,
+    "test_clusters": 3,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 98,
+    "val": 16,
+    "test": 50,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 10,
+    "val": 1,
+    "test": 6,
+    "test_clusters": 2,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 943
+ },
+ "metrics": {
+  "n_test": 55362,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5482468305108826,
+  "macro_f1_supported": 0.7032464040214296,
+  "accuracy_seen": 0.6699360572233662,
+  "balanced_accuracy_seen": 0.6423698949353371,
+  "per_class": {
+   "Normal": {
+    "support": 19194,
+    "f1": 0.7275748777506112,
+    "precision": 0.5743711924724049,
+    "recall": 0.9922371574450349,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 15093,
+    "f1": 0.7963137996219282,
+    "precision": 0.9816487037576463,
+    "recall": 0.6698469489167164,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 456,
+    "f1": 0.8576814326107446,
+    "precision": 0.7520661157024794,
+    "recall": 0.9978070175438597,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20117,
+    "f1": 0.4655076812681431,
+    "precision": 0.6769114020110036,
+    "recall": 0.3547248595715067,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 391,
+    "f1": 0.6691542288557214,
+    "precision": 0.6513317191283293,
+    "recall": 0.6879795396419437,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 55,
+    "f1": 0.4067796610169492,
+    "precision": 0.38095238095238093,
+    "recall": 0.43636363636363634,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 50,
+    "f1": 0.46296296296296297,
+    "precision": 0.30120481927710846,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.6097931873479319,
+   "false_alarm_rate": 0.007762842554965094
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 2
+  },
+  "epochs_run": 7,
+  "best_epoch": 3,
+  "val_macro_f1": 0.7893544410614726,
+  "val_curve": [
+   0.43178,
+   0.56558,
+   0.78935,
+   0.66843,
+   0.73562,
+   0.7371,
+   0.69588
+  ],
+  "train_s": 53.2,
+  "wide_fit_s": 13.5,
+  "data_on_gpu": true,
+  "params": 88808,
+  "total_s": 68.1
+ },
+ "pred_file": "closed/insdn/P3/base_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P3|base|s1",
+  "runtime_s": 68.1,
+  "quick": false,
+  "device": "cuda"
+ }
+}

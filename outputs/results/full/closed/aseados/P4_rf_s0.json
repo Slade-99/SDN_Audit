@@ -1,0 +1,115 @@
+{
+ "dataset": "aseados",
+ "protocol": "P4",
+ "model": "rf",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 229679,
+ "split": {
+  "protocol": "P4",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 229679,
+  "n_val": 25519,
+  "n_test": 127600,
+  "val_carved_from_train": true,
+  "per_class": {
+   "Benign": {
+    "train": 151760,
+    "val": 16948,
+    "test": 22118,
+    "test_clusters": 1167,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 18507,
+    "val": 2035,
+    "test": 105482,
+    "test_clusters": 14471,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 44954,
+    "val": 4942,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 7827,
+    "val": 856,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 6631,
+    "val": 738,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 15493
+ },
+ "metrics": {
+  "n_test": 127600,
+  "seen_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.15798294393519655,
+  "macro_f1_supported": 0.15798294393519655,
+  "accuracy_seen": 0.16842476489028213,
+  "balanced_accuracy_seen": 0.4807878467370379,
+  "per_class": {
+   "Benign": {
+    "support": 22118,
+    "f1": 0.31063396629879975,
+    "precision": 0.18533665399571808,
+    "recall": 0.9589022515598156,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 105482,
+    "f1": 0.005331921571593337,
+    "precision": 0.9527027027027027,
+    "recall": 0.002673441914260253,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.1161904400750839,
+   "false_alarm_rate": 0.04109774844018446
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": 0.3,
+   "min_samples_leaf": 5
+  },
+  "fit_s": 12.7,
+  "total_s": 13.6
+ },
+ "pred_file": "closed/aseados/P4/rf_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P4|rf|s0",
+  "runtime_s": 13.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

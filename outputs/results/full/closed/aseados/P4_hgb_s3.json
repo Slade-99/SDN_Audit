@@ -1,0 +1,116 @@
+{
+ "dataset": "aseados",
+ "protocol": "P4",
+ "model": "hgb",
+ "seed": 3,
+ "training_cap_per_class": null,
+ "hp": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 127
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 229679,
+ "split": {
+  "protocol": "P4",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 229679,
+  "n_val": 25519,
+  "n_test": 127600,
+  "val_carved_from_train": true,
+  "per_class": {
+   "Benign": {
+    "train": 151760,
+    "val": 16948,
+    "test": 22118,
+    "test_clusters": 1167,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 18507,
+    "val": 2035,
+    "test": 105482,
+    "test_clusters": 14471,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 44954,
+    "val": 4942,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 7827,
+    "val": 856,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 6631,
+    "val": 738,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 15493
+ },
+ "metrics": {
+  "n_test": 127600,
+  "seen_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.16089357667781629,
+  "macro_f1_supported": 0.16089357667781629,
+  "accuracy_seen": 0.1679858934169279,
+  "balanced_accuracy_seen": 0.47725294311155864,
+  "per_class": {
+   "Benign": {
+    "support": 22118,
+    "f1": 0.31406230161990184,
+    "precision": 0.18810331099759348,
+    "recall": 0.9506284474183923,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 105482,
+    "f1": 0.007724851735730744,
+    "precision": 0.9975609756097561,
+    "recall": 0.0038774388047249767,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.13963519842247968,
+   "false_alarm_rate": 0.04937155258160774
+  }
+ },
+ "fit": {
+  "hp": {
+   "learning_rate": 0.1,
+   "max_leaf_nodes": 127
+  },
+  "fit_s": 3.6,
+  "n_iter": 51,
+  "total_s": 4.0
+ },
+ "pred_file": "closed/aseados/P4/hgb_s3_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P4|hgb|s3",
+  "runtime_s": 4.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

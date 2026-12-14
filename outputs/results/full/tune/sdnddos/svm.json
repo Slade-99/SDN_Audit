@@ -1,0 +1,72 @@
+{
+ "dataset": "sdnddos",
+ "model": "svm",
+ "protocol": "SW:sw1-6>sw7-12",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.5026775380088575,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 0.5,
+    "total_s": 0.5
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.5026775380088575,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 0.4,
+    "total_s": 0.4
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.5026775380088575,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 0.4,
+    "total_s": 0.4
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.5026775380088575,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 0.4,
+    "total_s": 0.4
+   }
+  }
+ ],
+ "best": {
+  "C": 0.01
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "sdnddos",
+  "key": "svm",
+  "runtime_s": 1.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

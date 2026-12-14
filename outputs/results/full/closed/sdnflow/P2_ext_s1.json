@@ -1,0 +1,112 @@
+{
+ "dataset": "sdnflow",
+ "protocol": "P2",
+ "model": "ext",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 385302,
+ "split": {
+  "protocol": "P2",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 385302,
+  "n_val": 64217,
+  "n_test": 192652,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 120636,
+    "val": 20194,
+    "test": 60470,
+    "test_clusters": 2944,
+    "in_train": true
+   },
+   "Attack": {
+    "train": 264666,
+    "val": 44023,
+    "test": 132182,
+    "test_clusters": 20527,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 23471
+ },
+ "metrics": {
+  "n_test": 192652,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9990780025998892,
+  "macro_f1_supported": 0.9990780025998892,
+  "accuracy_seen": 0.9992058218964766,
+  "balanced_accuracy_seen": 0.9990354651476188,
+  "per_class": {
+   "Benign": {
+    "support": 60470,
+    "f1": 0.9987347110923661,
+    "precision": 0.9988916643231708,
+    "recall": 0.9985778071771126,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 132182,
+    "f1": 0.9994212941074123,
+    "precision": 0.9993494754200044,
+    "recall": 0.999493123118125,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.999493123118125,
+   "false_alarm_rate": 0.0014221928228873822
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 10,
+  "best_epoch": 6,
+  "val_macro_f1": 0.9993137853410057,
+  "val_curve": [
+   0.99886,
+   0.99884,
+   0.99774,
+   0.99904,
+   0.99897,
+   0.99931,
+   0.99919,
+   0.99926,
+   0.99924,
+   0.99937
+  ],
+  "train_s": 13.5,
+  "wide_fit_s": 0.7,
+  "data_on_gpu": true,
+  "params": 83810,
+  "total_s": 14.5
+ },
+ "pred_file": "closed/sdnflow/P2/ext_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnflow",
+  "key": "P2|ext|s1",
+  "runtime_s": 14.9,
+  "quick": false,
+  "device": "cuda"
+ }
+}

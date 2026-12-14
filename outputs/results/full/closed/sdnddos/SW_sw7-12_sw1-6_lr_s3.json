@@ -1,0 +1,92 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "SW:sw7-12>sw1-6",
+ "model": "lr",
+ "seed": 3,
+ "training_cap_per_class": null,
+ "hp": {
+  "C": 1.0
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 458787,
+ "split": {
+  "protocol": "SW:sw7-12>sw1-6",
+  "seed": 3,
+  "seed_changes_split": true,
+  "n_train": 458787,
+  "n_val": 65540,
+  "n_test": 524248,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 229226,
+    "val": 32622,
+    "test": 261347,
+    "test_clusters": 263,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 229561,
+    "val": 32918,
+    "test": 262901,
+    "test_clusters": 263,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 263
+ },
+ "metrics": {
+  "n_test": 524248,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.500121856820544,
+  "macro_f1_supported": 0.500121856820544,
+  "accuracy_seen": 0.5001220796264363,
+  "balanced_accuracy_seen": 0.5001284531307203,
+  "per_class": {
+   "Benign": {
+    "support": 261347,
+    "f1": 0.50045558694467,
+    "precision": 0.4986457791233462,
+    "recall": 0.5022785798191676,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 262901,
+    "f1": 0.499788126696418,
+    "precision": 0.5016111296298424,
+    "recall": 0.49797832644227297,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.49797832644227297,
+   "false_alarm_rate": 0.4977214201808324
+  }
+ },
+ "fit": {
+  "hp": {
+   "C": 1.0
+  },
+  "fit_s": 0.1,
+  "total_s": 0.1
+ },
+ "pred_file": "closed/sdnddos/SW_sw7-12-sw1-6/lr_s3_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "SW:sw7-12>sw1-6|lr|s3",
+  "runtime_s": 3.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

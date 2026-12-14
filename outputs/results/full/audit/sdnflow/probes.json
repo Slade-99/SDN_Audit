@@ -1,0 +1,308 @@
+{
+ "dataset": "sdnflow",
+ "model": "decision tree, max_depth=12, one column",
+ "splits": {
+  "P1_random_raw": {
+   "n_train": 397696,
+   "n_test": 198849,
+   "columns": {
+    "id:flow_ID": {
+     "kind": "identifier",
+     "accuracy": 0.6625479635301158,
+     "macro_f1_seen": 0.6602688247454407,
+     "macro_f1_supported": 0.6602688247454407
+    },
+    "id:ipv4_src": {
+     "kind": "identifier",
+     "accuracy": 1.0,
+     "macro_f1_seen": 1.0,
+     "macro_f1_supported": 1.0
+    },
+    "id:ipv4_dst": {
+     "kind": "identifier",
+     "accuracy": 1.0,
+     "macro_f1_seen": 1.0,
+     "macro_f1_supported": 1.0
+    },
+    "id:src_port": {
+     "kind": "identifier",
+     "accuracy": 0.8170873376280494,
+     "macro_f1_seen": 0.7565102589209403,
+     "macro_f1_supported": 0.7565102589209403
+    },
+    "id:dst_port": {
+     "kind": "identifier",
+     "accuracy": 0.8167503985436185,
+     "macro_f1_seen": 0.7691300912919308,
+     "macro_f1_supported": 0.7691300912919308
+    },
+    "Category": {
+     "kind": "identifier",
+     "accuracy": 1.0,
+     "macro_f1_seen": 1.0,
+     "macro_f1_supported": 1.0
+    },
+    "eth_type": {
+     "kind": "behavioural",
+     "accuracy": 0.6659475280237769,
+     "macro_f1_seen": 0.3997409983336956,
+     "macro_f1_supported": 0.3997409983336956
+    },
+    "ip_proto": {
+     "kind": "behavioural",
+     "accuracy": 0.7385151547153871,
+     "macro_f1_seen": 0.609761308565155,
+     "macro_f1_supported": 0.609761308565155
+    },
+    "flow_duration": {
+     "kind": "behavioural",
+     "accuracy": 0.6823217617388069,
+     "macro_f1_seen": 0.5247498373475976,
+     "macro_f1_supported": 0.5247498373475976
+    },
+    "tot_len_pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7781784167886185,
+     "macro_f1_seen": 0.7115158794626562,
+     "macro_f1_supported": 0.7115158794626562
+    },
+    "tot_pkts": {
+     "kind": "behavioural",
+     "accuracy": 0.7125255847401797,
+     "macro_f1_seen": 0.6228486021175417,
+     "macro_f1_supported": 0.6228486021175417
+    },
+    "flow_byts_s": {
+     "kind": "behavioural",
+     "accuracy": 0.6736066060176314,
+     "macro_f1_seen": 0.45995731620842534,
+     "macro_f1_supported": 0.45995731620842534
+    },
+    "flow_pkts_s": {
+     "kind": "behavioural",
+     "accuracy": 0.6762468003359333,
+     "macro_f1_seen": 0.4930370152041616,
+     "macro_f1_supported": 0.4930370152041616
+    },
+    "pkt_size_average": {
+     "kind": "behavioural",
+     "accuracy": 0.7573133382616961,
+     "macro_f1_seen": 0.6710408767434193,
+     "macro_f1_supported": 0.6710408767434193
+    },
+    "fwd_header_len": {
+     "kind": "behavioural",
+     "accuracy": 0.7279594063837385,
+     "macro_f1_seen": 0.6213558562984579,
+     "macro_f1_supported": 0.6213558562984579
+    },
+    "Byts_max_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.7802503407107906,
+     "macro_f1_seen": 0.7072838636009482,
+     "macro_f1_supported": 0.7072838636009482
+    },
+    "Byts_min_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.7281806798123199,
+     "macro_f1_seen": 0.6020988856558622,
+     "macro_f1_supported": 0.6020988856558622
+    },
+    "Byts_mean_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.747738233533988,
+     "macro_f1_seen": 0.6509184143137964,
+     "macro_f1_supported": 0.6509184143137964
+    },
+    "Byts_std_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.7203204441561185,
+     "macro_f1_seen": 0.5705629207738567,
+     "macro_f1_supported": 0.5705629207738567
+    },
+    "Pkts_max_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.721029524915891,
+     "macro_f1_seen": 0.5811556502672022,
+     "macro_f1_supported": 0.5811556502672022
+    },
+    "Pkts_mean_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.708663357623121,
+     "macro_f1_seen": 0.5541255524357153,
+     "macro_f1_supported": 0.5541255524357153
+    },
+    "Pkts_min_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.6853089530246569,
+     "macro_f1_seen": 0.48472906615633315,
+     "macro_f1_supported": 0.48472906615633315
+    },
+    "Pkts_std_interval_2s": {
+     "kind": "behavioural",
+     "accuracy": 0.709518277688095,
+     "macro_f1_seen": 0.5471137796443056,
+     "macro_f1_supported": 0.5471137796443056
+    },
+    "active_max": {
+     "kind": "behavioural",
+     "accuracy": 0.6661637725107996,
+     "macro_f1_seen": 0.40052631471634065,
+     "macro_f1_supported": 0.40052631471634065
+    },
+    "active_mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6669130848030415,
+     "macro_f1_seen": 0.4071247330818475,
+     "macro_f1_supported": 0.4071247330818475
+    },
+    "active_min": {
+     "kind": "behavioural",
+     "accuracy": 0.666128569919889,
+     "macro_f1_seen": 0.4003693768956715,
+     "macro_f1_supported": 0.4003693768956715
+    },
+    "active_std": {
+     "kind": "behavioural",
+     "accuracy": 0.6665711167770519,
+     "macro_f1_seen": 0.4050200613248447,
+     "macro_f1_supported": 0.4050200613248447
+    },
+    "idle_max": {
+     "kind": "behavioural",
+     "accuracy": 0.6724147468682267,
+     "macro_f1_seen": 0.45348059327498536,
+     "macro_f1_supported": 0.45348059327498536
+    },
+    "idle_mean": {
+     "kind": "behavioural",
+     "accuracy": 0.6733300142319046,
+     "macro_f1_seen": 0.44568335653948943,
+     "macro_f1_supported": 0.44568335653948943
+    },
+    "idle_min": {
+     "kind": "behavioural",
+     "accuracy": 0.6731489723357925,
+     "macro_f1_seen": 0.43691848811836914,
+     "macro_f1_supported": 0.43691848811836914
+    },
+    "idle_std": {
+     "kind": "behavioural",
+     "accuracy": 0.6684821145693466,
+     "macro_f1_seen": 0.4134280773615919,
+     "macro_f1_supported": 0.4134280773615919
+    },
+    "TnBPDstIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.8609698816690051,
+     "macro_f1_seen": 0.8287492474343316,
+     "macro_f1_supported": 0.8287492474343316
+    },
+    "TnBPSrcIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.7571423542487012,
+     "macro_f1_seen": 0.6721012668198717,
+     "macro_f1_supported": 0.6721012668198717
+    },
+    "TnPPDstIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.8330190244859165,
+     "macro_f1_seen": 0.7896372721371493,
+     "macro_f1_supported": 0.7896372721371493
+    },
+    "TnPPSrcIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.7162369436104783,
+     "macro_f1_seen": 0.6180266038768709,
+     "macro_f1_supported": 0.6180266038768709
+    },
+    "TnPPerDport": {
+     "kind": "host aggregate",
+     "accuracy": 0.7261691031888519,
+     "macro_f1_seen": 0.6375375723087301,
+     "macro_f1_supported": 0.6375375723087301
+    },
+    "Tn_FlowsPDstIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.7995966788869947,
+     "macro_f1_seen": 0.7577267780245529,
+     "macro_f1_supported": 0.7577267780245529
+    },
+    "Tn_FlowsPSrcIP": {
+     "kind": "host aggregate",
+     "accuracy": 0.7925813054126498,
+     "macro_f1_seen": 0.7690407259397435,
+     "macro_f1_supported": 0.7690407259397435
+    }
+   },
+   "best_behavioural": {
+    "column": "tot_len_pkts",
+    "macro_f1_seen": 0.7115158794626562
+   }
+  }
+ },
+ "key_by_class": {
+  "Category": {
+   "DNS": {
+    "Attack": 0,
+    "Benign": 53551
+   },
+   "FTP": {
+    "Attack": 0,
+    "Benign": 91
+   },
+   "HTTP": {
+    "Attack": 0,
+    "Benign": 164974
+   },
+   "ICMP": {
+    "Attack": 0,
+    "Benign": 305
+   },
+   "NTP": {
+    "Attack": 0,
+    "Benign": 23
+   },
+   "SSH": {
+    "Attack": 0,
+    "Benign": 1133
+   },
+   "STREAMING": {
+    "Attack": 0,
+    "Benign": 1487
+   },
+   "ddos": {
+    "Attack": 74644,
+    "Benign": 0
+   },
+   "dos": {
+    "Attack": 123807,
+    "Benign": 0
+   },
+   "password-guessing": {
+    "Attack": 67288,
+    "Benign": 0
+   },
+   "probe": {
+    "Attack": 151456,
+    "Benign": 0
+   },
+   "sql_injection": {
+    "Attack": 17787,
+    "Benign": 0
+   },
+   "u2r": {
+    "Attack": 6282,
+    "Benign": 0
+   }
+  }
+ },
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnflow",
+  "key": "probes",
+  "runtime_s": 8.9,
+  "quick": false,
+  "device": "cuda"
+ }
+}

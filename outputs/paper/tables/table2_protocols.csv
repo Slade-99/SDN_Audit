@@ -1,0 +1,18 @@
+Dataset,Protocol,Runs,Classes scored,RF macro-F1,RF macro-F1 (all seen classes),v11 RF (seen),Best other model
+InSDN,Random,5,"BFA, DDoS, DoS, Normal, Probe",0.981 ± 0.003,0.911 ± 0.051,0.915,kNN 0.976
+InSDN,Time-ordered per capture,5,"BFA, DDoS, DoS, Normal, Probe",0.908 ± 0.002,0.792 ± 0.021,,Linear SVM 0.889
+InSDN,Time-ordered,5,"BFA, DDoS, DoS, Normal, Probe",0.689 ± 0.002,0.680 ± 0.005,0.696,Base hybrid 0.747
+InSDN,Host-pair disjoint,5,"DDoS, Normal, Probe",0.900 ± 0.264,0.535 ± 0.171,0.572,MLP 0.942
+InSDN,Time + host-pair disjoint,5,"DDoS, Normal",0.936 ± 0.148,0.520 ± 0.165,,kNN 0.944
+InSDN,Capture OVS→Metasploitable,5,"BFA, DDoS, DoS, Normal, Probe",0.344 ± 0.013,0.344 ± 0.013,0.332,Linear SVM 0.372
+InSDN,Capture Metasploitable→OVS,5,"BFA, DoS, Normal, Probe",0.331 ± 0.035,0.406 ± 0.030,0.432,Linear SVM 0.396
+LAN-SDN-NIDS,Random,5,"DDoS, Hijack, Injection, Linkfab, Normal, PortScan",0.952 ± 0.001,0.952 ± 0.001,0.899,kNN 0.946
+LAN-SDN-NIDS,Leave-one-topology-out,25,"DDoS, Hijack, Injection, Linkfab, Normal, PortScan",0.912 ± 0.024,0.912 ± 0.024,0.882,Extended hybrid 0.920
+ASEADOS-SDN-IoT,Random,5,"Benign, Bot, DDoS, Dos, Prob",0.683 ± 0.002,0.683 ± 0.002,0.63,Extended hybrid 0.646
+ASEADOS-SDN-IoT,Time-ordered,5,"Benign, Bot, DDoS, Dos, Prob",0.602 ± 0.001,0.602 ± 0.001,0.638,Extended hybrid 0.607
+ASEADOS-SDN-IoT,Host-pair disjoint,5,"Benign, Bot, DDoS, Dos, Prob",0.487 ± 0.035,0.487 ± 0.035,0.547,MLP 0.483
+ASEADOS-SDN-IoT,Time + host-pair disjoint,5,"Benign, Bot, DDoS, Dos, Prob",0.418 ± 0.029,0.418 ± 0.029,,Linear SVM 0.406
+SDN-DDoS Traffic,Random,5,"Benign, DDoS",0.500 ± 0.001,0.500 ± 0.001,0.5,kNN 0.501
+SDN-DDoS Traffic,Held-out switches,10,"Benign, DDoS",0.500 ± 0.001,0.500 ± 0.001,0.5,kNN 0.501
+SDNFlow,Random,5,"Attack, Benign",0.999 ± 0.000,0.999 ± 0.000,,Hist. gradient boosting 1.000
+SDNFlow,Host-pair disjoint,5,"Attack, Benign",0.996 ± 0.002,0.996 ± 0.002,,1D-CNN 0.998

@@ -1,0 +1,161 @@
+{
+ "dataset": "sdnflow",
+ "variant": "P1_noident",
+ "seed": 4,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "eth_type",
+  "ip_proto",
+  "flow_duration",
+  "tot_len_pkts",
+  "tot_pkts",
+  "flow_byts_s",
+  "flow_pkts_s",
+  "pkt_size_average",
+  "fwd_header_len",
+  "Byts_max_interval_2s",
+  "Byts_min_interval_2s",
+  "Byts_mean_interval_2s",
+  "Byts_std_interval_2s",
+  "Pkts_max_interval_2s",
+  "Pkts_mean_interval_2s",
+  "Pkts_min_interval_2s",
+  "Pkts_std_interval_2s",
+  "active_max",
+  "active_mean",
+  "active_min",
+  "active_std",
+  "idle_max",
+  "idle_mean",
+  "idle_min",
+  "idle_std",
+  "TnBPDstIP",
+  "TnBPSrcIP",
+  "TnPPDstIP",
+  "TnPPSrcIP",
+  "TnPPerDport",
+  "Tn_FlowsPDstIP",
+  "Tn_FlowsPSrcIP"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "rows": "raw valid rows, duplicates kept",
+  "n_train": 397696,
+  "n_test": 198849
+ },
+ "metrics": {
+  "n_test": 198849,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9994912869722004,
+  "macro_f1_supported": 0.9994912869722004,
+  "accuracy_seen": 0.9995473952597197,
+  "balanced_accuracy_seen": 0.9994500480430023,
+  "per_class": {
+   "Benign": {
+    "support": 66416,
+    "f1": 0.999322340185227,
+    "precision": 0.9994879055336325,
+    "recall": 0.9991568296795953,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 132433,
+    "f1": 0.9996602337591737,
+    "precision": 0.9995772149031746,
+    "recall": 0.9997432664064093,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9997432664064093,
+   "false_alarm_rate": 0.0008431703204047217
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 738.75,
+  "max_nodes": 975
+ },
+ "top_importances": [
+  {
+   "feature": "Tn_FlowsPDstIP",
+   "importance": 0.24103434627801384
+  },
+  {
+   "feature": "TnPPDstIP",
+   "importance": 0.15881566647935566
+  },
+  {
+   "feature": "TnBPDstIP",
+   "importance": 0.15763962523823463
+  },
+  {
+   "feature": "Tn_FlowsPSrcIP",
+   "importance": 0.15239080022762408
+  },
+  {
+   "feature": "TnBPSrcIP",
+   "importance": 0.08022584379199989
+  },
+  {
+   "feature": "TnPPSrcIP",
+   "importance": 0.05852632596427856
+  },
+  {
+   "feature": "TnPPerDport",
+   "importance": 0.04808085707170507
+  },
+  {
+   "feature": "ip_proto",
+   "importance": 0.035922028430032865
+  },
+  {
+   "feature": "Pkts_max_interval_2s",
+   "importance": 0.011693793796350526
+  },
+  {
+   "feature": "tot_len_pkts",
+   "importance": 0.007385257830037137
+  },
+  {
+   "feature": "pkt_size_average",
+   "importance": 0.007238658287725296
+  },
+  {
+   "feature": "tot_pkts",
+   "importance": 0.0065379693584397105
+  },
+  {
+   "feature": "fwd_header_len",
+   "importance": 0.006140805310554836
+  },
+  {
+   "feature": "Byts_max_interval_2s",
+   "importance": 0.005316696264296896
+  },
+  {
+   "feature": "flow_duration",
+   "importance": 0.003347002385162634
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnflow",
+  "key": "ladder|P1_noident|s4",
+  "runtime_s": 6.2,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

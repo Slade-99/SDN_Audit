@@ -1,0 +1,145 @@
+{
+ "dataset": "sdnflow",
+ "model": "base",
+ "protocol": "P5",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "lr": 0.001,
+    "width": 1
+   },
+   "val_macro_f1": 0.9980676283128014,
+   "fit": {
+    "hp": {
+     "lr": 0.001,
+     "width": 1
+    },
+    "epochs_run": 8,
+    "best_epoch": 7,
+    "val_macro_f1": 0.9980676283128014,
+    "val_curve": [
+     0.99243,
+     0.9958,
+     0.9968,
+     0.9971,
+     0.99779,
+     0.99771,
+     0.99807,
+     0.99812
+    ],
+    "train_s": 60.1,
+    "wide_fit_s": 13.0,
+    "data_on_gpu": true,
+    "params": 46626,
+    "total_s": 74.0
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.001,
+    "width": 2
+   },
+   "val_macro_f1": 0.9982885641072254,
+   "fit": {
+    "hp": {
+     "lr": 0.001,
+     "width": 2
+    },
+    "epochs_run": 8,
+    "best_epoch": 7,
+    "val_macro_f1": 0.9982885641072254,
+    "val_curve": [
+     0.99351,
+     0.99707,
+     0.99763,
+     0.99776,
+     0.99774,
+     0.99812,
+     0.99829,
+     0.99812
+    ],
+    "train_s": 76.9,
+    "wide_fit_s": 11.7,
+    "data_on_gpu": true,
+    "params": 88034,
+    "total_s": 89.7
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.003,
+    "width": 1
+   },
+   "val_macro_f1": 0.9984542712045608,
+   "fit": {
+    "hp": {
+     "lr": 0.003,
+     "width": 1
+    },
+    "epochs_run": 8,
+    "best_epoch": 8,
+    "val_macro_f1": 0.9984542712045608,
+    "val_curve": [
+     0.99619,
+     0.99691,
+     0.99598,
+     0.99754,
+     0.99807,
+     0.99823,
+     0.99832,
+     0.99845
+    ],
+    "train_s": 60.0,
+    "wide_fit_s": 14.0,
+    "data_on_gpu": true,
+    "params": 46626,
+    "total_s": 75.0
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.003,
+    "width": 2
+   },
+   "val_macro_f1": 0.998343952275627,
+   "fit": {
+    "hp": {
+     "lr": 0.003,
+     "width": 2
+    },
+    "epochs_run": 8,
+    "best_epoch": 7,
+    "val_macro_f1": 0.998343952275627,
+    "val_curve": [
+     0.98833,
+     0.99605,
+     0.99143,
+     0.99683,
+     0.99702,
+     0.99774,
+     0.99834,
+     0.99807
+    ],
+    "train_s": 77.0,
+    "wide_fit_s": 11.5,
+    "data_on_gpu": true,
+    "params": 88034,
+    "total_s": 89.5
+   }
+  }
+ ],
+ "best": {
+  "lr": 0.003,
+  "width": 1
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "sdnflow",
+  "key": "base",
+  "runtime_s": 328.2,
+  "quick": false,
+  "device": "cuda"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "dataset": "aseados",
+ "model": "svm",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.5523660748500295,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 27.7,
+    "total_s": 27.7
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.5415366356883208,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 59.5,
+    "total_s": 59.5
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.5428454608782383,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 173.0,
+    "total_s": 173.1
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.5392424474666391,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 227.3,
+    "total_s": 227.3
+   }
+  }
+ ],
+ "best": {
+  "C": 0.01
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "aseados",
+  "key": "svm",
+  "runtime_s": 487.6,
+  "quick": false,
+  "device": "cuda"
+ }
+}

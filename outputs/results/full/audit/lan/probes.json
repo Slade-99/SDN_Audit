@@ -1,0 +1,512 @@
+{
+ "dataset": "lan",
+ "model": "decision tree, max_depth=12, one column",
+ "splits": {
+  "P1_random_raw": {
+   "n_train": 675035,
+   "n_test": 337518,
+   "columns": {
+    "topology": {
+     "kind": "identifier",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "fw_packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9683927968286136,
+     "macro_f1_seen": 0.31469241587888747,
+     "macro_f1_supported": 0.31469241587888747
+    },
+    "bk_packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "fw_bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.9751746573516079,
+     "macro_f1_seen": 0.57980836654048,
+     "macro_f1_supported": 0.57980836654048
+    },
+    "bk_bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.9674417364407232,
+     "macro_f1_seen": 0.2826767728783768,
+     "macro_f1_supported": 0.2826767728783768
+    },
+    "packet_size_max": {
+     "kind": "behavioural",
+     "accuracy": 0.9677143144958195,
+     "macro_f1_seen": 0.34159992051336147,
+     "macro_f1_supported": 0.34159992051336147
+    },
+    "packet_size_min": {
+     "kind": "behavioural",
+     "accuracy": 0.9677143144958195,
+     "macro_f1_seen": 0.34159992051336147,
+     "macro_f1_supported": 0.34159992051336147
+    },
+    "packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9659810736020005,
+     "macro_f1_seen": 0.2760621492694345,
+     "macro_f1_supported": 0.2760621492694345
+    },
+    "bytes_total": {
+     "kind": "behavioural",
+     "accuracy": 0.9712785688466985,
+     "macro_f1_seen": 0.5097273862319515,
+     "macro_f1_supported": 0.5097273862319515
+    },
+    "arp_opcode": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "interarrival_time_mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9673972943665227,
+     "macro_f1_seen": 0.31858138721155665,
+     "macro_f1_supported": 0.31858138721155665
+    },
+    "interarrival_time_stddev": {
+     "kind": "behavioural",
+     "accuracy": 0.9662477260472034,
+     "macro_f1_seen": 0.29127041777721824,
+     "macro_f1_supported": 0.29127041777721824
+    },
+    "fw_bytes_mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9696371749062273,
+     "macro_f1_seen": 0.35825292617535665,
+     "macro_f1_supported": 0.35825292617535665
+    },
+    "fw_bytes_median": {
+     "kind": "behavioural",
+     "accuracy": 0.9696608773458009,
+     "macro_f1_seen": 0.35848034899548625,
+     "macro_f1_supported": 0.35848034899548625
+    },
+    "fw_bytes_stddev": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "bk_bytes_mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "bk_bytes_median": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "bk_bytes_stddev": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "flow_reversals": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "active_time": {
+     "kind": "behavioural",
+     "accuracy": 0.963228627806517,
+     "macro_f1_seen": 0.23438820296560384,
+     "macro_f1_supported": 0.23438820296560384
+    },
+    "idle_time": {
+     "kind": "behavioural",
+     "accuracy": 0.9633412143944916,
+     "macro_f1_seen": 0.1849682688081845,
+     "macro_f1_supported": 0.1849682688081845
+    },
+    "duration": {
+     "kind": "behavioural",
+     "accuracy": 0.963228627806517,
+     "macro_f1_seen": 0.23438820296560384,
+     "macro_f1_supported": 0.23438820296560384
+    },
+    "packets_per_second": {
+     "kind": "behavioural",
+     "accuracy": 0.9674298852209363,
+     "macro_f1_seen": 0.3378087597218291,
+     "macro_f1_supported": 0.3378087597218291
+    },
+    "bytes_per_second": {
+     "kind": "behavioural",
+     "accuracy": 0.9668639894761168,
+     "macro_f1_seen": 0.5237542758981034,
+     "macro_f1_supported": 0.5237542758981034
+    },
+    "packet_size_range": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "forward_to_backward_packet_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "forward_to_backward_byte_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFqty": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFqty_packetin": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OF_flow_mod": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_qty": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OF_first_seen_delay": {
+     "kind": "behavioural",
+     "accuracy": 0.9634182473231058,
+     "macro_f1_seen": 0.16356138902763337,
+     "macro_f1_supported": 0.16356138902763337
+    },
+    "OF_activity_per_s": {
+     "kind": "behavioural",
+     "accuracy": 0.9629204960920603,
+     "macro_f1_seen": 0.23816941871661876,
+     "macro_f1_supported": 0.23816941871661876
+    },
+    "OF_to_packet_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9660462553108279,
+     "macro_f1_seen": 0.32519034690990717,
+     "macro_f1_supported": 0.32519034690990717
+    },
+    "OF_to_byte_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9691453492850751,
+     "macro_f1_seen": 0.478695111726066,
+     "macro_f1_supported": 0.478695111726066
+    },
+    "OF_packetin_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9633886192736387,
+     "macro_f1_seen": 0.179165226856311,
+     "macro_f1_supported": 0.179165226856311
+    },
+    "new_mac_ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.9634182473231058,
+     "macro_f1_seen": 0.16382578762097072,
+     "macro_f1_supported": 0.16382578762097072
+    },
+    "last_layer=0x0006": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=0x0007": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=ARP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=Chargen": {
+     "kind": "behavioural",
+     "accuracy": 0.9636315692792681,
+     "macro_f1_seen": 0.18111327341804015,
+     "macro_f1_supported": 0.18111327341804015
+    },
+    "last_layer=DAYTIME": {
+     "kind": "behavioural",
+     "accuracy": 0.9638478540403771,
+     "macro_f1_seen": 0.1964992879350321,
+     "macro_f1_supported": 0.1964992879350321
+    },
+    "last_layer=DNS": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=ECHO": {
+     "kind": "behavioural",
+     "accuracy": 0.9640967296558999,
+     "macro_f1_seen": 0.21354133287517255,
+     "macro_f1_supported": 0.21354133287517255
+    },
+    "last_layer=ENIP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=Elasticsearch": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=FTP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=FTP-DATA": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=HCrt": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=HTTP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=ICMP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=LLDP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=MANOLITO": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=PNIO": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=RTP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=SSH": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=SSHv2": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=TCP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=TELNET": {
+     "kind": "behavioural",
+     "accuracy": 0.9634952802517199,
+     "macro_f1_seen": 0.16880820818112366,
+     "macro_f1_supported": 0.16880820818112366
+    },
+    "last_layer=TIME": {
+     "kind": "behavioural",
+     "accuracy": 0.9634597265923596,
+     "macro_f1_seen": 0.16437399024653437,
+     "macro_f1_supported": 0.16437399024653437
+    },
+    "last_layer=TZSP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=UDP": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "last_layer=XTACACS": {
+     "kind": "behavioural",
+     "accuracy": 0.9634508381775194,
+     "macro_f1_seen": 0.1640498515989467,
+     "macro_f1_supported": 0.1640498515989467
+    },
+    "eth_type=0x0800": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "eth_type=0x0806": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "eth_type=0x88cc": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=BARRIER_REPLY": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=BARRIER_REQUEST": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=FLOW_MOD": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=NONE": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=PACKET_IN": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=PACKET_OUT": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=QUEUE_GET_CONFIG_REPLY": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    },
+    "OFpredominant_type=QUEUE_GET_CONFIG_REQUEST": {
+     "kind": "behavioural",
+     "accuracy": 0.9634478753725727,
+     "macro_f1_seen": 0.16356395085350464,
+     "macro_f1_supported": 0.16356395085350464
+    }
+   },
+   "best_behavioural": {
+    "column": "fw_bytes",
+    "macro_f1_seen": 0.57980836654048
+   }
+  }
+ },
+ "key_by_class": {
+  "topology": {
+   "Linear": {
+    "DDoS": 1629,
+    "Hijack": 2001,
+    "Injection": 2817,
+    "Linkfab": 1960,
+    "Normal": 226809,
+    "PortScan": 1185
+   },
+   "Mesh": {
+    "DDoS": 955,
+    "Hijack": 1169,
+    "Injection": 2264,
+    "Linkfab": 2170,
+    "Normal": 225402,
+    "PortScan": 640
+   },
+   "Star": {
+    "DDoS": 999,
+    "Hijack": 1223,
+    "Injection": 2370,
+    "Linkfab": 2154,
+    "Normal": 184260,
+    "PortScan": 658
+   },
+   "Subnets": {
+    "DDoS": 1632,
+    "Hijack": 2004,
+    "Injection": 2759,
+    "Linkfab": 2155,
+    "Normal": 224105,
+    "PortScan": 1147
+   },
+   "Tree": {
+    "DDoS": 1612,
+    "Hijack": 2006,
+    "Injection": 2516,
+    "Linkfab": 196,
+    "Normal": 223155,
+    "PortScan": 1107
+   }
+  }
+ },
+ "unit": {
+  "stage": "audit",
+  "dataset": "lan",
+  "key": "probes",
+  "runtime_s": 19.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

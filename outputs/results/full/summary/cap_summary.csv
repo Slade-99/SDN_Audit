@@ -1,0 +1,2 @@
+dataset,protocol,model,n,macro_f1_supported_mean,macro_f1_supported_ci
+insdn,P2,rf,5,0.9694057377751306,"[0.962427228449835, 0.9763842471004263]"

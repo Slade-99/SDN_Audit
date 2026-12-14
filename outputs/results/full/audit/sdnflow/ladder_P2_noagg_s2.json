@@ -1,0 +1,176 @@
+{
+ "dataset": "sdnflow",
+ "variant": "P2_noagg",
+ "seed": 2,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "eth_type",
+  "ip_proto",
+  "flow_duration",
+  "tot_len_pkts",
+  "tot_pkts",
+  "flow_byts_s",
+  "flow_pkts_s",
+  "pkt_size_average",
+  "fwd_header_len",
+  "Byts_max_interval_2s",
+  "Byts_min_interval_2s",
+  "Byts_mean_interval_2s",
+  "Byts_std_interval_2s",
+  "Pkts_max_interval_2s",
+  "Pkts_mean_interval_2s",
+  "Pkts_min_interval_2s",
+  "Pkts_std_interval_2s",
+  "active_max",
+  "active_mean",
+  "active_min",
+  "active_std",
+  "idle_max",
+  "idle_mean",
+  "idle_min",
+  "idle_std"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "protocol": "P2",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 385302,
+  "n_val": 64217,
+  "n_test": 192652,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 120531,
+    "val": 20041,
+    "test": 60728,
+    "test_clusters": 2945,
+    "in_train": true
+   },
+   "Attack": {
+    "train": 264771,
+    "val": 44176,
+    "test": 131924,
+    "test_clusters": 20537,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 23482
+ },
+ "metrics": {
+  "n_test": 192652,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.8923016336150578,
+  "macro_f1_supported": 0.8923016336150578,
+  "accuracy_seen": 0.9102423021821731,
+  "balanced_accuracy_seen": 0.8795288409827671,
+  "per_class": {
+   "Benign": {
+    "support": 60728,
+    "f1": 0.8483450562172212,
+    "precision": 0.9075130408676398,
+    "recall": 0.7964201027532605,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 131924,
+    "f1": 0.9362582110128943,
+    "precision": 0.9112860402703827,
+    "recall": 0.9626375792122738,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9626375792122738,
+   "false_alarm_rate": 0.20357989724673956
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 12253.17,
+  "max_nodes": 12937
+ },
+ "top_importances": [
+  {
+   "feature": "ip_proto",
+   "importance": 0.18062983213326336
+  },
+  {
+   "feature": "tot_len_pkts",
+   "importance": 0.09770902723069312
+  },
+  {
+   "feature": "Byts_max_interval_2s",
+   "importance": 0.09766712930081704
+  },
+  {
+   "feature": "flow_duration",
+   "importance": 0.09486610348164297
+  },
+  {
+   "feature": "pkt_size_average",
+   "importance": 0.09271785195234054
+  },
+  {
+   "feature": "Pkts_max_interval_2s",
+   "importance": 0.06474795810571371
+  },
+  {
+   "feature": "flow_byts_s",
+   "importance": 0.04775196734680387
+  },
+  {
+   "feature": "tot_pkts",
+   "importance": 0.04754168870079013
+  },
+  {
+   "feature": "fwd_header_len",
+   "importance": 0.047251252181145176
+  },
+  {
+   "feature": "flow_pkts_s",
+   "importance": 0.04444231021406592
+  },
+  {
+   "feature": "Byts_mean_interval_2s",
+   "importance": 0.04333804840565918
+  },
+  {
+   "feature": "Byts_min_interval_2s",
+   "importance": 0.029587347412840886
+  },
+  {
+   "feature": "Byts_std_interval_2s",
+   "importance": 0.026186876882406708
+  },
+  {
+   "feature": "Pkts_std_interval_2s",
+   "importance": 0.015604327089608292
+  },
+  {
+   "feature": "Pkts_mean_interval_2s",
+   "importance": 0.015311878958918652
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnflow",
+  "key": "ladder|P2_noagg|s2",
+  "runtime_s": 7.3,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "dataset": "lan",
+ "protocol": "P2",
+ "model": "base",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 662134,
+ "split": {
+  "protocol": "P2",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 662134,
+  "n_val": 110356,
+  "n_test": 331068,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 637529,
+    "val": 106276,
+    "test": 318796,
+    "test_clusters": 166,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 4035,
+    "val": 696,
+    "test": 2096,
+    "test_clusters": 41,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 2873,
+    "val": 451,
+    "test": 1413,
+    "test_clusters": 46,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 5051,
+    "val": 821,
+    "test": 2531,
+    "test_clusters": 32,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 7632,
+    "val": 1277,
+    "test": 3789,
+    "test_clusters": 40,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5014,
+    "val": 835,
+    "test": 2443,
+    "test_clusters": 31,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 166
+ },
+ "metrics": {
+  "n_test": 331068,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9252159076299046,
+  "macro_f1_supported": 0.9252159076299046,
+  "accuracy_seen": 0.9843959549095654,
+  "balanced_accuracy_seen": 0.9871173184703478,
+  "per_class": {
+   "Normal": {
+    "support": 318796,
+    "f1": 0.9918660642465561,
+    "precision": 0.999464942592799,
+    "recall": 0.9843818617548526,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 2096,
+    "f1": 0.9954469206805655,
+    "precision": 1.0,
+    "recall": 0.9909351145038168,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 1413,
+    "f1": 0.9891494574728736,
+    "precision": 0.9785318559556787,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 2531,
+    "f1": 0.9998024105907923,
+    "precision": 1.0,
+    "recall": 0.9996048992493086,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 3789,
+    "f1": 0.5931301402999516,
+    "precision": 0.4270289097875305,
+    "recall": 0.9707046714172605,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 2443,
+    "f1": 0.9819004524886877,
+    "precision": 0.9867713931376602,
+    "recall": 0.9770773638968482,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9863102998696219,
+   "false_alarm_rate": 0.015618138245147366
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 11,
+  "best_epoch": 7,
+  "val_macro_f1": 0.9227830025227283,
+  "val_curve": [
+   0.87929,
+   0.90412,
+   0.90659,
+   0.91039,
+   0.9047,
+   0.91271,
+   0.92278,
+   0.91729,
+   0.92198,
+   0.89979,
+   0.91807
+  ],
+  "train_s": 541.6,
+  "wide_fit_s": 15.2,
+  "data_on_gpu": true,
+  "params": 88550,
+  "total_s": 566.5
+ },
+ "pred_file": "closed/lan/P2/base_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "lan",
+  "key": "P2|base|s1",
+  "runtime_s": 568.1,
+  "quick": false,
+  "device": "cuda"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "P2",
+ "model": "ext",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 629145,
+ "split": {
+  "protocol": "P2",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 629145,
+  "n_val": 104857,
+  "n_test": 314573,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 313534,
+    "val": 52616,
+    "test": 157045,
+    "test_clusters": 158,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 315611,
+    "val": 52241,
+    "test": 157528,
+    "test_clusters": 158,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 158
+ },
+ "metrics": {
+  "n_test": 314573,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.4784351113707517,
+  "macro_f1_supported": 0.4784351113707517,
+  "accuracy_seen": 0.5000905990024573,
+  "balanced_accuracy_seen": 0.5004046426357878,
+  "per_class": {
+   "Benign": {
+    "support": 157045,
+    "f1": 0.5847118350445768,
+    "precision": 0.49951946288132765,
+    "recall": 0.7049380750740234,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 157528,
+    "f1": 0.3721583876969266,
+    "precision": 0.5014524562649281,
+    "recall": 0.2958712101975522,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.2958712101975522,
+   "false_alarm_rate": 0.2950619249259766
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 2
+  },
+  "epochs_run": 6,
+  "best_epoch": 2,
+  "val_macro_f1": 0.48039602751807897,
+  "val_curve": [
+   0.35889,
+   0.4804,
+   0.33258,
+   0.33254,
+   0.33254,
+   0.47515
+  ],
+  "train_s": 98.3,
+  "wide_fit_s": 1.0,
+  "data_on_gpu": true,
+  "params": 83234,
+  "total_s": 101.6
+ },
+ "pred_file": "closed/sdnddos/P2/ext_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "P2|ext|s2",
+  "runtime_s": 102.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

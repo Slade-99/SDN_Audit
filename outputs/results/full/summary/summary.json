@@ -1,0 +1,50 @@
+{
+ "generated": "2026-12-13T18:38:46+00:00",
+ "mode": "full",
+ "closed": {
+  "n_runs": 782
+ },
+ "timing_units": {
+  "latency": "ms per flow (batch 1)",
+  "throughput": "flows/s (batch 4096)",
+  "size": "kB",
+  "scores": "microseconds per flow (batch 4096, 1 thread)"
+ },
+ "flow_rates": {
+  "insdn": {
+   "per_second_bins_on_second_resolution_rows": {
+    "rows": 85811,
+    "mean": 117.06821282401091,
+    "p99": 2194.1999999999844,
+    "max": 3943.0
+   },
+   "per_minute_bins_all_rows_as_flows_per_s": {
+    "mean": 8.049836142322098,
+    "p99": 202.2248333333333,
+    "max": 806.85
+   },
+   "note": "InSDN stores most timestamps at minute resolution; per-second rates use only rows with seconds"
+  },
+  "aseados": {
+   "per_second_bins_on_second_resolution_rows": {
+    "rows": 456974,
+    "mean": 20.636470375722542,
+    "p99": 266.5699999999997,
+    "max": 572.0
+   },
+   "per_minute_bins_all_rows_as_flows_per_s": {
+    "mean": 9.27677628907836,
+    "p99": 118.51666666666627,
+    "max": 308.1333333333333
+   },
+   "note": "InSDN stores most timestamps at minute resolution; per-second rates use only rows with seconds"
+  }
+ },
+ "score_us_per_flow": {
+  "gate_nll": 1.8031738306945044,
+  "energy": 0.1616699236706154,
+  "msp": 0.07631835785559815,
+  "mahalanobis": 22.000219729534365
+ },
+ "failed_units": []
+}

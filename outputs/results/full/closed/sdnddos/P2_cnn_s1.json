@@ -1,0 +1,111 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "P2",
+ "model": "cnn",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 629145,
+ "split": {
+  "protocol": "P2",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 629145,
+  "n_val": 104857,
+  "n_test": 314573,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 314034,
+    "val": 52131,
+    "test": 157030,
+    "test_clusters": 158,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 315111,
+    "val": 52726,
+    "test": 157543,
+    "test_clusters": 158,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 158
+ },
+ "metrics": {
+  "n_test": 314573,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.4987993041774552,
+  "macro_f1_supported": 0.4987993041774552,
+  "accuracy_seen": 0.49911149399344507,
+  "balanced_accuracy_seen": 0.4990721207780372,
+  "per_class": {
+   "Benign": {
+    "support": 157030,
+    "f1": 0.48629051714581933,
+    "precision": 0.49820965716270743,
+    "recall": 0.47492835763866775,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 157543,
+    "f1": 0.5113080912090912,
+    "precision": 0.49993025272772484,
+    "recall": 0.5232158839174067,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.5232158839174067,
+   "false_alarm_rate": 0.5250716423613322
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 1
+  },
+  "epochs_run": 9,
+  "best_epoch": 5,
+  "val_macro_f1": 0.49939880935062775,
+  "val_curve": [
+   0.35939,
+   0.49916,
+   0.42775,
+   0.46246,
+   0.4994,
+   0.35889,
+   0.43687,
+   0.37473,
+   0.4969
+  ],
+  "train_s": 13.9,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 19938,
+  "total_s": 14.1
+ },
+ "pred_file": "closed/sdnddos/P2/cnn_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "P2|cnn|s1",
+  "runtime_s": 14.9,
+  "quick": false,
+  "device": "cuda"
+ }
+}

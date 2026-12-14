@@ -1,0 +1,81 @@
+{
+ "dataset": "cic2017",
+ "model": "rf",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   },
+   "val_macro_f1": 0.8830268218964107,
+   "fit": {
+    "hp": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 1
+    },
+    "fit_s": 17.6,
+    "total_s": 18.7
+   }
+  },
+  {
+   "hp": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+   },
+   "val_macro_f1": 0.8804132487452433,
+   "fit": {
+    "hp": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 5
+    },
+    "fit_s": 18.1,
+    "total_s": 19.1
+   }
+  },
+  {
+   "hp": {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   },
+   "val_macro_f1": 0.8839921602603196,
+   "fit": {
+    "hp": {
+     "max_features": 0.3,
+     "min_samples_leaf": 1
+    },
+    "fit_s": 29.1,
+    "total_s": 30.1
+   }
+  },
+  {
+   "hp": {
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+   },
+   "val_macro_f1": 0.8843356941269679,
+   "fit": {
+    "hp": {
+     "max_features": 0.3,
+     "min_samples_leaf": 5
+    },
+    "fit_s": 28.4,
+    "total_s": 29.3
+   }
+  }
+ ],
+ "best": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "cic2017",
+  "key": "rf",
+  "runtime_s": 104.5,
+  "quick": false,
+  "device": "cuda"
+ }
+}

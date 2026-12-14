@@ -1,0 +1,315 @@
+{
+ "dataset": "insdn",
+ "variant": "P2_ident",
+ "seed": 4,
+ "hp": {
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "Protocol",
+  "Flow Duration",
+  "Tot Fwd Pkts",
+  "Tot Bwd Pkts",
+  "TotLen Fwd Pkts",
+  "TotLen Bwd Pkts",
+  "Fwd Pkt Len Max",
+  "Fwd Pkt Len Min",
+  "Fwd Pkt Len Mean",
+  "Fwd Pkt Len Std",
+  "Bwd Pkt Len Max",
+  "Bwd Pkt Len Min",
+  "Bwd Pkt Len Mean",
+  "Bwd Pkt Len Std",
+  "Flow Byts/s",
+  "Flow Pkts/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Tot",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Tot",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Bwd PSH Flags",
+  "Bwd URG Flags",
+  "Fwd Header Len",
+  "Bwd Header Len",
+  "Fwd Pkts/s",
+  "Bwd Pkts/s",
+  "Pkt Len Min",
+  "Pkt Len Max",
+  "Pkt Len Mean",
+  "Pkt Len Std",
+  "Pkt Len Var",
+  "FIN Flag Cnt",
+  "SYN Flag Cnt",
+  "RST Flag Cnt",
+  "PSH Flag Cnt",
+  "ACK Flag Cnt",
+  "URG Flag Cnt",
+  "Down/Up Ratio",
+  "Pkt Size Avg",
+  "Fwd Seg Size Avg",
+  "Bwd Seg Size Avg",
+  "Subflow Fwd Pkts",
+  "Subflow Fwd Byts",
+  "Subflow Bwd Pkts",
+  "Subflow Bwd Byts",
+  "Init Bwd Win Byts",
+  "Fwd Act Data Pkts",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min",
+  "id:Flow ID",
+  "id:Src IP",
+  "id:Dst IP",
+  "id:Src Port",
+  "id:Dst Port",
+  "id:Timestamp"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "protocol": "P2",
+  "seed": 4,
+  "seed_changes_split": true,
+  "n_train": 110716,
+  "n_val": 18452,
+  "n_test": 55359,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38244,
+    "val": 6431,
+    "test": 19304,
+    "test_clusters": 846,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30242,
+    "val": 5075,
+    "test": 14992,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 885,
+    "val": 147,
+    "test": 488,
+    "test_clusters": 488,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40392,
+    "val": 6629,
+    "test": 20034,
+    "test_clusters": 7,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 735,
+    "val": 139,
+    "test": 426,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 116,
+    "val": 14,
+    "test": 53,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 92,
+    "val": 16,
+    "test": 56,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 10,
+    "val": 1,
+    "test": 6,
+    "test_clusters": 1,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 1342
+ },
+ "metrics": {
+  "n_test": 55359,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9746830413994048,
+  "macro_f1_supported": 0.9994928662390477,
+  "accuracy_seen": 0.9998554887190881,
+  "balanced_accuracy_seen": 0.9577588009901754,
+  "per_class": {
+   "Normal": {
+    "support": 19304,
+    "f1": 0.9999481999482,
+    "precision": 0.9998964052626127,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 14992,
+    "f1": 0.9998666133119914,
+    "precision": 0.9997332622032542,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 488,
+    "f1": 0.9989743589743589,
+    "precision": 1.0,
+    "recall": 0.9979508196721312,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20034,
+    "f1": 0.9998502470922978,
+    "precision": 0.9999001597444089,
+    "recall": 0.999800339422981,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 426,
+    "f1": 0.9988249118683902,
+    "precision": 1.0,
+    "recall": 0.9976525821596244,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 53,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 56,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.999944529191513,
+   "false_alarm_rate": 0.0
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 307.12,
+  "max_nodes": 533
+ },
+ "top_importances": [
+  {
+   "feature": "id:Timestamp",
+   "importance": 0.13505623492447671
+  },
+  {
+   "feature": "id:Flow ID",
+   "importance": 0.12561648024196836
+  },
+  {
+   "feature": "id:Dst IP",
+   "importance": 0.07996613283103571
+  },
+  {
+   "feature": "id:Src IP",
+   "importance": 0.05716143572929927
+  },
+  {
+   "feature": "id:Dst Port",
+   "importance": 0.04986345558182122
+  },
+  {
+   "feature": "Init Bwd Win Byts",
+   "importance": 0.03311402729554753
+  },
+  {
+   "feature": "id:Src Port",
+   "importance": 0.030114505810595334
+  },
+  {
+   "feature": "Fwd Pkts/s",
+   "importance": 0.027537290634666298
+  },
+  {
+   "feature": "Bwd Header Len",
+   "importance": 0.02196724925187826
+  },
+  {
+   "feature": "Fwd IAT Max",
+   "importance": 0.02092231217290423
+  },
+  {
+   "feature": "Subflow Fwd Pkts",
+   "importance": 0.020624862459944167
+  },
+  {
+   "feature": "Fwd Header Len",
+   "importance": 0.020243442403678046
+  },
+  {
+   "feature": "Tot Fwd Pkts",
+   "importance": 0.019822079442687338
+  },
+  {
+   "feature": "Fwd IAT Tot",
+   "importance": 0.01736758568823538
+  },
+  {
+   "feature": "Flow IAT Min",
+   "importance": 0.016781675355040257
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "insdn",
+  "key": "ladder|P2_ident|s4",
+  "runtime_s": 7.3,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

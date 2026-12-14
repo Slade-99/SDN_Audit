@@ -1,0 +1,16 @@
+{
+ "dataset": "lan",
+ "p1_rows": 1125059,
+ "kept_rows": 1103558,
+ "identifiers": [
+  "topology"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "lan",
+  "key": "arrays",
+  "runtime_s": 2.2,
+  "quick": false,
+  "device": "cuda"
+ }
+}

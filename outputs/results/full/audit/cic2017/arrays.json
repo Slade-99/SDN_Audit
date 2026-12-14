@@ -1,0 +1,16 @@
+{
+ "dataset": "cic2017",
+ "p1_rows": 2827829,
+ "kept_rows": 2198339,
+ "identifiers": [
+  "id:Destination Port"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "cic2017",
+  "key": "arrays",
+  "runtime_s": 0.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

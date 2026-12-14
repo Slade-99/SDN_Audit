@@ -1,0 +1,85 @@
+{
+ "dataset": "insdn",
+ "model": "hgb",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 31
+   },
+   "val_macro_f1": 0.7641609140628455,
+   "fit": {
+    "hp": {
+     "learning_rate": 0.1,
+     "max_leaf_nodes": 31
+    },
+    "fit_s": 1.9,
+    "n_iter": 46,
+    "total_s": 2.0
+   }
+  },
+  {
+   "hp": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 127
+   },
+   "val_macro_f1": 0.764290676221598,
+   "fit": {
+    "hp": {
+     "learning_rate": 0.1,
+     "max_leaf_nodes": 127
+    },
+    "fit_s": 3.8,
+    "n_iter": 43,
+    "total_s": 3.8
+   }
+  },
+  {
+   "hp": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 63
+   },
+   "val_macro_f1": 0.7648503609138648,
+   "fit": {
+    "hp": {
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 63
+    },
+    "fit_s": 3.7,
+    "n_iter": 71,
+    "total_s": 3.8
+   }
+  },
+  {
+   "hp": {
+    "learning_rate": 0.2,
+    "max_leaf_nodes": 31
+   },
+   "val_macro_f1": 0.7600553919151125,
+   "fit": {
+    "hp": {
+     "learning_rate": 0.2,
+     "max_leaf_nodes": 31
+    },
+    "fit_s": 1.0,
+    "n_iter": 24,
+    "total_s": 1.1
+   }
+  }
+ ],
+ "best": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 63
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "insdn",
+  "key": "hgb",
+  "runtime_s": 10.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

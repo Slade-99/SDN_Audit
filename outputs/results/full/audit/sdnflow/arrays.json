@@ -1,0 +1,21 @@
+{
+ "dataset": "sdnflow",
+ "p1_rows": 662828,
+ "kept_rows": 642171,
+ "identifiers": [
+  "id:flow_ID",
+  "id:ipv4_src",
+  "id:ipv4_dst",
+  "id:src_port",
+  "id:dst_port",
+  "Category"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "sdnflow",
+  "key": "arrays",
+  "runtime_s": 5.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "dataset": "aseados",
+ "model": "rf",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   },
+   "val_macro_f1": 0.5428539333672867,
+   "fit": {
+    "hp": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 1
+    },
+    "fit_s": 6.1,
+    "total_s": 6.3
+   }
+  },
+  {
+   "hp": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+   },
+   "val_macro_f1": 0.5546432212924649,
+   "fit": {
+    "hp": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 5
+    },
+    "fit_s": 5.9,
+    "total_s": 6.0
+   }
+  },
+  {
+   "hp": {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   },
+   "val_macro_f1": 0.543351126235443,
+   "fit": {
+    "hp": {
+     "max_features": 0.3,
+     "min_samples_leaf": 1
+    },
+    "fit_s": 12.0,
+    "total_s": 12.2
+   }
+  },
+  {
+   "hp": {
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+   },
+   "val_macro_f1": 0.5568749711019045,
+   "fit": {
+    "hp": {
+     "max_features": 0.3,
+     "min_samples_leaf": 5
+    },
+    "fit_s": 11.3,
+    "total_s": 11.4
+   }
+  }
+ ],
+ "best": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "aseados",
+  "key": "rf",
+  "runtime_s": 36.2,
+  "quick": false,
+  "device": "cuda"
+ }
+}

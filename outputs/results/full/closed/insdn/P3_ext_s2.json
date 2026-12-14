@@ -1,0 +1,210 @@
+{
+ "dataset": "insdn",
+ "protocol": "P3",
+ "model": "ext",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 110714,
+ "split": {
+  "protocol": "P3",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 110714,
+  "n_val": 18451,
+  "n_test": 55362,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38387,
+    "val": 6398,
+    "test": 19194,
+    "test_clusters": 479,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30185,
+    "val": 5031,
+    "test": 15093,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 912,
+    "val": 152,
+    "test": 456,
+    "test_clusters": 456,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40233,
+    "val": 6705,
+    "test": 20117,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 780,
+    "val": 129,
+    "test": 391,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 109,
+    "val": 19,
+    "test": 55,
+    "test_clusters": 3,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 98,
+    "val": 16,
+    "test": 50,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 10,
+    "val": 1,
+    "test": 6,
+    "test_clusters": 2,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 943
+ },
+ "metrics": {
+  "n_test": 55362,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5658116027175156,
+  "macro_f1_supported": 0.7032236740807927,
+  "accuracy_seen": 0.7825945594451067,
+  "balanced_accuracy_seen": 0.7936738064749971,
+  "per_class": {
+   "Normal": {
+    "support": 19194,
+    "f1": 0.9764313195913064,
+    "precision": 0.9555178776242956,
+    "recall": 0.9982807127227259,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 15093,
+    "f1": 0.8720886970756753,
+    "precision": 0.9944845142129826,
+    "recall": 0.7765189160537997,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 456,
+    "f1": 0.8837209302325582,
+    "precision": 0.7916666666666666,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20117,
+    "f1": 0.7242759742290611,
+    "precision": 0.9765539343847516,
+    "recall": 0.5755828403837551,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 391,
+    "f1": 0.05960144927536232,
+    "precision": 0.030894919710770963,
+    "recall": 0.8414322250639387,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 55,
+    "f1": 0.46956521739130436,
+    "precision": 0.45,
+    "recall": 0.4909090909090909,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 50,
+    "f1": 0.5076142131979695,
+    "precision": 0.3401360544217687,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.03319502074688797,
+    "precision": 0.01702127659574468,
+    "recall": 0.6666666666666666,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9753373147533732,
+   "false_alarm_rate": 0.0017192872772741482
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 15,
+  "best_epoch": 11,
+  "val_macro_f1": 0.7690467212699755,
+  "val_curve": [
+   0.72454,
+   0.70698,
+   0.70147,
+   0.74826,
+   0.74796,
+   0.70547,
+   0.75031,
+   0.74652,
+   0.75894,
+   0.74652,
+   0.76905,
+   0.74715,
+   0.75065,
+   0.7534,
+   0.75617
+  ],
+  "train_s": 132.8,
+  "wide_fit_s": 0.4,
+  "data_on_gpu": true,
+  "params": 86504,
+  "total_s": 134.3
+ },
+ "pred_file": "closed/insdn/P3/ext_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P3|ext|s2",
+  "runtime_s": 134.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

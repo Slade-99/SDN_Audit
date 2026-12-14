@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Inference cost on InSDN, raw features to label. Latency: one flow per call, CPU, 1 thread. Throughput: batches of 4096. Last column: InSDN's busiest second (3,943 flows/s) divided by single-thread throughput; above 1 means one thread cannot keep up.}
+\label{tab:table5_timing}
+\footnotesize
+\begin{tabular}{lllllllll}
+\hline
+Model & Latency median (ms/flow) & Latency p99 (ms/flow) & Throughput, 1 thread (flows/s) & Throughput, 8 threads (flows/s) & Throughput, GPU (flows/s) & Size (kB) & Parameters & Peak / 1-thread throughput \\
+\hline
+Logistic regression & 0.079 & 0.121 & 1,689,932 & 1,254,992 & – & 3 & – & 0.002 \\
+Linear SVM & 0.079 & 0.091 & 1,736,673 & 1,570,191 & – & 5 & – & 0.002 \\
+kNN & 0.639 & 0.946 & 2,079 & 2,114 & – & 28,977 & – & 1.897 \\
+Random forest & 12.066 & 15.149 & 71,627 & 76,083 & – & 21,213 & – & 0.055 \\
+Hist. gradient boosting & 1.944 & 2.594 & 38,636 & 165,947 & – & 4,000 & – & 0.102 \\
+MLP & 0.072 & 0.084 & 687,302 & 1,011,416 & 1,295,710 & 135 & 33,864 & 0.006 \\
+1D-CNN & 0.129 & 0.208 & 41,682 & 101,865 & 996,099 & 187 & 46,216 & 0.095 \\
+CNN-BiLSTM & 0.313 & 0.452 & 24,788 & 62,273 & 1,102,000 & 300 & 75,592 & 0.159 \\
+Base hybrid & 0.545 & 0.742 & 4,890 & 16,172 & 210,474 & 851 & 88,808 & 0.806 \\
+Extended hybrid & 1.457 & 1.986 & 6,215 & 18,981 & 275,637 & 372 & 86,504 & 0.634 \\
+\hline
+\end{tabular}
+\end{table}

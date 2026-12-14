@@ -1,0 +1,68 @@
+{
+ "dataset": "lan",
+ "model": "knn",
+ "protocol": "LOTO:Linear",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "k": 1
+   },
+   "val_macro_f1": 0.9277024411040417,
+   "fit": {
+    "hp": {
+     "k": 1
+    },
+    "total_s": 42.7
+   }
+  },
+  {
+   "hp": {
+    "k": 3
+   },
+   "val_macro_f1": 0.9334025869866666,
+   "fit": {
+    "hp": {
+     "k": 3
+    },
+    "total_s": 42.7
+   }
+  },
+  {
+   "hp": {
+    "k": 5
+   },
+   "val_macro_f1": 0.9372750133967256,
+   "fit": {
+    "hp": {
+     "k": 5
+    },
+    "total_s": 42.7
+   }
+  },
+  {
+   "hp": {
+    "k": 15
+   },
+   "val_macro_f1": 0.9388429750533897,
+   "fit": {
+    "hp": {
+     "k": 15
+    },
+    "total_s": 42.8
+   }
+  }
+ ],
+ "best": {
+  "k": 15
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "lan",
+  "key": "knn",
+  "runtime_s": 171.0,
+  "quick": false,
+  "device": "cuda"
+ }
+}

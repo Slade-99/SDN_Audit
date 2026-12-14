@@ -1,0 +1,126 @@
+# SDN-IDS leakage study, full re-run: the one configuration file.
+# Relative paths are resolved from the folder that holds this file.
+
+[paths]
+data_root = "Datasets"          # D:\Works\SDN_Audit\Datasets when the project sits in D:\Works\SDN_Audit
+cache_dir = "cache"             # cleaned tables, splits, predictions (~10-20 GB). Faster on NVMe, e.g. "C:/sdn_cache"
+out_dir   = "outputs"           # JSON results and logs
+
+[run]
+seeds = [0, 1, 2, 3, 4]         # every random split / model init is repeated over these seeds
+n_jobs = 8                      # CPU threads per worker (14 cores: leaves room for Windows)
+# Stages left out of the study (scope: does a benchmark measure detection or memorisation?).
+# Remaining: tune, audit, closed (all splits), crossdata, timing, aggregate.
+skip_stages = ["cap", "neardup", "purge", "openset", "adaptive", "ablation"]
+
+[safety]
+mem_limit_gb = 9.5              # a worker above this is killed (unit marked failed) before Windows starts swapping
+min_free_gb = 1.5               # ... or when free system RAM falls below this
+min_free_commit_gb = 3.0        # ... or when Windows' commit budget (RAM + paging file) runs this low
+worker_soft_gb = 6.0            # a worker restarts itself between units once it holds this much
+units_per_worker = 25           # ... or after this many units (memory returned to Windows)
+gpu_mem_fraction = 0.7          # share of the GTX 1650's 4 GB a worker may use (rest stays for the display)
+
+[experiment]
+nn_seeds = 3                    # neural models use the first 3 seeds ...
+nn_seeds_override = { insdn = 5 }   # ... InSDN (small) uses all 5
+openset_seeds = 3
+device = "auto"                 # "auto" = CUDA if available
+gpu_data_max_gb = 0.8           # training arrays kept on the GPU below this size (GTX 1650: 4 GB)
+min_support = 100               # test flows a class needs to enter the headline macro-F1 ("supported classes")
+min_unknown = 100               # unknown test flows a held-out attack needs (open set)
+block_size = 2000               # cluster bootstrap blocks where no host pairs exist (CIC, LAN, SDN-DDoS)
+n_boot = 1000
+n_boot_auroc = 300
+rf_trees = 200
+rf_max_samples = 100000         # bootstrap size per tree (the forest still sees all training flows)
+gmm_fit_max = 200000            # flows used to fit each GMM (input gatekeeper, wide stream, embedding GMMs)
+nn_batch = 1024
+nn_max_epochs = 20
+nn_patience = 4
+tune_epochs = 8                 # equal tuning budget: 4 configurations x 8 epochs for every neural model
+ablation_epochs = 12            # equal budget for every ablation variant
+knn_score_k = 5
+near_radii = [0.01, 0.02, 0.05, 0.1, 0.2]
+cosine_radii = [0.0005, 0.001, 0.005, 0.01, 0.05]
+near_query_sample = 30000       # test flows for the Manhattan / cosine sweeps (Euclidean uses all)
+purge_radius = 0.05
+cap_sensitivity = 10000         # the v1 per-class training cap, rerun as an explicit sensitivity experiment
+adaptive_windows = 20
+timing_calls = 2000
+quick_rows = 20000              # --quick: flows kept per dataset
+
+[preprocess]
+# Precision of the exact-duplicate test. "float32" = identical as the models see them (removes the
+# residual float32 collisions of v11); both precisions are always computed and reported.
+dedup_precision = "float32"
+# Keep the earliest occurrence (in capture order) of each duplicated vector.
+keep = "earliest"
+# Fail if more than this share of timestamps cannot be parsed (InSDN, ASEADOS).
+max_unparsed_time_share = 0.001
+# Save the full raw table (all rows, identifiers kept) for P1 and the identifier probes.
+save_raw_table = true
+
+# ---------------------------------------------------------------------------------------------
+# Datasets. "files" are relative to data_root. "enabled = false" skips a dataset everywhere.
+# extra_identifiers / extra_drop add columns to exclude from the features after profiling.
+
+[datasets.insdn]
+enabled = true
+files = ["InSDN_DatasetCSV/Normal_data.csv", "InSDN_DatasetCSV/OVS.csv", "InSDN_DatasetCSV/metasploitable-2.csv"]
+extra_identifiers = []
+extra_drop = []
+
+[datasets.lan]
+enabled = true
+files = ["LAN-SDN-NIDS/Dataset/FULL_SDN_NIDS.csv"]   # v1.1; the per-topology CSVs and the parquet copy are not used
+extra_identifiers = []
+extra_drop = []
+
+[datasets.aseados]
+enabled = true
+files = ["SDN-IoT/ASEADOS_SDN_IoT.csv"]
+extra_identifiers = []
+extra_drop = []
+
+[datasets.cic2017]
+enabled = false                 # dropped from the re-run (not an SDN dataset); finished audit results stay on disk
+files = [
+  "CIC-IDS-2017/Monday-WorkingHours.pcap_ISCX.csv",
+  "CIC-IDS-2017/Tuesday-WorkingHours.pcap_ISCX.csv",
+  "CIC-IDS-2017/Wednesday-workingHours.pcap_ISCX.csv",
+  "CIC-IDS-2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+  "CIC-IDS-2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+  "CIC-IDS-2017/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+  "CIC-IDS-2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+  "CIC-IDS-2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+]
+extra_identifiers = []
+extra_drop = []
+
+[datasets.sdnddos]
+enabled = true
+files = ["SDN-DDoS-Traffic/SDN-DDoS_Traffic_Dataset.csv"]
+extra_identifiers = []
+extra_drop = []
+
+[datasets.sdnflow]
+# Sixth dataset (Buzzio-Garcia et al., IEEE Access 2024), settled from 01_profile:
+#  label: 'Attack' (0 = normal file, 1 = attack file) -> binary Benign / Attack.
+#  identifiers: flow_ID, addresses and ports. 'Category' (service / attack category text) is kept as a group key,
+#  never as a feature. The Tn* columns are per-host totals over the capture ("host aggregate features"); they stay
+#  features in the main runs and the audit stage tests them separately (possible identity shortcut).
+enabled = true
+files = ["SDNFlow_Dataset/SDNFlow_Dataset_Normal.csv", "SDNFlow_Dataset/SDNFlow_Dataset_attack.csv"]
+auto_identifiers = false
+label = "Attack"
+label_map = { "0" = "Benign", "1" = "Attack" }
+classes = ["Benign", "Attack"]
+benign = "Benign"
+src = "ipv4_src"
+dst = "ipv4_dst"
+time = ""
+keys = ["Category"]
+extra_identifiers = ["flow_ID", "ipv4_src", "ipv4_dst", "src_port", "dst_port"]
+extra_drop = []
+host_aggregate_features = ["TnBPDstIP", "TnBPSrcIP", "TnPPDstIP", "TnPPSrcIP", "TnPPerDport", "Tn_FlowsPDstIP", "Tn_FlowsPSrcIP"]

@@ -1,0 +1,72 @@
+{
+ "dataset": "lan",
+ "model": "svm",
+ "protocol": "LOTO:Linear",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.8886962181799415,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 121.5,
+    "total_s": 121.6
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.8843373533587489,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 226.6,
+    "total_s": 226.6
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.883470602614306,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 363.1,
+    "total_s": 363.1
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.8846256989519262,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 709.1,
+    "total_s": 709.1
+   }
+  }
+ ],
+ "best": {
+  "C": 0.01
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "lan",
+  "key": "svm",
+  "runtime_s": 1420.5,
+  "quick": false,
+  "device": "cuda"
+ }
+}

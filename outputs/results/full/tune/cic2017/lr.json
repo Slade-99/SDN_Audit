@@ -1,0 +1,72 @@
+{
+ "dataset": "cic2017",
+ "model": "lr",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.5403102890659046,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 44.5,
+    "total_s": 44.5
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.5569070175638895,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 57.3,
+    "total_s": 57.4
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.5598576713880289,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 105.7,
+    "total_s": 105.7
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.5601090949683986,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 136.7,
+    "total_s": 136.7
+   }
+  }
+ ],
+ "best": {
+  "C": 10.0
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "cic2017",
+  "key": "lr",
+  "runtime_s": 352.5,
+  "quick": false,
+  "device": "cuda"
+ }
+}

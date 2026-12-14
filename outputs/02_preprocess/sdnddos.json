@@ -1,0 +1,190 @@
+{
+ "dataset": "SDN-DDoS Traffic",
+ "input": {
+  "files": [
+   {
+    "file": "SDN-DDoS_Traffic_Dataset.csv",
+    "rows": 1048575,
+    "cols": 26,
+    "encoding": "utf-8-sig"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 1048575,
+  "rows_dropped_class": 0,
+  "dropped_class_labels": {},
+  "rows_nan_inf": 0,
+  "valid_rows": 1048575,
+  "dedup_precision": "float32",
+  "conflicting_rows": 0,
+  "conflicting_vectors": 0,
+  "redundant_copies_removed": 0,
+  "kept": 1048575,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 0,
+    "conflicting_vectors": 0,
+    "kept": 1048575
+   },
+   "float32": {
+    "conflicting_rows": 0,
+    "conflicting_vectors": 0,
+    "kept": 1048575
+   }
+  },
+  "float32_extra_collisions": 0,
+  "duplicate_share": 0.0,
+  "conflict_share": 0.0,
+  "legacy_v11_paper_share": 0.0,
+  "legacy_v1_kit_share": 0.0
+ },
+ "classes": [
+  "Benign",
+  "DDoS"
+ ],
+ "order_definition": "file, then row (no timestamp used)",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "reference_check": {
+  "precision": "float64",
+  "file_rows": {
+   "got": 1048575,
+   "expected": 1048575,
+   "status": "PASS"
+  },
+  "valid_rows": {
+   "got": 1048575,
+   "expected": 1048575,
+   "status": "PASS"
+  },
+  "conflicting_rows": {
+   "got": 0,
+   "expected": 0,
+   "status": "PASS"
+  },
+  "kept": {
+   "got": 1048575,
+   "expected": 1048575,
+   "status": "PASS"
+  }
+ },
+ "class_counts": {
+  "file": {
+   "DDoS": 525380,
+   "Benign": 523195
+  },
+  "valid": {
+   "DDoS": 525380,
+   "Benign": 523195
+  },
+  "conflicting": {},
+  "kept": {
+   "DDoS": 525380,
+   "Benign": 523195
+  },
+  "duplicate_share": {
+   "Benign": 0.0,
+   "DDoS": 0.0
+  }
+ },
+ "duplicates_across_groups": {
+  "host_pair": {
+   "kept_vectors_with_copies_in_more_than_one": 0,
+   "rows_behind_them": 0,
+   "by_class": {
+    "Benign": 0,
+    "DDoS": 0
+   }
+  },
+  "switch_group": {
+   "kept_vectors_with_copies_in_more_than_one": 0,
+   "rows_behind_them": 0,
+   "by_class": {
+    "Benign": 0,
+    "DDoS": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 1,
+  "kept_vectors_with_copies": 0,
+  "by_class_mean": {
+   "Benign": 1.0,
+   "DDoS": 1.0
+  }
+ },
+ "groups_kept": {
+  "switch_group": {
+   "Benign": {
+    "sw1-6": 261347,
+    "sw7-12": 261848
+   },
+   "DDoS": {
+    "sw1-6": 262901,
+    "sw7-12": 262479
+   }
+  },
+  "host_pairs_per_class": {
+   "Benign": {
+    "flows": 523195,
+    "host_pairs": 300,
+    "top_pair_share": 0.0037060751727367425,
+    "effective_pairs": 293.98
+   },
+   "DDoS": {
+    "flows": 525380,
+    "host_pairs": 300,
+    "top_pair_share": 0.003698275533899273,
+    "effective_pairs": 294.02
+   }
+  },
+  "n_host_pairs": 300
+ },
+ "features": {
+  "n": 23,
+  "constant_dropped": []
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\sdnddos",
+  "X_shape": [
+   1048575,
+   23
+  ],
+  "X_sha256": "350ed6d2d58469898424525c636f6f04ddbcd6669e01dee01c2aa81b2a3689c5",
+  "meta_sha256": "5112cd77f7a3d84d631b80c4d277a831de502431888f6fb1ff8d65bbde244e0e"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:41:11+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 84.5,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.7,
+   "physical_cores": 14
+  }
+ }
+}

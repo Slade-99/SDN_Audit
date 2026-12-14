@@ -1,0 +1,300 @@
+{
+ "dataset": "cic2017",
+ "variant": "P2_ident",
+ "seed": 1,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "features": [
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Fwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Avg Fwd Segment Size",
+  "Avg Bwd Segment Size",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min",
+  "id:Destination Port"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "protocol": "P2",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 1319003,
+  "n_val": 219834,
+  "n_test": 659502,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 1117535,
+    "val": 186255,
+    "test": 558428,
+    "test_clusters": 330,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 115952,
+    "val": 19348,
+    "test": 58270,
+    "test_clusters": 60,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 76847,
+    "val": 12735,
+    "test": 38429,
+    "test_clusters": 27,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 1146,
+    "val": 161,
+    "test": 543,
+    "test_clusters": 10,
+    "in_train": true
+   },
+   "BruteForce": {
+    "train": 5421,
+    "val": 961,
+    "test": 2768,
+    "test_clusters": 36,
+    "in_train": true
+   },
+   "WebAttack": {
+    "train": 1270,
+    "val": 222,
+    "test": 651,
+    "test_clusters": 11,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 832,
+    "val": 152,
+    "test": 413,
+    "test_clusters": 18,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 330
+ },
+ "metrics": {
+  "n_test": 659502,
+  "seen_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9484864006320547,
+  "macro_f1_supported": 0.9484864006320547,
+  "accuracy_seen": 0.9990417011623922,
+  "balanced_accuracy_seen": 0.9673688844933784,
+  "per_class": {
+   "Benign": {
+    "support": 558428,
+    "f1": 0.9994680403286329,
+    "precision": 0.9996739508203183,
+    "recall": 0.9992622146453974,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 58270,
+    "f1": 0.9980027258934159,
+    "precision": 0.9969857336142082,
+    "recall": 0.999021795091814,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 38429,
+    "f1": 0.999258054018874,
+    "precision": 0.9996874674445255,
+    "recall": 0.9988290093419032,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 543,
+    "f1": 0.9656453110492108,
+    "precision": 0.9737827715355806,
+    "recall": 0.9576427255985267,
+    "in_train": true
+   },
+   "BruteForce": {
+    "support": 2768,
+    "f1": 0.9976470588235294,
+    "precision": 0.9996372869060574,
+    "recall": 0.9956647398843931,
+    "in_train": true
+   },
+   "WebAttack": {
+    "support": 651,
+    "f1": 0.9743190661478599,
+    "precision": 0.9873817034700315,
+    "recall": 0.9615975422427036,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 413,
+    "f1": 0.70506454816286,
+    "precision": 0.5976430976430976,
+    "recall": 0.8595641646489104,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9981993390980866,
+   "false_alarm_rate": 0.0007377853546025629
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 507.17,
+  "max_nodes": 623
+ },
+ "top_importances": [
+  {
+   "feature": "id:Destination Port",
+   "importance": 0.18528912194305025
+  },
+  {
+   "feature": "Init_Win_bytes_backward",
+   "importance": 0.06936386914143547
+  },
+  {
+   "feature": "Avg Fwd Segment Size",
+   "importance": 0.040714456941793535
+  },
+  {
+   "feature": "Fwd Packet Length Mean",
+   "importance": 0.04015541459023695
+  },
+  {
+   "feature": "Bwd Packet Length Std",
+   "importance": 0.03827716393437879
+  },
+  {
+   "feature": "Fwd IAT Std",
+   "importance": 0.03555539841131393
+  },
+  {
+   "feature": "Fwd Packet Length Max",
+   "importance": 0.03310193125107431
+  },
+  {
+   "feature": "Average Packet Size",
+   "importance": 0.029896598976837788
+  },
+  {
+   "feature": "Packet Length Mean",
+   "importance": 0.027680694352133103
+  },
+  {
+   "feature": "Subflow Fwd Bytes",
+   "importance": 0.025047030425061085
+  },
+  {
+   "feature": "Total Length of Fwd Packets",
+   "importance": 0.023474579653163213
+  },
+  {
+   "feature": "Avg Bwd Segment Size",
+   "importance": 0.022549555914002165
+  },
+  {
+   "feature": "Bwd Packet Length Mean",
+   "importance": 0.021392680458021916
+  },
+  {
+   "feature": "min_seg_size_forward",
+   "importance": 0.0199407182736299
+  },
+  {
+   "feature": "Init_Win_bytes_forward",
+   "importance": 0.019909870577380695
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "cic2017",
+  "key": "ladder|P2_ident|s1",
+  "runtime_s": 26.5,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

@@ -1,0 +1,7 @@
+Variant,RF macro-F1
+Raw rows + identifiers,1.000 ± 0.000
+"Raw rows, no identifiers",0.999 ± 0.000
+"Dedup random, all flow features",0.999 ± 0.000
+"Dedup random, no per-host totals",0.892 ± 0.001
+"Host-pair disjoint, all flow features",0.996 ± 0.002
+"Host-pair disjoint, no per-host totals",0.755 ± 0.081

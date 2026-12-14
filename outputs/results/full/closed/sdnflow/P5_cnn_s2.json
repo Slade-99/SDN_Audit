@@ -1,0 +1,109 @@
+{
+ "dataset": "sdnflow",
+ "protocol": "P5",
+ "model": "cnn",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 391247,
+ "split": {
+  "protocol": "P5",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 391247,
+  "n_val": 62817,
+  "n_test": 188107,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 120843,
+    "val": 20072,
+    "test": 60385,
+    "test_clusters": 1232,
+    "in_train": true
+   },
+   "Attack": {
+    "train": 270404,
+    "val": 42745,
+    "test": 127722,
+    "test_clusters": 26256,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 27488
+ },
+ "metrics": {
+  "n_test": 188107,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9971374417418902,
+  "macro_f1_supported": 0.9971374417418902,
+  "accuracy_seen": 0.997506738186245,
+  "balanced_accuracy_seen": 0.9966448046564638,
+  "per_class": {
+   "Benign": {
+    "support": 60385,
+    "f1": 0.9961092722099167,
+    "precision": 0.997988629941155,
+    "recall": 0.9942369793822969,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 127722,
+    "f1": 0.9981656112738637,
+    "precision": 0.9972801663162666,
+    "recall": 0.9990526299306306,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9990526299306306,
+   "false_alarm_rate": 0.005763020617703072
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 1
+  },
+  "epochs_run": 7,
+  "best_epoch": 3,
+  "val_macro_f1": 0.9938673429855321,
+  "val_curve": [
+   0.99208,
+   0.99142,
+   0.99387,
+   0.98049,
+   0.97097,
+   0.99387,
+   0.99298
+  ],
+  "train_s": 4.0,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 19938,
+  "total_s": 4.0
+ },
+ "pred_file": "closed/sdnflow/P5/cnn_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnflow",
+  "key": "P5|cnn|s2",
+  "runtime_s": 4.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

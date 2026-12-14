@@ -1,0 +1,242 @@
+{
+ "dataset": "cic2017",
+ "variant": "P1_noident",
+ "seed": 1,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "features": [
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Fwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Avg Fwd Segment Size",
+  "Avg Bwd Segment Size",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "rows": "raw valid rows, duplicates kept",
+  "n_train": 1696697,
+  "n_test": 848349
+ },
+ "metrics": {
+  "n_test": 848349,
+  "seen_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9571445861921871,
+  "macro_f1_supported": 0.9571445861921871,
+  "accuracy_seen": 0.9980868722660131,
+  "balanced_accuracy_seen": 0.9661793695334104,
+  "per_class": {
+   "Benign": {
+    "support": 681212,
+    "f1": 0.9988263790046695,
+    "precision": 0.9994326749815546,
+    "recall": 0.9982208181887576,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 75654,
+    "f1": 0.9951970905832669,
+    "precision": 0.992092369530665,
+    "recall": 0.9983213048880429,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 38340,
+    "f1": 0.9983309862827935,
+    "precision": 0.9981748018356279,
+    "recall": 0.9984872196139801,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 47722,
+    "f1": 0.9964479732553281,
+    "precision": 0.9935830659610817,
+    "recall": 0.9993294497296844,
+    "in_train": true
+   },
+   "BruteForce": {
+    "support": 4104,
+    "f1": 0.9928973793779085,
+    "precision": 0.9980305268340719,
+    "recall": 0.9878167641325536,
+    "in_train": true
+   },
+   "WebAttack": {
+    "support": 698,
+    "f1": 0.940377358490566,
+    "precision": 0.9936204146730463,
+    "recall": 0.8925501432664756,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 619,
+    "f1": 0.7779349363507779,
+    "precision": 0.6918238993710691,
+    "recall": 0.8885298869143781,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.99769051736001,
+   "false_alarm_rate": 0.0017791818112423152
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 750.36,
+  "max_nodes": 961
+ },
+ "top_importances": [
+  {
+   "feature": "Init_Win_bytes_backward",
+   "importance": 0.13651635343916177
+  },
+  {
+   "feature": "min_seg_size_forward",
+   "importance": 0.06416395336714399
+  },
+  {
+   "feature": "Bwd Packet Length Min",
+   "importance": 0.05836970859661752
+  },
+  {
+   "feature": "Init_Win_bytes_forward",
+   "importance": 0.0422777902404556
+  },
+  {
+   "feature": "Bwd Packets/s",
+   "importance": 0.03968428007446591
+  },
+  {
+   "feature": "Total Length of Fwd Packets",
+   "importance": 0.03304907848396774
+  },
+  {
+   "feature": "Average Packet Size",
+   "importance": 0.029845236211274676
+  },
+  {
+   "feature": "Subflow Fwd Bytes",
+   "importance": 0.029062600643962294
+  },
+  {
+   "feature": "Bwd Packet Length Std",
+   "importance": 0.027841239835393244
+  },
+  {
+   "feature": "Packet Length Mean",
+   "importance": 0.026952884471703777
+  },
+  {
+   "feature": "Fwd Packet Length Max",
+   "importance": 0.02521926371399936
+  },
+  {
+   "feature": "Total Length of Bwd Packets",
+   "importance": 0.02456701588298644
+  },
+  {
+   "feature": "Avg Bwd Segment Size",
+   "importance": 0.024307030112413277
+  },
+  {
+   "feature": "Avg Fwd Segment Size",
+   "importance": 0.020516471484404514
+  },
+  {
+   "feature": "Flow Bytes/s",
+   "importance": 0.020440591433639983
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "cic2017",
+  "key": "ladder|P1_noident|s1",
+  "runtime_s": 24.8,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

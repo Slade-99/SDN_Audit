@@ -1,0 +1,94 @@
+{
+ "dataset": "sdnddos",
+ "protocol": "SW:sw7-12>sw1-6",
+ "model": "rf",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 458787,
+ "split": {
+  "protocol": "SW:sw7-12>sw1-6",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 458787,
+  "n_val": 65540,
+  "n_test": 524248,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 229294,
+    "val": 32554,
+    "test": 261347,
+    "test_clusters": 263,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 229493,
+    "val": 32986,
+    "test": 262901,
+    "test_clusters": 263,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 263
+ },
+ "metrics": {
+  "n_test": 524248,
+  "seen_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DDoS"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.4997318742072143,
+  "macro_f1_supported": 0.4997318742072143,
+  "accuracy_seen": 0.49999046252918466,
+  "balanced_accuracy_seen": 0.5000622498379961,
+  "per_class": {
+   "Benign": {
+    "support": 261347,
+    "f1": 0.5111056816253146,
+    "precision": 0.49857725056400554,
+    "recall": 0.5242799802561345,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 262901,
+    "f1": 0.48835806678911403,
+    "precision": 0.5015475407732893,
+    "recall": 0.47584451941985767,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.47584451941985767,
+   "false_alarm_rate": 0.47572001974386546
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": 0.3,
+   "min_samples_leaf": 1
+  },
+  "fit_s": 30.9,
+  "total_s": 37.3
+ },
+ "pred_file": "closed/sdnddos/SW_sw7-12-sw1-6/rf_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnddos",
+  "key": "SW:sw7-12>sw1-6|rf|s0",
+  "runtime_s": 37.9,
+  "quick": false,
+  "device": "cuda"
+ }
+}

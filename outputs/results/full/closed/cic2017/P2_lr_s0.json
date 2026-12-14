@@ -1,0 +1,172 @@
+{
+ "dataset": "cic2017",
+ "protocol": "P2",
+ "model": "lr",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "C": 10.0
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 1319003,
+ "split": {
+  "protocol": "P2",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 1319003,
+  "n_val": 219834,
+  "n_test": 659502,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 1117240,
+    "val": 186340,
+    "test": 558638,
+    "test_clusters": 330,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 116203,
+    "val": 19172,
+    "test": 58195,
+    "test_clusters": 59,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 76749,
+    "val": 12877,
+    "test": 38385,
+    "test_clusters": 27,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 1126,
+    "val": 190,
+    "test": 534,
+    "test_clusters": 10,
+    "in_train": true
+   },
+   "BruteForce": {
+    "train": 5543,
+    "val": 915,
+    "test": 2692,
+    "test_clusters": 37,
+    "in_train": true
+   },
+   "WebAttack": {
+    "train": 1270,
+    "val": 214,
+    "test": 659,
+    "test_clusters": 11,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 872,
+    "val": 126,
+    "test": 399,
+    "test_clusters": 18,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 330
+ },
+ "metrics": {
+  "n_test": 659502,
+  "seen_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "PortScan",
+   "BruteForce",
+   "WebAttack",
+   "Bot"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.5529562291441501,
+  "macro_f1_supported": 0.5529562291441501,
+  "accuracy_seen": 0.9370616010262289,
+  "balanced_accuracy_seen": 0.9782133783107583,
+  "per_class": {
+   "Benign": {
+    "support": 558638,
+    "f1": 0.9623121451630858,
+    "precision": 0.9987387401265496,
+    "recall": 0.9284491925003312,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 58195,
+    "f1": 0.9195097070872261,
+    "precision": 0.8693415795355388,
+    "recall": 0.9758226651774208,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 38385,
+    "f1": 0.9911858974358975,
+    "precision": 0.983483367956708,
+    "recall": 0.9990100299596196,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 534,
+    "f1": 0.24707533926064576,
+    "precision": 0.1411764705882353,
+    "recall": 0.9887640449438202,
+    "in_train": true
+   },
+   "BruteForce": {
+    "support": 2692,
+    "f1": 0.5974885844748858,
+    "precision": 0.4312788398154252,
+    "recall": 0.9721396731054978,
+    "in_train": true
+   },
+   "WebAttack": {
+    "support": 659,
+    "f1": 0.09153835287469982,
+    "precision": 0.04800355581894955,
+    "recall": 0.9833080424886191,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 399,
+    "f1": 0.06158357771260997,
+    "precision": 0.03177004538577912,
+    "recall": 1.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9935061072335025,
+   "false_alarm_rate": 0.07155080749966884
+  }
+ },
+ "fit": {
+  "hp": {
+   "C": 10.0
+  },
+  "fit_s": 439.4,
+  "total_s": 439.5
+ },
+ "pred_file": "closed/cic2017/P2/lr_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "cic2017",
+  "key": "P2|lr|s0",
+  "runtime_s": 444.1,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

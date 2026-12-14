@@ -1,0 +1,162 @@
+{
+ "source": "aseados",
+ "target": "insdn",
+ "model": "rf",
+ "seed": 4,
+ "task": "multi5",
+ "control": "none",
+ "uses_unlabelled_target": false,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "n_shared_features": 63,
+ "features_used": [
+  "ACK Flag Cnt",
+  "Active Max",
+  "Active Mean",
+  "Active Min",
+  "Active Std",
+  "Bwd Header Len",
+  "Bwd IAT Max",
+  "Bwd IAT Mean",
+  "Bwd IAT Min",
+  "Bwd IAT Std",
+  "Bwd IAT Tot",
+  "Bwd PSH Flags",
+  "Bwd Pkt Len Max",
+  "Bwd Pkt Len Mean",
+  "Bwd Pkt Len Min",
+  "Bwd Pkt Len Std",
+  "Bwd Pkts/s",
+  "Bwd Seg Size Avg",
+  "Down/Up Ratio",
+  "FIN Flag Cnt",
+  "Flow Byts/s",
+  "Flow Duration",
+  "Flow IAT Max",
+  "Flow IAT Mean",
+  "Flow IAT Min",
+  "Flow IAT Std",
+  "Flow Pkts/s",
+  "Fwd Act Data Pkts",
+  "Fwd Header Len",
+  "Fwd IAT Max",
+  "Fwd IAT Mean",
+  "Fwd IAT Min",
+  "Fwd IAT Std",
+  "Fwd IAT Tot",
+  "Fwd Pkt Len Max",
+  "Fwd Pkt Len Mean",
+  "Fwd Pkt Len Min",
+  "Fwd Pkt Len Std",
+  "Fwd Pkts/s",
+  "Fwd Seg Size Avg",
+  "Idle Max",
+  "Idle Mean",
+  "Idle Min",
+  "Idle Std",
+  "Init Bwd Win Byts",
+  "PSH Flag Cnt",
+  "Pkt Len Max",
+  "Pkt Len Mean",
+  "Pkt Len Min",
+  "Pkt Len Std",
+  "Pkt Len Var",
+  "Pkt Size Avg",
+  "Protocol",
+  "RST Flag Cnt",
+  "SYN Flag Cnt",
+  "Subflow Bwd Byts",
+  "Subflow Bwd Pkts",
+  "Subflow Fwd Byts",
+  "Subflow Fwd Pkts",
+  "Tot Bwd Pkts",
+  "Tot Fwd Pkts",
+  "TotLen Bwd Pkts",
+  "TotLen Fwd Pkts"
+ ],
+ "ks": null,
+ "n_train": 255198,
+ "n_test": 183027,
+ "metrics": {
+  "n_test": 183027,
+  "seen_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "Bot"
+  ],
+  "supported_classes": [
+   "Benign",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "Bot"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.24497443297523053,
+  "macro_f1_supported": 0.24497443297523053,
+  "accuracy_seen": 0.5087992481983532,
+  "balanced_accuracy_seen": 0.31761725691843296,
+  "per_class": {
+   "Benign": {
+    "support": 63979,
+    "f1": 0.7077413032827046,
+    "precision": 0.5496717951378979,
+    "recall": 0.9934197158442614,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 50309,
+    "f1": 0.5027265689468893,
+    "precision": 0.4394390077039769,
+    "recall": 0.5873104215945457,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 1520,
+    "f1": 0.014166130070830651,
+    "precision": 0.3333333333333333,
+    "recall": 0.007236842105263158,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 67055,
+    "f1": 0.0002381625757282565,
+    "precision": 0.06349206349206349,
+    "recall": 0.00011930504809484752,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 164,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.5626049996640011,
+   "false_alarm_rate": 0.006580284155738601
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": 0.3,
+   "min_samples_leaf": 5
+  },
+  "fit_s": 14.6,
+  "total_s": 15.3
+ },
+ "unit": {
+  "stage": "crossdata",
+  "dataset": "aseados",
+  "key": "insdn|rf|multi5|none|s4",
+  "runtime_s": 17.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

@@ -1,0 +1,5 @@
+Train,Test,RF binary macro-F1,RF AUROC,RF detection rate,RF false-alarm rate,RF 5-class macro-F1,MLP binary macro-F1,Ext. hybrid binary macro-F1,Benign-only GMM AUROC
+InSDN,InSDN (same dataset),1.000 ± 0.000,1.000 ± 0.000,1.000,0.000,0.996 ± 0.001,1.000,1.000,0.849
+InSDN,ASEADOS-SDN-IoT,0.597 ± 0.033,0.573 ± 0.038,0.556,0.361,0.323 ± 0.023,0.447,0.370,0.519
+ASEADOS-SDN-IoT,InSDN,0.711 ± 0.012,0.851 ± 0.005,0.567,0.021,0.261 ± 0.044,0.544,0.543,0.425
+ASEADOS-SDN-IoT,ASEADOS-SDN-IoT (same dataset),0.931 ± 0.000,0.983 ± 0.000,0.964,0.096,0.683 ± 0.002,0.926,0.929,0.625

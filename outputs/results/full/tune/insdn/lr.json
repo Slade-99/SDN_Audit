@@ -1,0 +1,72 @@
+{
+ "dataset": "insdn",
+ "model": "lr",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "C": 0.01
+   },
+   "val_macro_f1": 0.6192561396691297,
+   "fit": {
+    "hp": {
+     "C": 0.01
+    },
+    "fit_s": 2.6,
+    "total_s": 2.6
+   }
+  },
+  {
+   "hp": {
+    "C": 0.1
+   },
+   "val_macro_f1": 0.6883942447767213,
+   "fit": {
+    "hp": {
+     "C": 0.1
+    },
+    "fit_s": 4.1,
+    "total_s": 4.1
+   }
+  },
+  {
+   "hp": {
+    "C": 1.0
+   },
+   "val_macro_f1": 0.7166094397256849,
+   "fit": {
+    "hp": {
+     "C": 1.0
+    },
+    "fit_s": 6.2,
+    "total_s": 6.2
+   }
+  },
+  {
+   "hp": {
+    "C": 10.0
+   },
+   "val_macro_f1": 0.7382864029875523,
+   "fit": {
+    "hp": {
+     "C": 10.0
+    },
+    "fit_s": 10.5,
+    "total_s": 10.5
+   }
+  }
+ ],
+ "best": {
+  "C": 10.0
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "insdn",
+  "key": "lr",
+  "runtime_s": 24.0,
+  "quick": false,
+  "device": "cuda"
+ }
+}

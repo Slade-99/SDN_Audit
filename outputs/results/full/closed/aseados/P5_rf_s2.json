@@ -1,0 +1,142 @@
+{
+ "dataset": "aseados",
+ "protocol": "P5",
+ "model": "rf",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 5
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 289010,
+ "split": {
+  "protocol": "P5",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 289010,
+  "n_val": 34095,
+  "n_test": 102226,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 155037,
+    "val": 27555,
+    "test": 50767,
+    "test_clusters": 3391,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 94634,
+    "val": 155,
+    "test": 31235,
+    "test_clusters": 10210,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 29784,
+    "val": 4868,
+    "test": 15244,
+    "test_clusters": 14959,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 5096,
+    "val": 780,
+    "test": 2807,
+    "test_clusters": 2724,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 4459,
+    "val": 737,
+    "test": 2173,
+    "test_clusters": 1483,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 30405
+ },
+ "metrics": {
+  "n_test": 102226,
+  "seen_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.48201853340536793,
+  "macro_f1_supported": 0.48201853340536793,
+  "accuracy_seen": 0.6226009038796392,
+  "balanced_accuracy_seen": 0.5778756355768693,
+  "per_class": {
+   "Benign": {
+    "support": 50767,
+    "f1": 0.7871600461513104,
+    "precision": 0.6767035551839938,
+    "recall": 0.940709516024189,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 31235,
+    "f1": 0.0719428887931565,
+    "precision": 0.9255740300870943,
+    "recall": 0.03742596446294221,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 15244,
+    "f1": 0.6286450527201494,
+    "precision": 0.5245973581428007,
+    "recall": 0.7841773812647599,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 2807,
+    "f1": 0.36465237166991554,
+    "precision": 0.28702945990180034,
+    "recall": 0.4998218738867118,
+    "in_train": true
+   },
+   "Prob": {
+    "support": 2173,
+    "f1": 0.5576923076923077,
+    "precision": 0.5020257826887661,
+    "recall": 0.6272434422457432,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.5566178899706562,
+   "false_alarm_rate": 0.059290483975811055
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": 0.3,
+   "min_samples_leaf": 5
+  },
+  "fit_s": 13.0,
+  "total_s": 13.7
+ },
+ "pred_file": "closed/aseados/P5/rf_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P5|rf|s2",
+  "runtime_s": 14.3,
+  "quick": false,
+  "device": "cuda"
+ }
+}

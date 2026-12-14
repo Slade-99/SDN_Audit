@@ -1,0 +1,513 @@
+{
+ "files": [
+  {
+   "file": "SDN-DDoS_Traffic_Dataset.csv",
+   "rows": 1048575,
+   "cols": 26,
+   "encoding": "utf-8-sig",
+   "columns": [
+    "switch",
+    "host",
+    "src_ip",
+    "dst_ip",
+    "pkt_count",
+    "byte_count",
+    "duration",
+    "duration_nsec",
+    "tot_duration",
+    "flows",
+    "packet_per_massg",
+    "pktper_flow",
+    "byte_per_flow",
+    "pkt_rate",
+    "pair_flow",
+    "Protocol",
+    "port_no",
+    "tx_bytes",
+    "rx_bytes",
+    "tx_kbps",
+    "rx_kbps",
+    "tot_kbps",
+    "delay",
+    "jitter",
+    "packet_loss_rate",
+    "label"
+   ]
+  }
+ ],
+ "alignment": {
+  "same_columns_in_all_files": true,
+  "only_in_some_files": []
+ },
+ "n_rows": 1048575,
+ "label_column": "label",
+ "label_candidates": [
+  "label"
+ ],
+ "roles": {
+  "switch": "identifier",
+  "host": "identifier",
+  "src_ip": "identifier",
+  "dst_ip": "identifier",
+  "pkt_count": "feature",
+  "byte_count": "feature",
+  "duration": "feature",
+  "duration_nsec": "feature",
+  "tot_duration": "feature",
+  "flows": "feature",
+  "packet_per_massg": "feature",
+  "pktper_flow": "feature",
+  "byte_per_flow": "feature",
+  "pkt_rate": "feature",
+  "pair_flow": "feature",
+  "Protocol": "categorical(one-hot)",
+  "port_no": "feature",
+  "tx_bytes": "feature",
+  "rx_bytes": "feature",
+  "tx_kbps": "feature",
+  "rx_kbps": "feature",
+  "tot_kbps": "feature",
+  "delay": "feature",
+  "jitter": "feature",
+  "packet_loss_rate": "feature",
+  "label": "label"
+ },
+ "column_stats": {
+  "switch": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 1.0,
+   "max": 12.0,
+   "mean": 6.500662327444389,
+   "n_unique": 12
+  },
+  "host": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 1.0,
+   "max": 24.0,
+   "mean": 12.506475931621486,
+   "n_unique": 24
+  },
+  "src_ip": {
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 24,
+   "top": {
+    "10.0.0.7": 43996,
+    "10.0.0.17": 43988,
+    "10.0.0.16": 43984,
+    "10.0.0.15": 43983,
+    "10.0.0.3": 43912
+   },
+   "n_numeric_parsable": 0,
+   "n_inf_strings": 0
+  },
+  "dst_ip": {
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 24,
+   "top": {
+    "10.0.0.23": 44057,
+    "10.0.0.3": 43911,
+    "10.0.0.16": 43907,
+    "10.0.0.19": 43876,
+    "10.0.0.2": 43858
+   },
+   "n_numeric_parsable": 0,
+   "n_inf_strings": 0
+  },
+  "pkt_count": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 4,
+   "min": 0.0,
+   "max": 259030.0,
+   "mean": 129352.34518179434,
+   "n_unique": 254444
+  },
+  "byte_count": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 8576.0,
+   "max": 1481279350.0,
+   "mean": 741030097.7519233,
+   "n_unique": 1048184
+  },
+  "duration": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 361,
+   "min": 0.0,
+   "max": 2884.0,
+   "mean": 1440.70760889779,
+   "n_unique": 2885
+  },
+  "duration_nsec": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 1370.0,
+   "max": 897998886.0,
+   "mean": 448830889.3744558,
+   "n_unique": 1047963
+  },
+  "tot_duration": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 7589.0,
+   "max": 101000000000.0,
+   "mean": 50474529058.239426,
+   "n_unique": 1038206
+  },
+  "flows": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 70208,
+   "min": 0.0,
+   "max": 14.0,
+   "mean": 6.995747562167704,
+   "n_unique": 15
+  },
+  "packet_per_massg": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 4.0,
+   "max": 19354.0,
+   "mean": 9675.920118255728,
+   "n_unique": 19351
+  },
+  "pktper_flow": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 11874.05618,
+   "max": 30500.99983,
+   "mean": 21183.45143272602,
+   "n_unique": 1048265
+  },
+  "byte_per_flow": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 928600,
+   "n_zero": 0,
+   "min": -126354208.2,
+   "max": 16345911.62,
+   "mean": -55010006.386131786,
+   "n_unique": 1048467
+  },
+  "pkt_rate": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 876796,
+   "n_zero": 0,
+   "min": -4319.99331,
+   "max": 845.9996189,
+   "mean": -1736.5636696955246,
+   "n_unique": 1048495
+  },
+  "pair_flow": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 523597,
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.5006585127434852,
+   "n_unique": 2
+  },
+  "Protocol": {
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 3,
+   "top": {
+    "TCP": 350358,
+    "ICMP": 349427,
+    "UDP": 348790
+   },
+   "n_numeric_parsable": 0,
+   "n_inf_strings": 0
+  },
+  "port_no": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 1.0,
+   "max": 3.0,
+   "mean": 1.9996662136709344,
+   "n_unique": 3
+  },
+  "tx_bytes": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 3902.0,
+   "max": 98049719.0,
+   "mean": 49016403.22729132,
+   "n_unique": 1043050
+  },
+  "rx_bytes": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 984.0,
+   "max": 661986366.0,
+   "mean": 331136468.42166275,
+   "n_unique": 1047736
+  },
+  "tx_kbps": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 54,
+   "min": 0.0,
+   "max": 22958.0,
+   "mean": 11478.687776267792,
+   "n_unique": 22959
+  },
+  "rx_kbps": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 58,
+   "min": 0.0,
+   "max": 18987.0,
+   "mean": 9490.314961733782,
+   "n_unique": 18988
+  },
+  "tot_kbps": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 59,
+   "min": 0.0,
+   "max": 22958.0,
+   "mean": 11478.23807262237,
+   "n_unique": 22959
+  },
+  "delay": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 0.000493677,
+   "max": 99.99997958,
+   "mean": 49.97690501026164,
+   "n_unique": 1048516
+  },
+  "jitter": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 3.73e-06,
+   "max": 19.99992972,
+   "mean": 9.99327849734978,
+   "n_unique": 1048410
+  },
+  "packet_loss_rate": {
+   "dtype": "float64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 0,
+   "min": 1.11e-05,
+   "max": 4.999991183,
+   "mean": 2.502439049453909,
+   "n_unique": 1048470
+  },
+  "label": {
+   "dtype": "int64",
+   "n_nan": 0,
+   "n_posinf": 0,
+   "n_neginf": 0,
+   "n_neg": 0,
+   "n_zero": 523195,
+   "min": 0.0,
+   "max": 1.0,
+   "mean": 0.5010418901842978,
+   "n_unique": 2
+  }
+ },
+ "expected_identifiers_missing": [],
+ "suspected_identifiers": {
+  "port_no": [
+   "name hint"
+  ]
+ },
+ "label_raw_per_file": {
+  "SDN-DDoS_Traffic_Dataset.csv": {
+   "1": 525380,
+   "0": 523195
+  }
+ },
+ "label_mapped": {
+  "DDoS": 525380,
+  "Benign": 523195
+ },
+ "labels_not_in_spec": [],
+ "non_numeric_strings": {},
+ "rows_with_nan_or_inf": 0,
+ "nan_inf_by_column": {},
+ "nan_inf_rows_by_class": {},
+ "constant_feature_columns": [],
+ "n_features_before_onehot": 20,
+ "n_features_nonconstant": 20,
+ "host_pairs": {
+  "n_host_pairs": 300,
+  "per_class": {
+   "Benign": {
+    "flows": 523195,
+    "host_pairs": 300,
+    "src_addrs": 24,
+    "dst_addrs": 24,
+    "top_pair_share": 0.0037060751727367425,
+    "effective_pairs": 293.98
+   },
+   "DDoS": {
+    "flows": 525380,
+    "host_pairs": 300,
+    "src_addrs": 24,
+    "dst_addrs": 24,
+    "top_pair_share": 0.003698275533899273,
+    "effective_pairs": 294.02
+   }
+  }
+ },
+ "class_by_switch": {
+  "Benign": {
+   "1": 43646,
+   "2": 43400,
+   "3": 43768,
+   "4": 43348,
+   "5": 43817,
+   "6": 43368,
+   "7": 43467,
+   "8": 43606,
+   "9": 43641,
+   "10": 43606,
+   "11": 43729,
+   "12": 43799
+  },
+  "DDoS": {
+   "1": 43854,
+   "2": 44382,
+   "3": 43598,
+   "4": 43590,
+   "5": 44009,
+   "6": 43468,
+   "7": 43609,
+   "8": 43596,
+   "9": 43652,
+   "10": 43821,
+   "11": 43902,
+   "12": 43899
+  }
+ },
+ "physical_checks": {
+  "neg_byte_per_flow": 0.8855828147724293,
+  "neg_pkt_rate": 0.8361786233698114,
+  "neg_byte_count": 0.0,
+  "neg_pkt_count": 0.0,
+  "neg_tot_kbps": 0.0,
+  "neg_pktper_flow": 0.0,
+  "bytes_per_pkt_gt_1500": 0.8695324607205016,
+  "bytes_per_pkt_gt_9000": 0.3188622654554991,
+  "tot_kbps_eq_tx_plus_rx_1pct": 0.007609374627470615,
+  "pktper_flow_eq_pkt_over_flows_1pct": 0.007609374627470615,
+  "tot_duration_eq_sec_nsec_1pct": 0.00037670171423121856,
+  "src_ips_per_host_median": 24.0,
+  "switches_per_src_median": 12.0,
+  "src_eq_dst": 0.041768113868821975,
+  "n_rows_is_excel_limit": true
+ },
+ "text_files": {},
+ "meta": {
+  "script": "01_profile.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:07:28+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "362805dfeb354ad027b995deb0353a3e7a202c021e0588e53de38c4874ce4fb2",
+  "runtime_s": 67.5,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.8,
+   "physical_cores": 14
+  }
+ }
+}

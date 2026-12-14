@@ -1,0 +1,159 @@
+{
+ "dataset": "lan",
+ "protocol": "LOTO:Linear",
+ "model": "hgb",
+ "seed": 2,
+ "training_cap_per_class": null,
+ "hp": {
+  "learning_rate": 0.1,
+  "max_leaf_nodes": 127
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 761570,
+ "split": {
+  "protocol": "LOTO:Linear",
+  "seed": 2,
+  "seed_changes_split": true,
+  "n_train": 761570,
+  "n_val": 108795,
+  "n_test": 233193,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 734168,
+    "val": 104801,
+    "test": 223632,
+    "test_clusters": 117,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 4530,
+    "val": 668,
+    "test": 1629,
+    "test_clusters": 25,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 3110,
+    "val": 442,
+    "test": 1185,
+    "test_clusters": 29,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 5599,
+    "val": 803,
+    "test": 2001,
+    "test_clusters": 21,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 8607,
+    "val": 1279,
+    "test": 2812,
+    "test_clusters": 26,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5556,
+    "val": 802,
+    "test": 1934,
+    "test_clusters": 19,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 117
+ },
+ "metrics": {
+  "n_test": 233193,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9709791803003043,
+  "macro_f1_supported": 0.9709791803003043,
+  "accuracy_seen": 0.9955315982898286,
+  "balanced_accuracy_seen": 0.9932910827738488,
+  "per_class": {
+   "Normal": {
+    "support": 223632,
+    "f1": 0.9976948150139454,
+    "precision": 0.9996633041979233,
+    "recall": 0.9957340631036703,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 1629,
+    "f1": 0.996001230390649,
+    "precision": 0.9981504315659679,
+    "recall": 0.9938612645794966,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 1185,
+    "f1": 0.9945309213294068,
+    "precision": 0.9916107382550335,
+    "recall": 0.9974683544303797,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 2001,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 2812,
+    "f1": 0.846379496680562,
+    "precision": 0.7478854024556617,
+    "recall": 0.9747510668563301,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 1934,
+    "f1": 0.9912686183872624,
+    "precision": 0.9846938775510204,
+    "recall": 0.9979317476732161,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9921556322560402,
+   "false_alarm_rate": 0.004265936896329685
+  }
+ },
+ "fit": {
+  "hp": {
+   "learning_rate": 0.1,
+   "max_leaf_nodes": 127
+  },
+  "fit_s": 12.0,
+  "n_iter": 39,
+  "total_s": 13.2
+ },
+ "pred_file": "closed/lan/LOTO_Linear/hgb_s2_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "lan",
+  "key": "LOTO:Linear|hgb|s2",
+  "runtime_s": 14.8,
+  "quick": false,
+  "device": "cuda"
+ }
+}

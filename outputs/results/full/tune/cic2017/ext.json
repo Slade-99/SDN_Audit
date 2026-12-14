@@ -1,0 +1,136 @@
+{
+ "dataset": "cic2017",
+ "model": "ext",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "lr": 0.001,
+    "width": 1
+   },
+   "val_macro_f1": 0.8060369707207158,
+   "fit": {
+    "hp": {
+     "lr": 0.001,
+     "width": 1
+    },
+    "epochs_run": 5,
+    "best_epoch": 1,
+    "val_macro_f1": 0.8060369707207158,
+    "val_curve": [
+     0.80604,
+     0.76362,
+     0.72982,
+     0.78075,
+     0.7912
+    ],
+    "train_s": 354.8,
+    "wide_fit_s": 3.1,
+    "data_on_gpu": true,
+    "params": 30407,
+    "total_s": 361.8
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.001,
+    "width": 2
+   },
+   "val_macro_f1": 0.7995028673272117,
+   "fit": {
+    "hp": {
+     "lr": 0.001,
+     "width": 2
+    },
+    "epochs_run": 5,
+    "best_epoch": 1,
+    "val_macro_f1": 0.7995028673272117,
+    "val_curve": [
+     0.7995,
+     0.78084,
+     0.73448,
+     0.78733,
+     0.77569
+    ],
+    "train_s": 525.8,
+    "wide_fit_s": 3.0,
+    "data_on_gpu": true,
+    "params": 86599,
+    "total_s": 534.3
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.003,
+    "width": 1
+   },
+   "val_macro_f1": 0.8625543788409932,
+   "fit": {
+    "hp": {
+     "lr": 0.003,
+     "width": 1
+    },
+    "epochs_run": 5,
+    "best_epoch": 1,
+    "val_macro_f1": 0.8625543788409932,
+    "val_curve": [
+     0.86255,
+     0.81507,
+     0.79637,
+     0.85799,
+     0.79176
+    ],
+    "train_s": 354.6,
+    "wide_fit_s": 3.1,
+    "data_on_gpu": true,
+    "params": 30407,
+    "total_s": 361.6
+   }
+  },
+  {
+   "hp": {
+    "lr": 0.003,
+    "width": 2
+   },
+   "val_macro_f1": 0.8831283659831209,
+   "fit": {
+    "hp": {
+     "lr": 0.003,
+     "width": 2
+    },
+    "epochs_run": 8,
+    "best_epoch": 5,
+    "val_macro_f1": 0.8831283659831209,
+    "val_curve": [
+     0.77069,
+     0.70016,
+     0.87343,
+     0.86642,
+     0.88313,
+     0.84659,
+     0.7886,
+     0.78028
+    ],
+    "train_s": 841.5,
+    "wide_fit_s": 3.1,
+    "data_on_gpu": true,
+    "params": 86599,
+    "total_s": 850.0
+   }
+  }
+ ],
+ "best": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "cic2017",
+  "key": "ext",
+  "runtime_s": 2107.6,
+  "quick": false,
+  "device": "cuda"
+ }
+}

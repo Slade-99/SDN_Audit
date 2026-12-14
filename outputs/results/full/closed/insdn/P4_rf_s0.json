@@ -1,0 +1,127 @@
+{
+ "dataset": "insdn",
+ "protocol": "P4",
+ "model": "rf",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 110716,
+ "split": {
+  "protocol": "P4",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 110716,
+  "n_val": 18452,
+  "n_test": 55359,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 708,
+    "val": 7912,
+    "test": 55359,
+    "test_clusters": 877,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 49445,
+    "val": 864,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 2,
+    "val": 1518,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 60214,
+    "val": 6841,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 0,
+    "val": 1300,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": false
+   },
+   "Web-Attack": {
+    "train": 183,
+    "val": 0,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 164,
+    "val": 0,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 0,
+    "val": 17,
+    "test": 0,
+    "test_clusters": 0,
+    "in_train": false
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 877
+ },
+ "metrics": {
+  "n_test": 55359,
+  "seen_classes": [
+   "Normal"
+  ],
+  "supported_classes": [
+   "Normal"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9307567504925252,
+  "macro_f1_supported": 0.9307567504925252,
+  "accuracy_seen": 0.87048176448274,
+  "balanced_accuracy_seen": 0.87048176448274,
+  "per_class": {
+   "Normal": {
+    "support": 55359,
+    "f1": 0.9307567504925252,
+    "precision": 1.0,
+    "recall": 0.87048176448274,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": null,
+   "false_alarm_rate": 0.12951823551726008
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": "sqrt",
+   "min_samples_leaf": 1
+  },
+  "fit_s": 7.4,
+  "total_s": 7.6
+ },
+ "pred_file": "closed/insdn/P4/rf_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P4|rf|s0",
+  "runtime_s": 7.6,
+  "quick": false,
+  "device": "cuda"
+ }
+}

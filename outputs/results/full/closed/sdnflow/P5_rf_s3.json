@@ -1,0 +1,94 @@
+{
+ "dataset": "sdnflow",
+ "protocol": "P5",
+ "model": "rf",
+ "seed": 3,
+ "training_cap_per_class": null,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 425450,
+ "split": {
+  "protocol": "P5",
+  "seed": 3,
+  "seed_changes_split": true,
+  "n_train": 425450,
+  "n_val": 27096,
+  "n_test": 189625,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 120862,
+    "val": 20149,
+    "test": 60289,
+    "test_clusters": 1334,
+    "in_train": true
+   },
+   "Attack": {
+    "train": 304588,
+    "val": 6947,
+    "test": 129336,
+    "test_clusters": 18337,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 19671
+ },
+ "metrics": {
+  "n_test": 189625,
+  "seen_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Attack"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9964024063712555,
+  "macro_f1_supported": 0.9964024063712555,
+  "accuracy_seen": 0.9968727752142387,
+  "balanced_accuracy_seen": 0.9974595822122577,
+  "per_class": {
+   "Benign": {
+    "support": 60289,
+    "f1": 0.9951015620482575,
+    "precision": 0.9911634029948988,
+    "recall": 0.9990711406724279,
+    "in_train": true
+   },
+   "Attack": {
+    "support": 129336,
+    "f1": 0.9977032506942535,
+    "precision": 0.9995654029723332,
+    "recall": 0.9958480237520876,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9958480237520876,
+   "false_alarm_rate": 0.000928859327572194
+  }
+ },
+ "fit": {
+  "hp": {
+   "max_features": 0.3,
+   "min_samples_leaf": 1
+  },
+  "fit_s": 4.8,
+  "total_s": 5.1
+ },
+ "pred_file": "closed/sdnflow/P5/rf_s3_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "sdnflow",
+  "key": "P5|rf|s3",
+  "runtime_s": 5.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

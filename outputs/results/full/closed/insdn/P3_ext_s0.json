@@ -1,0 +1,207 @@
+{
+ "dataset": "insdn",
+ "protocol": "P3",
+ "model": "ext",
+ "seed": 0,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.003,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "model initialisation / bootstrap only (split is deterministic)",
+ "n_train_used": 110714,
+ "split": {
+  "protocol": "P3",
+  "seed": 0,
+  "seed_changes_split": false,
+  "n_train": 110714,
+  "n_val": 18451,
+  "n_test": 55362,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38387,
+    "val": 6398,
+    "test": 19194,
+    "test_clusters": 479,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30185,
+    "val": 5031,
+    "test": 15093,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 912,
+    "val": 152,
+    "test": 456,
+    "test_clusters": 456,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40233,
+    "val": 6705,
+    "test": 20117,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 780,
+    "val": 129,
+    "test": 391,
+    "test_clusters": 1,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 109,
+    "val": 19,
+    "test": 55,
+    "test_clusters": 3,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 98,
+    "val": 16,
+    "test": 50,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 10,
+    "val": 1,
+    "test": 6,
+    "test_clusters": 2,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 943
+ },
+ "metrics": {
+  "n_test": 55362,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.6357492899809838,
+  "macro_f1_supported": 0.7403358151444132,
+  "accuracy_seen": 0.8217369314692389,
+  "balanced_accuracy_seen": 0.8084336212866793,
+  "per_class": {
+   "Normal": {
+    "support": 19194,
+    "f1": 0.9826773267732677,
+    "precision": 0.9669188098840141,
+    "recall": 0.998958007710743,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 15093,
+    "f1": 0.9515956529239261,
+    "precision": 0.9927296285632018,
+    "recall": 0.9137348439674021,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 456,
+    "f1": 0.9737991266375546,
+    "precision": 0.9695652173913043,
+    "recall": 0.9780701754385965,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20117,
+    "f1": 0.7218031164976503,
+    "precision": 0.9546904391919523,
+    "recall": 0.5802555052940299,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 391,
+    "f1": 0.07180385288966724,
+    "precision": 0.0375071469411092,
+    "recall": 0.8388746803069054,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 55,
+    "f1": 0.5567010309278351,
+    "precision": 0.6428571428571429,
+    "recall": 0.4909090909090909,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 50,
+    "f1": 0.5076142131979695,
+    "precision": 0.3401360544217687,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.32,
+    "precision": 0.21052631578947367,
+    "recall": 0.6666666666666666,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9818624198186242,
+   "false_alarm_rate": 0.0010419922892570595
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.003,
+   "width": 2
+  },
+  "epochs_run": 12,
+  "best_epoch": 8,
+  "val_macro_f1": 0.7541818978134838,
+  "val_curve": [
+   0.74352,
+   0.74736,
+   0.73775,
+   0.74643,
+   0.71014,
+   0.75085,
+   0.753,
+   0.75418,
+   0.75018,
+   0.7508,
+   0.75079,
+   0.75001
+  ],
+  "train_s": 106.3,
+  "wide_fit_s": 0.6,
+  "data_on_gpu": true,
+  "params": 86504,
+  "total_s": 108.0
+ },
+ "pred_file": "closed/insdn/P3/ext_s0_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P3|ext|s0",
+  "runtime_s": 108.0,
+  "quick": false,
+  "device": "cuda"
+ }
+}

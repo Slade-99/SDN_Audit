@@ -1,0 +1,424 @@
+{
+ "datasets": {
+  "insdn": {
+   "counts": {
+    "file_rows": 343889,
+    "rows_dropped_class": 0,
+    "dropped_class_labels": {},
+    "rows_nan_inf": 0,
+    "valid_rows": 343889,
+    "dedup_precision": "float32",
+    "conflicting_rows": 211,
+    "conflicting_vectors": 80,
+    "redundant_copies_removed": 159151,
+    "kept": 184527,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 207,
+      "conflicting_vectors": 79,
+      "kept": 184667
+     },
+     "float32": {
+      "conflicting_rows": 211,
+      "conflicting_vectors": 80,
+      "kept": 184527
+     }
+    },
+    "float32_extra_collisions": 140,
+    "duplicate_share": 0.46279758875683724,
+    "conflict_share": 0.0006135700763909284,
+    "legacy_v11_paper_share": 0.46341115883322814,
+    "legacy_v1_kit_share": 0.4630817218442844
+   },
+   "classes": [
+    "Normal",
+    "DoS",
+    "DDoS",
+    "Probe",
+    "BFA",
+    "Web-Attack",
+    "BOTNET",
+    "U2R"
+   ],
+   "n_features": 65,
+   "reference_check": {
+    "precision": "float64",
+    "file_rows": {
+     "got": 343889,
+     "expected": 343889,
+     "status": "PASS"
+    },
+    "valid_rows": {
+     "got": 343889,
+     "expected": 343889,
+     "status": "PASS"
+    },
+    "conflicting_rows": {
+     "got": 207,
+     "expected": 207,
+     "status": "PASS"
+    },
+    "kept": {
+     "got": 184667,
+     "expected": 184667,
+     "status": "PASS"
+    }
+   },
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\insdn",
+    "X_shape": [
+     184527,
+     65
+    ],
+    "X_sha256": "a60ded0b41cc27617374fc0abdf35c9f8e3feb9f10744ac0e3c5fc4e635a5d18",
+    "meta_sha256": "d6cec36af8015049a3f5a093dff722c1b7ffffb93a9c0cf64e16a5eb32eccdcf"
+   },
+   "order_definition": "timestamp (s), then file, then row",
+   "utc": "2026-12-12T05:39:52+00:00"
+  },
+  "lan": {
+   "counts": {
+    "file_rows": 1125059,
+    "rows_dropped_class": 0,
+    "dropped_class_labels": {},
+    "rows_nan_inf": 0,
+    "valid_rows": 1125059,
+    "dedup_precision": "float32",
+    "conflicting_rows": 199,
+    "conflicting_vectors": 76,
+    "redundant_copies_removed": 21302,
+    "kept": 1103558,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 199,
+      "conflicting_vectors": 76,
+      "kept": 1103558
+     },
+     "float32": {
+      "conflicting_rows": 199,
+      "conflicting_vectors": 76,
+      "kept": 1103558
+     }
+    },
+    "float32_extra_collisions": 0,
+    "duplicate_share": 0.018934118121805166,
+    "conflict_share": 0.0001768796125358759,
+    "legacy_v11_paper_share": 0.019110997734340995,
+    "legacy_v1_kit_share": 0.01893746777376737
+   },
+   "classes": [
+    "Normal",
+    "DDoS",
+    "PortScan",
+    "Hijack",
+    "Injection",
+    "Linkfab"
+   ],
+   "n_features": 73,
+   "reference_check": {
+    "precision": "float64",
+    "file_rows": {
+     "got": 1125059,
+     "expected": 1125059,
+     "status": "PASS"
+    },
+    "valid_rows": {
+     "got": 1125059,
+     "expected": null,
+     "status": "no reference"
+    },
+    "conflicting_rows": {
+     "got": 199,
+     "expected": 199,
+     "status": "PASS"
+    },
+    "kept": {
+     "got": 1103558,
+     "expected": 1103558,
+     "status": "PASS"
+    }
+   },
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\lan",
+    "X_shape": [
+     1103558,
+     73
+    ],
+    "X_sha256": "006fd016cba7adf83f0a537397f050bd310c2bf52637e16b3b4559ebce71fae4",
+    "meta_sha256": "8482c1ae4936167a798a3bd33b5bc34f112abacd9258f212c974b68c3a4334c8"
+   },
+   "order_definition": "file, then row (no timestamp used)",
+   "utc": "2026-12-12T05:40:07+00:00"
+  },
+  "aseados": {
+   "counts": {
+    "file_rows": 457044,
+    "rows_dropped_class": 0,
+    "dropped_class_labels": {},
+    "rows_nan_inf": 70,
+    "valid_rows": 456974,
+    "dedup_precision": "float32",
+    "conflicting_rows": 3730,
+    "conflicting_vectors": 723,
+    "redundant_copies_removed": 27913,
+    "kept": 425331,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 3698,
+      "conflicting_vectors": 708,
+      "kept": 425403
+     },
+     "float32": {
+      "conflicting_rows": 3730,
+      "conflicting_vectors": 723,
+      "kept": 425331
+     }
+    },
+    "float32_extra_collisions": 72,
+    "duplicate_share": 0.061082249756003626,
+    "conflict_share": 0.008162389982799896,
+    "legacy_v11_paper_share": 0.06924463973880357,
+    "legacy_v1_kit_share": 0.06158492997149434
+   },
+   "classes": [
+    "Benign",
+    "Dos",
+    "DDoS",
+    "Bot",
+    "Prob"
+   ],
+   "n_features": 63,
+   "reference_check": {
+    "precision": "float64",
+    "file_rows": {
+     "got": 457044,
+     "expected": 457044,
+     "status": "PASS"
+    },
+    "valid_rows": {
+     "got": 456974,
+     "expected": 456974,
+     "status": "PASS"
+    },
+    "conflicting_rows": {
+     "got": 3698,
+     "expected": 3698,
+     "status": "PASS"
+    },
+    "kept": {
+     "got": 425403,
+     "expected": 425403,
+     "status": "PASS"
+    }
+   },
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\aseados",
+    "X_shape": [
+     425331,
+     63
+    ],
+    "X_sha256": "396fe39c40eb5e5cb7bc23f2815149b5bfc847cbfc9d0fa365ddc8f2fe7407ee",
+    "meta_sha256": "5c26f2d55faeb50edce20e37796ff137f673d35ba8135e23add478480814a1d1"
+   },
+   "order_definition": "timestamp (s), then file, then row",
+   "utc": "2026-12-12T05:40:16+00:00"
+  },
+  "cic2017": {
+   "counts": {
+    "file_rows": 2830743,
+    "rows_dropped_class": 47,
+    "dropped_class_labels": {
+     "Infiltration": 36,
+     "Heartbleed": 11
+    },
+    "rows_nan_inf": 2867,
+    "valid_rows": 2827829,
+    "dedup_precision": "float32",
+    "conflicting_rows": 82704,
+    "conflicting_vectors": 309,
+    "redundant_copies_removed": 546786,
+    "kept": 2198339,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 82458,
+      "conflicting_vectors": 270,
+      "kept": 2232577
+     },
+     "float32": {
+      "conflicting_rows": 82704,
+      "conflicting_vectors": 309,
+      "kept": 2198339
+     }
+    },
+    "float32_extra_collisions": 34238,
+    "duplicate_share": 0.19335893365546503,
+    "conflict_share": 0.029246464337129296,
+    "legacy_v11_paper_share": 0.22260539799259427,
+    "legacy_v1_kit_share": 0.19918437229634356
+   },
+   "classes": [
+    "Benign",
+    "DoS",
+    "DDoS",
+    "PortScan",
+    "BruteForce",
+    "WebAttack",
+    "Bot"
+   ],
+   "n_features": 68,
+   "reference_check": {
+    "precision": "float32",
+    "file_rows": {
+     "got": 2830743,
+     "expected": 2830743,
+     "status": "PASS"
+    },
+    "valid_rows": {
+     "got": 2827829,
+     "expected": 2827829,
+     "status": "PASS"
+    },
+    "conflicting_rows": {
+     "got": 82704,
+     "expected": 82704,
+     "status": "PASS"
+    },
+    "kept": {
+     "got": 2198339,
+     "expected": 2198339,
+     "status": "PASS"
+    }
+   },
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\cic2017",
+    "X_shape": [
+     2198339,
+     68
+    ],
+    "X_sha256": "6b5b2bc6406780c803b4ad535acd7e35e07d2f3ea94c90e402714b33e44ea7a7",
+    "meta_sha256": "58eb669e1f43217186c1591cf8b7d68ed64415868c66ddf4004583a1270744c1"
+   },
+   "order_definition": "capture day (file), then row within the file",
+   "utc": "2026-12-12T05:41:01+00:00"
+  },
+  "sdnddos": {
+   "counts": {
+    "file_rows": 1048575,
+    "rows_dropped_class": 0,
+    "dropped_class_labels": {},
+    "rows_nan_inf": 0,
+    "valid_rows": 1048575,
+    "dedup_precision": "float32",
+    "conflicting_rows": 0,
+    "conflicting_vectors": 0,
+    "redundant_copies_removed": 0,
+    "kept": 1048575,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 0,
+      "conflicting_vectors": 0,
+      "kept": 1048575
+     },
+     "float32": {
+      "conflicting_rows": 0,
+      "conflicting_vectors": 0,
+      "kept": 1048575
+     }
+    },
+    "float32_extra_collisions": 0,
+    "duplicate_share": 0.0,
+    "conflict_share": 0.0,
+    "legacy_v11_paper_share": 0.0,
+    "legacy_v1_kit_share": 0.0
+   },
+   "classes": [
+    "Benign",
+    "DDoS"
+   ],
+   "n_features": 23,
+   "reference_check": {
+    "precision": "float64",
+    "file_rows": {
+     "got": 1048575,
+     "expected": 1048575,
+     "status": "PASS"
+    },
+    "valid_rows": {
+     "got": 1048575,
+     "expected": 1048575,
+     "status": "PASS"
+    },
+    "conflicting_rows": {
+     "got": 0,
+     "expected": 0,
+     "status": "PASS"
+    },
+    "kept": {
+     "got": 1048575,
+     "expected": 1048575,
+     "status": "PASS"
+    }
+   },
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\sdnddos",
+    "X_shape": [
+     1048575,
+     23
+    ],
+    "X_sha256": "350ed6d2d58469898424525c636f6f04ddbcd6669e01dee01c2aa81b2a3689c5",
+    "meta_sha256": "5112cd77f7a3d84d631b80c4d277a831de502431888f6fb1ff8d65bbde244e0e"
+   },
+   "order_definition": "file, then row (no timestamp used)",
+   "utc": "2026-12-12T05:41:11+00:00"
+  },
+  "sdnflow": {
+   "counts": {
+    "file_rows": 662828,
+    "rows_dropped_class": 0,
+    "dropped_class_labels": {},
+    "rows_nan_inf": 0,
+    "valid_rows": 662828,
+    "dedup_precision": "float32",
+    "conflicting_rows": 14,
+    "conflicting_vectors": 7,
+    "redundant_copies_removed": 20643,
+    "kept": 642171,
+    "both_precisions": {
+     "float64": {
+      "conflicting_rows": 14,
+      "conflicting_vectors": 7,
+      "kept": 642171
+     },
+     "float32": {
+      "conflicting_rows": 14,
+      "conflicting_vectors": 7,
+      "kept": 642171
+     }
+    },
+    "float32_extra_collisions": 0,
+    "duplicate_share": 0.031143826150977327,
+    "conflict_share": 2.1121618278044982e-05,
+    "legacy_v11_paper_share": 0.03116494776925538,
+    "legacy_v1_kit_share": 0.031144483972879278
+   },
+   "classes": [
+    "Benign",
+    "Attack"
+   ],
+   "n_features": 32,
+   "reference_check": null,
+   "outputs": {
+    "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\sdnflow",
+    "X_shape": [
+     642171,
+     32
+    ],
+    "X_sha256": "5762dfbff426c3b1261ba5c6b45fcaa2337d55d411639bb6bacaa49bd0c02724",
+    "meta_sha256": "7679b80a276296385122c1e7a35ce5f3191c40ffc077a537509e8c968dad34f1"
+   },
+   "order_definition": "file, then row (no timestamp used)",
+   "utc": "2026-12-12T05:41:19+00:00"
+  }
+ },
+ "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a"
+}

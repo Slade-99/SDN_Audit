@@ -1,0 +1,21 @@
+{
+ "dataset": "aseados",
+ "p1_rows": 456974,
+ "kept_rows": 425331,
+ "identifiers": [
+  "id:Flow ID",
+  "id:Src IP",
+  "id:Src Port",
+  "id:Dst IP",
+  "id:Dst Port",
+  "id:Timestamp"
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "aseados",
+  "key": "arrays",
+  "runtime_s": 0.1,
+  "quick": false,
+  "device": "cuda"
+ }
+}

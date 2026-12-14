@@ -1,0 +1,68 @@
+{
+ "dataset": "insdn",
+ "model": "knn",
+ "protocol": "P3",
+ "seed": 0,
+ "grid": [
+  {
+   "hp": {
+    "k": 1
+   },
+   "val_macro_f1": 0.748550011237715,
+   "fit": {
+    "hp": {
+     "k": 1
+    },
+    "total_s": 1.4
+   }
+  },
+  {
+   "hp": {
+    "k": 3
+   },
+   "val_macro_f1": 0.745468674396309,
+   "fit": {
+    "hp": {
+     "k": 3
+    },
+    "total_s": 1.1
+   }
+  },
+  {
+   "hp": {
+    "k": 5
+   },
+   "val_macro_f1": 0.7517656620226882,
+   "fit": {
+    "hp": {
+     "k": 5
+    },
+    "total_s": 1.1
+   }
+  },
+  {
+   "hp": {
+    "k": 15
+   },
+   "val_macro_f1": 0.7487969745050077,
+   "fit": {
+    "hp": {
+     "k": 15
+    },
+    "total_s": 1.1
+   }
+  }
+ ],
+ "best": {
+  "k": 5
+ },
+ "selection": "validation macro-F1 over classes present in training and validation; same budget (4 configurations, neural max 8 epochs) for every model",
+ "unit": {
+  "stage": "tune",
+  "dataset": "insdn",
+  "key": "knn",
+  "runtime_s": 4.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

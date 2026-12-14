@@ -1,0 +1,233 @@
+{
+ "dataset": "LAN-SDN-NIDS",
+ "input": {
+  "files": [
+   {
+    "file": "FULL_SDN_NIDS.csv",
+    "rows": 1125059,
+    "cols": 41,
+    "encoding": "utf-8-sig"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 1125059,
+  "rows_dropped_class": 0,
+  "dropped_class_labels": {},
+  "rows_nan_inf": 0,
+  "valid_rows": 1125059,
+  "dedup_precision": "float32",
+  "conflicting_rows": 199,
+  "conflicting_vectors": 76,
+  "redundant_copies_removed": 21302,
+  "kept": 1103558,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 199,
+    "conflicting_vectors": 76,
+    "kept": 1103558
+   },
+   "float32": {
+    "conflicting_rows": 199,
+    "conflicting_vectors": 76,
+    "kept": 1103558
+   }
+  },
+  "float32_extra_collisions": 0,
+  "duplicate_share": 0.018934118121805166,
+  "conflict_share": 0.0001768796125358759,
+  "legacy_v11_paper_share": 0.019110997734340995,
+  "legacy_v1_kit_share": 0.01893746777376737
+ },
+ "classes": [
+  "Normal",
+  "DDoS",
+  "PortScan",
+  "Hijack",
+  "Injection",
+  "Linkfab"
+ ],
+ "order_definition": "file, then row (no timestamp used)",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "reference_check": {
+  "precision": "float64",
+  "file_rows": {
+   "got": 1125059,
+   "expected": 1125059,
+   "status": "PASS"
+  },
+  "valid_rows": {
+   "got": 1125059,
+   "expected": null,
+   "status": "no reference"
+  },
+  "conflicting_rows": {
+   "got": 199,
+   "expected": 199,
+   "status": "PASS"
+  },
+  "kept": {
+   "got": 1103558,
+   "expected": 1103558,
+   "status": "PASS"
+  }
+ },
+ "class_counts": {
+  "file": {
+   "Normal": 1083731,
+   "Injection": 12726,
+   "Linkfab": 8635,
+   "Hijack": 8403,
+   "DDoS": 6827,
+   "PortScan": 4737
+  },
+  "valid": {
+   "Normal": 1083731,
+   "Injection": 12726,
+   "Linkfab": 8635,
+   "Hijack": 8403,
+   "DDoS": 6827,
+   "PortScan": 4737
+  },
+  "conflicting": {
+   "Normal": 120,
+   "Linkfab": 54,
+   "Injection": 25
+  },
+  "kept": {
+   "Normal": 1062601,
+   "Injection": 12698,
+   "Hijack": 8403,
+   "Linkfab": 8292,
+   "DDoS": 6827,
+   "PortScan": 4737
+  },
+  "duplicate_share": {
+   "Normal": 0.019386729732747333,
+   "DDoS": 0.0,
+   "PortScan": 0.0,
+   "Hijack": 0.0,
+   "Injection": 0.00023573785950023574,
+   "Linkfab": 0.03346844238563984
+  }
+ },
+ "duplicates_across_groups": {
+  "topology": {
+   "kept_vectors_with_copies_in_more_than_one": 7549,
+   "rows_behind_them": 21799,
+   "by_class": {
+    "Normal": 7383,
+    "Linkfab": 165,
+    "Injection": 1,
+    "DDoS": 0,
+    "Hijack": 0,
+    "PortScan": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 17,
+  "kept_vectors_with_copies": 12645,
+  "by_class_mean": {
+   "DDoS": 1.0,
+   "Hijack": 1.0,
+   "Injection": 1.0002362576783745,
+   "Linkfab": 1.0348528702363724,
+   "Normal": 1.0197722381213645,
+   "PortScan": 1.0
+  }
+ },
+ "groups_kept": {
+  "topology": {
+   "DDoS": {
+    "Linear": 1629,
+    "Mesh": 955,
+    "Star": 999,
+    "Subnets": 1632,
+    "Tree": 1612
+   },
+   "Hijack": {
+    "Linear": 2001,
+    "Mesh": 1169,
+    "Star": 1223,
+    "Subnets": 2004,
+    "Tree": 2006
+   },
+   "Injection": {
+    "Linear": 2812,
+    "Mesh": 2262,
+    "Star": 2369,
+    "Subnets": 2746,
+    "Tree": 2509
+   },
+   "Linkfab": {
+    "Linear": 1934,
+    "Mesh": 2077,
+    "Star": 2072,
+    "Subnets": 2013,
+    "Tree": 196
+   },
+   "Normal": {
+    "Linear": 223632,
+    "Mesh": 221133,
+    "Star": 181605,
+    "Subnets": 213812,
+    "Tree": 222419
+   },
+   "PortScan": {
+    "Linear": 1185,
+    "Mesh": 640,
+    "Star": 658,
+    "Subnets": 1147,
+    "Tree": 1107
+   }
+  }
+ },
+ "features": {
+  "n": 73,
+  "constant_dropped": []
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\lan",
+  "X_shape": [
+   1103558,
+   73
+  ],
+  "X_sha256": "006fd016cba7adf83f0a537397f050bd310c2bf52637e16b3b4559ebce71fae4",
+  "meta_sha256": "8482c1ae4936167a798a3bd33b5bc34f112abacd9258f212c974b68c3a4334c8"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:40:07+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 20.5,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.6,
+   "physical_cores": 14
+  }
+ }
+}

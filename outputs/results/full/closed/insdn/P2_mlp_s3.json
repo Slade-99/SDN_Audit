@@ -1,0 +1,209 @@
+{
+ "dataset": "insdn",
+ "protocol": "P2",
+ "model": "mlp",
+ "seed": 3,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 2
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 110716,
+ "split": {
+  "protocol": "P2",
+  "seed": 3,
+  "seed_changes_split": true,
+  "n_train": 110716,
+  "n_val": 18452,
+  "n_test": 55359,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 38244,
+    "val": 6536,
+    "test": 19199,
+    "test_clusters": 861,
+    "in_train": true
+   },
+   "DoS": {
+    "train": 30141,
+    "val": 5036,
+    "test": 15132,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 901,
+    "val": 146,
+    "test": 473,
+    "test_clusters": 473,
+    "in_train": true
+   },
+   "Probe": {
+    "train": 40393,
+    "val": 6594,
+    "test": 20068,
+    "test_clusters": 7,
+    "in_train": true
+   },
+   "BFA": {
+    "train": 807,
+    "val": 110,
+    "test": 383,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "train": 117,
+    "val": 17,
+    "test": 49,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "BOTNET": {
+    "train": 104,
+    "val": 11,
+    "test": 49,
+    "test_clusters": 2,
+    "in_train": true
+   },
+   "U2R": {
+    "train": 9,
+    "val": 2,
+    "test": 6,
+    "test_clusters": 1,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 1342
+ },
+ "metrics": {
+  "n_test": 55359,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.8711509757879404,
+  "macro_f1_supported": 0.9674299847184351,
+  "accuracy_seen": 0.9958994924041258,
+  "balanced_accuracy_seen": 0.9016544950169376,
+  "per_class": {
+   "Normal": {
+    "support": 19199,
+    "f1": 0.9988019585373477,
+    "precision": 0.9988539876022295,
+    "recall": 0.9987499348924423,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 15132,
+    "f1": 0.9962626095584587,
+    "precision": 0.9972190955439316,
+    "recall": 0.9953079566481629,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 473,
+    "f1": 0.9947312961011591,
+    "precision": 0.9915966386554622,
+    "recall": 0.9978858350951374,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 20068,
+    "f1": 0.9969385469298355,
+    "precision": 0.9959222238798547,
+    "recall": 0.9979569463823001,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 383,
+    "f1": 0.850415512465374,
+    "precision": 0.9056047197640118,
+    "recall": 0.8015665796344648,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 49,
+    "f1": 0.7326732673267327,
+    "precision": 0.7115384615384616,
+    "recall": 0.7551020408163265,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 49,
+    "f1": 0.784,
+    "precision": 0.6447368421052632,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 6,
+    "f1": 0.6153846153846154,
+    "precision": 0.5714285714285714,
+    "recall": 0.6666666666666666,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.999391592920354,
+   "false_alarm_rate": 0.0012500651075576853
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 2
+  },
+  "epochs_run": 14,
+  "best_epoch": 10,
+  "val_macro_f1": 0.8265622606372096,
+  "val_curve": [
+   0.59004,
+   0.73537,
+   0.71277,
+   0.77317,
+   0.75711,
+   0.73327,
+   0.76052,
+   0.80961,
+   0.78564,
+   0.82656,
+   0.80062,
+   0.81054,
+   0.81582,
+   0.82304
+  ],
+  "train_s": 2.1,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 33864,
+  "total_s": 2.1
+ },
+ "pred_file": "closed/insdn/P2/mlp_s3_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "insdn",
+  "key": "P2|mlp|s3",
+  "runtime_s": 2.4,
+  "quick": false,
+  "device": "cuda"
+ }
+}

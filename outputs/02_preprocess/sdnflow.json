@@ -1,0 +1,192 @@
+{
+ "dataset": "SDNFlow",
+ "input": {
+  "files": [
+   {
+    "file": "SDNFlow_Dataset_Normal.csv",
+    "rows": 221564,
+    "cols": 39,
+    "encoding": "utf-8-sig"
+   },
+   {
+    "file": "SDNFlow_Dataset_attack.csv",
+    "rows": 441264,
+    "cols": 39,
+    "encoding": "utf-8-sig"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 662828,
+  "rows_dropped_class": 0,
+  "dropped_class_labels": {},
+  "rows_nan_inf": 0,
+  "valid_rows": 662828,
+  "dedup_precision": "float32",
+  "conflicting_rows": 14,
+  "conflicting_vectors": 7,
+  "redundant_copies_removed": 20643,
+  "kept": 642171,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 14,
+    "conflicting_vectors": 7,
+    "kept": 642171
+   },
+   "float32": {
+    "conflicting_rows": 14,
+    "conflicting_vectors": 7,
+    "kept": 642171
+   }
+  },
+  "float32_extra_collisions": 0,
+  "duplicate_share": 0.031143826150977327,
+  "conflict_share": 2.1121618278044982e-05,
+  "legacy_v11_paper_share": 0.03116494776925538,
+  "legacy_v1_kit_share": 0.031144483972879278
+ },
+ "generic_resolution": {
+  "label_column": "Attack",
+  "label_candidates": [
+   "Attack"
+  ],
+  "label_source": "column",
+  "auto_identifiers": {},
+  "identifiers_used": [
+   "flow_ID",
+   "ipv4_src",
+   "ipv4_dst",
+   "src_port",
+   "dst_port"
+  ],
+  "provisional": true
+ },
+ "classes": [
+  "Benign",
+  "Attack"
+ ],
+ "order_definition": "file, then row (no timestamp used)",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "class_counts": {
+  "file": {
+   "Attack": 441264,
+   "Benign": 221564
+  },
+  "valid": {
+   "Attack": 441264,
+   "Benign": 221564
+  },
+  "conflicting": {
+   "Benign": 7,
+   "Attack": 7
+  },
+  "kept": {
+   "Attack": 440871,
+   "Benign": 201300
+  },
+  "duplicate_share": {
+   "Benign": 0.09142730768536404,
+   "Attack": 0.0008747597809927844
+  }
+ },
+ "duplicates_across_groups": {
+  "host_pair": {
+   "kept_vectors_with_copies_in_more_than_one": 4583,
+   "rows_behind_them": 10129,
+   "by_class": {
+    "Benign": 4323,
+    "Attack": 260
+   }
+  },
+  "capture_group": {
+   "kept_vectors_with_copies_in_more_than_one": 0,
+   "rows_behind_them": 0,
+   "by_class": {
+    "Attack": 0,
+    "Benign": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 7,
+  "kept_vectors_with_copies": 17474,
+  "by_class_mean": {
+   "Attack": 1.0008755395569227,
+   "Benign": 1.1006308991554894
+  }
+ },
+ "groups_kept": {
+  "capture_group": {
+   "Attack": {
+    "SDNFlow_Dataset_Normal": 0,
+    "SDNFlow_Dataset_attack": 440871
+   },
+   "Benign": {
+    "SDNFlow_Dataset_Normal": 201300,
+    "SDNFlow_Dataset_attack": 0
+   }
+  },
+  "host_pairs_per_class": {
+   "Attack": {
+    "flows": 440871,
+    "host_pairs": 58264,
+    "top_pair_share": 0.27726704636957294,
+    "effective_pairs": 10.35
+   },
+   "Benign": {
+    "flows": 201300,
+    "host_pairs": 3131,
+    "top_pair_share": 0.2375558867362146,
+    "effective_pairs": 17.15
+   }
+  },
+  "n_host_pairs": 61395
+ },
+ "features": {
+  "n": 32,
+  "constant_dropped": []
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\sdnflow",
+  "X_shape": [
+   642171,
+   32
+  ],
+  "X_sha256": "5762dfbff426c3b1261ba5c6b45fcaa2337d55d411639bb6bacaa49bd0c02724",
+  "meta_sha256": "7679b80a276296385122c1e7a35ce5f3191c40ffc077a537509e8c968dad34f1"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:41:19+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 92.3,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.6,
+   "physical_cores": 14
+  }
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "dataset": "CIC-IDS2017",
+ "input": {
+  "files": [
+   {
+    "file": "Monday-WorkingHours.pcap_ISCX.csv",
+    "rows": 529918,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "rows": 445909,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Wednesday-workingHours.pcap_ISCX.csv",
+    "rows": 692703,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "rows": 170366,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "rows": 288602,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "rows": 191033,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "rows": 286467,
+    "cols": 79,
+    "encoding": "latin1"
+   },
+   {
+    "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "rows": 225745,
+    "cols": 79,
+    "encoding": "latin1"
+   }
+  ],
+  "non_numeric": {},
+  "auto_dropped_index_columns": []
+ },
+ "counts": {
+  "file_rows": 2830743,
+  "rows_dropped_class": 47,
+  "dropped_class_labels": {
+   "Infiltration": 36,
+   "Heartbleed": 11
+  },
+  "rows_nan_inf": 2867,
+  "valid_rows": 2827829,
+  "dedup_precision": "float32",
+  "conflicting_rows": 82704,
+  "conflicting_vectors": 309,
+  "redundant_copies_removed": 546786,
+  "kept": 2198339,
+  "both_precisions": {
+   "float64": {
+    "conflicting_rows": 82458,
+    "conflicting_vectors": 270,
+    "kept": 2232577
+   },
+   "float32": {
+    "conflicting_rows": 82704,
+    "conflicting_vectors": 309,
+    "kept": 2198339
+   }
+  },
+  "float32_extra_collisions": 34238,
+  "duplicate_share": 0.19335893365546503,
+  "conflict_share": 0.029246464337129296,
+  "legacy_v11_paper_share": 0.22260539799259427,
+  "legacy_v1_kit_share": 0.19918437229634356
+ },
+ "classes": [
+  "Benign",
+  "DoS",
+  "DDoS",
+  "PortScan",
+  "BruteForce",
+  "WebAttack",
+  "Bot"
+ ],
+ "order_definition": "capture day (file), then row within the file",
+ "definitions": {
+  "duplicate_share": "redundant exact copies removed / valid rows (conflicting rows excluded from the numerator)",
+  "conflict_share": "rows whose feature vector occurs with more than one label / valid rows (all removed)",
+  "legacy_v11_paper_share": "1 - kept/valid (what v11 Table XVI reported)",
+  "legacy_v1_kit_share": "1 - kept/(valid - conflicting) (what the v1 audit kit reported)"
+ },
+ "reference_check": {
+  "precision": "float32",
+  "file_rows": {
+   "got": 2830743,
+   "expected": 2830743,
+   "status": "PASS"
+  },
+  "valid_rows": {
+   "got": 2827829,
+   "expected": 2827829,
+   "status": "PASS"
+  },
+  "conflicting_rows": {
+   "got": 82704,
+   "expected": 82704,
+   "status": "PASS"
+  },
+  "kept": {
+   "got": 2198339,
+   "expected": 2198339,
+   "status": "PASS"
+  }
+ },
+ "class_counts": {
+  "file": {
+   "Benign": 2273097,
+   "DoS": 252661,
+   "PortScan": 158930,
+   "DDoS": 128027,
+   "BruteForce": 13835,
+   "WebAttack": 2180,
+   "Bot": 1966,
+   "nan": 47
+  },
+  "valid": {
+   "Benign": 2271320,
+   "DoS": 251712,
+   "PortScan": 158804,
+   "DDoS": 128025,
+   "BruteForce": 13832,
+   "WebAttack": 2180,
+   "Bot": 1956
+  },
+  "conflicting": {
+   "PortScan": 76265,
+   "DoS": 4992,
+   "Benign": 1239,
+   "Bot": 202,
+   "DDoS": 6
+  },
+  "kept": {
+   "Benign": 1862218,
+   "DoS": 193570,
+   "DDoS": 128011,
+   "BruteForce": 9150,
+   "WebAttack": 2143,
+   "PortScan": 1850,
+   "Bot": 1397
+  },
+  "duplicate_share": {
+   "Benign": 0.1795709103076625,
+   "DoS": 0.21115401728960081,
+   "DDoS": 6.248779535247022e-05,
+   "PortScan": 0.5081043298657465,
+   "BruteForce": 0.33849045691150953,
+   "WebAttack": 0.016972477064220184,
+   "Bot": 0.18251533742331288
+  }
+ },
+ "duplicates_across_groups": {
+  "day": {
+   "kept_vectors_with_copies_in_more_than_one": 66646,
+   "rows_behind_them": 351163,
+   "by_class": {
+    "Benign": 66646,
+    "Bot": 0,
+    "BruteForce": 0,
+    "DDoS": 0,
+    "DoS": 0,
+    "PortScan": 0,
+    "WebAttack": 0
+   }
+  }
+ },
+ "multiplicity": {
+  "max": 9329,
+  "kept_vectors_with_copies": 95449,
+  "by_class_mean": {
+   "Benign": 1.219020007324599,
+   "Bot": 1.2555476020042948,
+   "BruteForce": 1.5116939890710384,
+   "DDoS": 1.0000624946293677,
+   "DoS": 1.2745776721599422,
+   "PortScan": 44.615675675675675,
+   "WebAttack": 1.0172655156322912
+  }
+ },
+ "groups_kept": {
+  "day": {
+   "Benign": {
+    "0": 458690,
+    "1": 369408,
+    "2": 366690,
+    "3": 137879,
+    "4": 187526,
+    "5": 155021,
+    "6": 102493,
+    "7": 84511
+   },
+   "Bot": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1397,
+    "6": 0,
+    "7": 0
+   },
+   "BruteForce": {
+    "0": 0,
+    "1": 9150,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "DDoS": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 128011
+   },
+   "DoS": {
+    "0": 0,
+    "1": 0,
+    "2": 193570,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "PortScan": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1850,
+    "7": 0
+   },
+   "WebAttack": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 2143,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   }
+  }
+ },
+ "features": {
+  "n": 68,
+  "constant_dropped": [
+   "Bwd PSH Flags",
+   "Bwd URG Flags",
+   "Fwd Avg Bytes/Bulk",
+   "Fwd Avg Packets/Bulk",
+   "Fwd Avg Bulk Rate",
+   "Bwd Avg Bytes/Bulk",
+   "Bwd Avg Packets/Bulk",
+   "Bwd Avg Bulk Rate"
+  ]
+ },
+ "outputs": {
+  "dir": "D:\\Works\\SDN_Audit\\cache\\clean\\cic2017",
+  "X_shape": [
+   2198339,
+   68
+  ],
+  "X_sha256": "6b5b2bc6406780c803b4ad535acd7e35e07d2f3ea94c90e402714b33e44ea7a7",
+  "meta_sha256": "58eb669e1f43217186c1591cf8b7d68ed64415868c66ddf4004583a1270744c1"
+ },
+ "meta": {
+  "script": "02_preprocess.py",
+  "pipeline_version": "2.0.0-dev",
+  "utc": "2026-12-12T05:41:01+00:00",
+  "config_path": "D:\\Works\\SDN_Audit\\config.toml",
+  "config_sha256": "31b3de2026a201774724b672c49b0a0aeeeb7eab9750cf240e20767aed21f07a",
+  "runtime_s": 74.4,
+  "env": {
+   "python": "3.12.16",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "logical_cpus": 20,
+   "packages": {
+    "numpy": "2.4.0",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cu126"
+   },
+   "ram_gb": 15.8,
+   "ram_available_gb": 6.6,
+   "physical_cores": 14
+  }
+ }
+}

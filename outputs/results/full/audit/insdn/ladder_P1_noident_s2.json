@@ -1,0 +1,245 @@
+{
+ "dataset": "insdn",
+ "variant": "P1_noident",
+ "seed": 2,
+ "hp": {
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "Protocol",
+  "Flow Duration",
+  "Tot Fwd Pkts",
+  "Tot Bwd Pkts",
+  "TotLen Fwd Pkts",
+  "TotLen Bwd Pkts",
+  "Fwd Pkt Len Max",
+  "Fwd Pkt Len Min",
+  "Fwd Pkt Len Mean",
+  "Fwd Pkt Len Std",
+  "Bwd Pkt Len Max",
+  "Bwd Pkt Len Min",
+  "Bwd Pkt Len Mean",
+  "Bwd Pkt Len Std",
+  "Flow Byts/s",
+  "Flow Pkts/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Tot",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Tot",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Bwd PSH Flags",
+  "Bwd URG Flags",
+  "Fwd Header Len",
+  "Bwd Header Len",
+  "Fwd Pkts/s",
+  "Bwd Pkts/s",
+  "Pkt Len Min",
+  "Pkt Len Max",
+  "Pkt Len Mean",
+  "Pkt Len Std",
+  "Pkt Len Var",
+  "FIN Flag Cnt",
+  "SYN Flag Cnt",
+  "RST Flag Cnt",
+  "PSH Flag Cnt",
+  "ACK Flag Cnt",
+  "URG Flag Cnt",
+  "Down/Up Ratio",
+  "Pkt Size Avg",
+  "Fwd Seg Size Avg",
+  "Bwd Seg Size Avg",
+  "Subflow Fwd Pkts",
+  "Subflow Fwd Byts",
+  "Subflow Bwd Pkts",
+  "Subflow Bwd Byts",
+  "Init Bwd Win Byts",
+  "Fwd Act Data Pkts",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "rows": "raw valid rows, duplicates kept",
+  "n_train": 206333,
+  "n_test": 103167
+ },
+ "metrics": {
+  "n_test": 103167,
+  "seen_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA",
+   "Web-Attack",
+   "BOTNET",
+   "U2R"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DoS",
+   "DDoS",
+   "Probe",
+   "BFA"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.8529034765086545,
+  "macro_f1_supported": 0.9831123620718694,
+  "accuracy_seen": 0.9989240745587252,
+  "balanced_accuracy_seen": 0.8488012990820187,
+  "per_class": {
+   "Normal": {
+    "support": 20452,
+    "f1": 0.9996333145916347,
+    "precision": 0.9995600097775605,
+    "recall": 0.9997066301584198,
+    "in_train": true
+   },
+   "DoS": {
+    "support": 16208,
+    "f1": 0.999013076733284,
+    "precision": 0.998766650222003,
+    "recall": 0.9992596248766041,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 36598,
+    "f1": 0.9999726753559035,
+    "precision": 1.0,
+    "recall": 0.9999453522050386,
+    "in_train": true
+   },
+   "Probe": {
+    "support": 29386,
+    "f1": 0.9983676800652928,
+    "precision": 0.9976891184666621,
+    "recall": 0.9990471653168176,
+    "in_train": true
+   },
+   "BFA": {
+    "support": 417,
+    "f1": 0.9185750636132316,
+    "precision": 0.978319783197832,
+    "recall": 0.8657074340527577,
+    "in_train": true
+   },
+   "Web-Attack": {
+    "support": 60,
+    "f1": 0.9421487603305785,
+    "precision": 0.9344262295081968,
+    "recall": 0.95,
+    "in_train": true
+   },
+   "BOTNET": {
+    "support": 43,
+    "f1": 0.9655172413793104,
+    "precision": 0.9545454545454546,
+    "recall": 0.9767441860465116,
+    "in_train": true
+   },
+   "U2R": {
+    "support": 3,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.999891192649459,
+   "false_alarm_rate": 0.0002933698415802855
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 971.82,
+  "max_nodes": 1597
+ },
+ "top_importances": [
+  {
+   "feature": "Init Bwd Win Byts",
+   "importance": 0.091268465054028
+  },
+  {
+   "feature": "Bwd Header Len",
+   "importance": 0.05957714685794847
+  },
+  {
+   "feature": "Flow Duration",
+   "importance": 0.04117788143059132
+  },
+  {
+   "feature": "Protocol",
+   "importance": 0.03955445322561338
+  },
+  {
+   "feature": "Flow IAT Min",
+   "importance": 0.03657756188615885
+  },
+  {
+   "feature": "Bwd Pkts/s",
+   "importance": 0.03597545077537473
+  },
+  {
+   "feature": "Fwd Header Len",
+   "importance": 0.033745057964000645
+  },
+  {
+   "feature": "Fwd Pkts/s",
+   "importance": 0.0316900881619574
+  },
+  {
+   "feature": "Flow Pkts/s",
+   "importance": 0.030385530058911727
+  },
+  {
+   "feature": "Flow IAT Max",
+   "importance": 0.025804780290335873
+  },
+  {
+   "feature": "Flow IAT Mean",
+   "importance": 0.025103387270130156
+  },
+  {
+   "feature": "Fwd IAT Max",
+   "importance": 0.024743980481642818
+  },
+  {
+   "feature": "Subflow Fwd Pkts",
+   "importance": 0.024256958252984885
+  },
+  {
+   "feature": "Tot Fwd Pkts",
+   "importance": 0.02180892652876885
+  },
+  {
+   "feature": "Pkt Len Mean",
+   "importance": 0.020047084755526398
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "insdn",
+  "key": "ladder|P1_noident|s2",
+  "runtime_s": 7.0,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

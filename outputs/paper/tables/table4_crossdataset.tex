@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Cross-dataset transfer on the features InSDN and ASEADOS-SDN-IoT share (mean $\pm$ 95\% CI over seeds). Same-dataset rows use a random split of that dataset with the same shared features and classes.}
+\label{tab:table4_crossdataset}
+\footnotesize
+\begin{tabular}{llllllllll}
+\hline
+Train & Test & RF binary macro-F1 & RF AUROC & RF detection rate & RF false-alarm rate & RF 5-class macro-F1 & MLP binary macro-F1 & Ext. hybrid binary macro-F1 & Benign-only GMM AUROC \\
+\hline
+InSDN & InSDN (same dataset) & 1.000 $\pm$ 0.000 & 1.000 $\pm$ 0.000 & 1.000 & 0.000 & 0.996 $\pm$ 0.001 & 1.000 & 1.000 & 0.849 \\
+InSDN & ASEADOS-SDN-IoT & 0.597 $\pm$ 0.033 & 0.573 $\pm$ 0.038 & 0.556 & 0.361 & 0.323 $\pm$ 0.023 & 0.447 & 0.370 & 0.519 \\
+ASEADOS-SDN-IoT & InSDN & 0.711 $\pm$ 0.012 & 0.851 $\pm$ 0.005 & 0.567 & 0.021 & 0.261 $\pm$ 0.044 & 0.544 & 0.543 & 0.425 \\
+ASEADOS-SDN-IoT & ASEADOS-SDN-IoT (same dataset) & 0.931 $\pm$ 0.000 & 0.983 $\pm$ 0.000 & 0.964 & 0.096 & 0.683 $\pm$ 0.002 & 0.926 & 0.929 & 0.625 \\
+\hline
+\end{tabular}
+\end{table}

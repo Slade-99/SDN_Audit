@@ -1,0 +1,10 @@
+# Stage 1 (data check, profile, preprocess). Exact versions are written to outputs/env_lock.txt
+# by 00_check_data.py; that file becomes the pinned list reported in the paper.
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15
+scipy>=1.13
+scikit-learn>=1.5
+psutil>=5.9
+tqdm>=4.66
+# PyTorch is installed later (CUDA build for the GTX 1650), before the experiment scripts.

@@ -1,0 +1,156 @@
+{
+ "dataset": "lan",
+ "protocol": "LOTO:Star",
+ "model": "svm",
+ "seed": 4,
+ "training_cap_per_class": null,
+ "hp": {
+  "C": 0.01
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 800303,
+ "split": {
+  "protocol": "LOTO:Star",
+  "seed": 4,
+  "seed_changes_split": true,
+  "n_train": 800303,
+  "n_val": 114329,
+  "n_test": 188926,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 770883,
+    "val": 110113,
+    "test": 181605,
+    "test_clusters": 95,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 5117,
+    "val": 711,
+    "test": 999,
+    "test_clusters": 20,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 3551,
+    "val": 528,
+    "test": 658,
+    "test_clusters": 24,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 6287,
+    "val": 893,
+    "test": 1223,
+    "test_clusters": 17,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 9027,
+    "val": 1302,
+    "test": 2369,
+    "test_clusters": 22,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5438,
+    "val": 782,
+    "test": 2072,
+    "test_clusters": 16,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 95
+ },
+ "metrics": {
+  "n_test": 188926,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.8417700701090137,
+  "macro_f1_supported": 0.8417700701090137,
+  "accuracy_seen": 0.9636947799667595,
+  "balanced_accuracy_seen": 0.9583524033495356,
+  "per_class": {
+   "Normal": {
+    "support": 181605,
+    "f1": 0.9808203075803585,
+    "precision": 0.997302219692658,
+    "recall": 0.9648743151344952,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 999,
+    "f1": 0.9297752808988764,
+    "precision": 0.8733509234828496,
+    "recall": 0.993993993993994,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 658,
+    "f1": 0.8164281269446173,
+    "precision": 0.6912539515279241,
+    "recall": 0.9969604863221885,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 1223,
+    "f1": 0.9683293745051464,
+    "precision": 0.9386032233307752,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 2369,
+    "f1": 0.3932110271755126,
+    "precision": 0.2561349693251534,
+    "recall": 0.8459265512874631,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 2072,
+    "f1": 0.9620563035495716,
+    "precision": 0.9761549925484352,
+    "recall": 0.9483590733590733,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9352547466193143,
+   "false_alarm_rate": 0.035125684865504804
+  }
+ },
+ "fit": {
+  "hp": {
+   "C": 0.01
+  },
+  "fit_s": 101.4,
+  "total_s": 101.5
+ },
+ "pred_file": "closed/lan/LOTO_Star/svm_s4_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "lan",
+  "key": "LOTO:Star|svm|s4",
+  "runtime_s": 103.2,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}

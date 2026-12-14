@@ -1,0 +1,160 @@
+{
+ "dataset": "aseados",
+ "protocol": "P5",
+ "model": "mlp",
+ "seed": 1,
+ "training_cap_per_class": null,
+ "hp": {
+  "lr": 0.001,
+  "width": 1
+ },
+ "hp_source": "tuned",
+ "seed_controls": "split (random), model initialisation / bootstrap",
+ "n_train_used": 306465,
+ "split": {
+  "protocol": "P5",
+  "seed": 1,
+  "seed_changes_split": true,
+  "n_train": 306465,
+  "n_val": 36410,
+  "n_test": 82456,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Benign": {
+    "train": 151605,
+    "val": 29961,
+    "test": 51793,
+    "test_clusters": 3992,
+    "in_train": true
+   },
+   "Dos": {
+    "train": 115484,
+    "val": 134,
+    "test": 10406,
+    "test_clusters": 9870,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 29837,
+    "val": 4814,
+    "test": 15245,
+    "test_clusters": 14942,
+    "in_train": true
+   },
+   "Bot": {
+    "train": 5081,
+    "val": 773,
+    "test": 2829,
+    "test_clusters": 2745,
+    "in_train": true
+   },
+   "Prob": {
+    "train": 4458,
+    "val": 728,
+    "test": 2183,
+    "test_clusters": 1442,
+    "in_train": true
+   }
+  },
+  "cluster": "host_pair",
+  "test_clusters": 30553
+ },
+ "metrics": {
+  "n_test": 82456,
+  "seen_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "supported_classes": [
+   "Benign",
+   "Dos",
+   "DDoS",
+   "Bot",
+   "Prob"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.4402087727773786,
+  "macro_f1_supported": 0.4402087727773786,
+  "accuracy_seen": 0.749927233918696,
+  "balanced_accuracy_seen": 0.4755043746464385,
+  "per_class": {
+   "Benign": {
+    "support": 51793,
+    "f1": 0.9175279517424213,
+    "precision": 0.9129503966357642,
+    "recall": 0.9221516421137992,
+    "in_train": true
+   },
+   "Dos": {
+    "support": 10406,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 15245,
+    "f1": 0.6262505599522175,
+    "precision": 0.5045514697036532,
+    "recall": 0.8253197769760577,
+    "in_train": true
+   },
+   "Bot": {
+    "support": 2829,
+    "f1": 0.1854853232486944,
+    "precision": 0.18906020558002937,
+    "recall": 0.1820431247790739,
+    "in_train": true
+   },
+   "Prob": {
+    "support": 2183,
+    "f1": 0.4717800289435601,
+    "precision": 0.49821701477330615,
+    "recall": 0.44800732936326154,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.8514822424420311,
+   "false_alarm_rate": 0.07784835788620084
+  }
+ },
+ "fit": {
+  "hp": {
+   "lr": 0.001,
+   "width": 1
+  },
+  "epochs_run": 10,
+  "best_epoch": 6,
+  "val_macro_f1": 0.4651807845316795,
+  "val_curve": [
+   0.4124,
+   0.42382,
+   0.43618,
+   0.43312,
+   0.43579,
+   0.46518,
+   0.45533,
+   0.44226,
+   0.44664,
+   0.44527
+  ],
+  "train_s": 4.1,
+  "wide_fit_s": 0.0,
+  "data_on_gpu": true,
+  "params": 16773,
+  "total_s": 4.1
+ },
+ "pred_file": "closed/aseados/P5/mlp_s1_full.npz",
+ "unit": {
+  "stage": "closed",
+  "dataset": "aseados",
+  "key": "P5|mlp|s1",
+  "runtime_s": 4.7,
+  "quick": false,
+  "device": "cuda"
+ }
+}

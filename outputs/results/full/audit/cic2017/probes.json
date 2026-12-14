@@ -1,0 +1,958 @@
+{
+ "dataset": "cic2017",
+ "model": "decision tree, max_depth=12, one column",
+ "splits": {
+  "P1_random_raw": {
+   "n_train": 1696697,
+   "n_test": 848349,
+   "columns": {
+    "id:Destination Port": {
+     "kind": "identifier",
+     "accuracy": 0.8291740781211506,
+     "macro_f1_seen": 0.40031447143468313,
+     "macro_f1_supported": 0.40031447143468313
+    },
+    "Flow Duration": {
+     "kind": "behavioural",
+     "accuracy": 0.8617656176880034,
+     "macro_f1_seen": 0.3213509865266198,
+     "macro_f1_supported": 0.3213509865266198
+    },
+    "Total Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8050625391201027,
+     "macro_f1_seen": 0.17240531695336228,
+     "macro_f1_supported": 0.17240531695336228
+    },
+    "Total Backward Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8180878388493414,
+     "macro_f1_seen": 0.23254001976994124,
+     "macro_f1_supported": 0.23254001976994124
+    },
+    "Total Length of Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8992537269449248,
+     "macro_f1_seen": 0.5850684373463606,
+     "macro_f1_supported": 0.5850684373463606
+    },
+    "Total Length of Bwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9047479280343349,
+     "macro_f1_seen": 0.5185346301401949,
+     "macro_f1_supported": 0.5185346301401949
+    },
+    "Fwd Packet Length Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8759932527768642,
+     "macro_f1_seen": 0.5097961413902536,
+     "macro_f1_supported": 0.5097961413902536
+    },
+    "Fwd Packet Length Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8091327979404702,
+     "macro_f1_seen": 0.20443770402687486,
+     "macro_f1_supported": 0.20443770402687486
+    },
+    "Fwd Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8445474680821219,
+     "macro_f1_seen": 0.41929423532894294,
+     "macro_f1_supported": 0.41929423532894294
+    },
+    "Fwd Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.848607118061081,
+     "macro_f1_seen": 0.49100236426847005,
+     "macro_f1_supported": 0.49100236426847005
+    },
+    "Bwd Packet Length Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8826202423766634,
+     "macro_f1_seen": 0.41762042763045054,
+     "macro_f1_supported": 0.41762042763045054
+    },
+    "Bwd Packet Length Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8030680769353179,
+     "macro_f1_seen": 0.12740254199649056,
+     "macro_f1_supported": 0.12740254199649056
+    },
+    "Bwd Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8926668151904464,
+     "macro_f1_seen": 0.5323870944401294,
+     "macro_f1_supported": 0.5323870944401294
+    },
+    "Bwd Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8891376072819087,
+     "macro_f1_seen": 0.5352382603165246,
+     "macro_f1_supported": 0.5352382603165246
+    },
+    "Flow Bytes/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8661730019131277,
+     "macro_f1_seen": 0.36188069110215165,
+     "macro_f1_supported": 0.36188069110215165
+    },
+    "Flow Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8582552699419697,
+     "macro_f1_seen": 0.29592276479274193,
+     "macro_f1_supported": 0.29592276479274193
+    },
+    "Flow IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8595012194273819,
+     "macro_f1_seen": 0.2980861730672193,
+     "macro_f1_supported": 0.2980861730672193
+    },
+    "Flow IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8491811742572927,
+     "macro_f1_seen": 0.25634918950123314,
+     "macro_f1_supported": 0.25634918950123314
+    },
+    "Flow IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8666374334147856,
+     "macro_f1_seen": 0.3484276622704496,
+     "macro_f1_supported": 0.3484276622704496
+    },
+    "Flow IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8117637906097609,
+     "macro_f1_seen": 0.18575061643753094,
+     "macro_f1_supported": 0.18575061643753094
+    },
+    "Fwd IAT Total": {
+     "kind": "behavioural",
+     "accuracy": 0.8629243389218353,
+     "macro_f1_seen": 0.3038081504838474,
+     "macro_f1_supported": 0.3038081504838474
+    },
+    "Fwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8571637380370578,
+     "macro_f1_seen": 0.2859429818446594,
+     "macro_f1_supported": 0.2859429818446594
+    },
+    "Fwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8605243832432171,
+     "macro_f1_seen": 0.30007328451051224,
+     "macro_f1_supported": 0.30007328451051224
+    },
+    "Fwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8666480422561941,
+     "macro_f1_seen": 0.3129116467741407,
+     "macro_f1_supported": 0.3129116467741407
+    },
+    "Fwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8144596150876585,
+     "macro_f1_seen": 0.21309349077450085,
+     "macro_f1_supported": 0.21309349077450085
+    },
+    "Bwd IAT Total": {
+     "kind": "behavioural",
+     "accuracy": 0.8377024078533717,
+     "macro_f1_seen": 0.28199304077204396,
+     "macro_f1_supported": 0.28199304077204396
+    },
+    "Bwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8303269055542,
+     "macro_f1_seen": 0.25259905798735166,
+     "macro_f1_supported": 0.25259905798735166
+    },
+    "Bwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8355393829662084,
+     "macro_f1_seen": 0.29185407220875476,
+     "macro_f1_supported": 0.29185407220875476
+    },
+    "Bwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8452559029361737,
+     "macro_f1_seen": 0.31460932554821397,
+     "macro_f1_supported": 0.31460932554821397
+    },
+    "Bwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8308007671371098,
+     "macro_f1_seen": 0.23456810260244013,
+     "macro_f1_supported": 0.23456810260244013
+    },
+    "Fwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Bwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Fwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Bwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Fwd Header Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8631094042664045,
+     "macro_f1_seen": 0.3972888398847669,
+     "macro_f1_supported": 0.3972888398847669
+    },
+    "Bwd Header Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8478621416421779,
+     "macro_f1_seen": 0.3437371468253324,
+     "macro_f1_supported": 0.3437371468253324
+    },
+    "Fwd Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8590438604866629,
+     "macro_f1_seen": 0.3142301387437337,
+     "macro_f1_supported": 0.3142301387437337
+    },
+    "Bwd Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8621593235802718,
+     "macro_f1_seen": 0.3164179285083617,
+     "macro_f1_supported": 0.3164179285083617
+    },
+    "Min Packet Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8077182857526796,
+     "macro_f1_seen": 0.2016420629277636,
+     "macro_f1_supported": 0.2016420629277636
+    },
+    "Max Packet Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8780384016483782,
+     "macro_f1_seen": 0.448478893673041,
+     "macro_f1_supported": 0.448478893673041
+    },
+    "Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9244037536438423,
+     "macro_f1_seen": 0.6465297430153546,
+     "macro_f1_supported": 0.6465297430153546
+    },
+    "Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.9354334124281398,
+     "macro_f1_seen": 0.6599385143532647,
+     "macro_f1_supported": 0.6599385143532647
+    },
+    "Packet Length Variance": {
+     "kind": "behavioural",
+     "accuracy": 0.9350821419015052,
+     "macro_f1_seen": 0.6589449088447173,
+     "macro_f1_supported": 0.6589449088447173
+    },
+    "FIN Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.80963023472651,
+     "macro_f1_seen": 0.1755142768966894,
+     "macro_f1_supported": 0.1755142768966894
+    },
+    "SYN Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "RST Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "PSH Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "ACK Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "URG Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "CWE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "ECE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Down/Up Ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Average Packet Size": {
+     "kind": "behavioural",
+     "accuracy": 0.9303765313567883,
+     "macro_f1_seen": 0.6752164015852415,
+     "macro_f1_supported": 0.6752164015852415
+    },
+    "Avg Fwd Segment Size": {
+     "kind": "behavioural",
+     "accuracy": 0.8445474680821219,
+     "macro_f1_seen": 0.41929423532894294,
+     "macro_f1_supported": 0.41929423532894294
+    },
+    "Avg Bwd Segment Size": {
+     "kind": "behavioural",
+     "accuracy": 0.8926668151904464,
+     "macro_f1_seen": 0.5323870944401294,
+     "macro_f1_supported": 0.5323870944401294
+    },
+    "Fwd Avg Bytes/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Fwd Avg Packets/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Fwd Avg Bulk Rate": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Bwd Avg Bytes/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Bwd Avg Packets/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Bwd Avg Bulk Rate": {
+     "kind": "behavioural",
+     "accuracy": 0.8030397866915621,
+     "macro_f1_seen": 0.1272517338487225,
+     "macro_f1_supported": 0.1272517338487225
+    },
+    "Subflow Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8050625391201027,
+     "macro_f1_seen": 0.17240531695336228,
+     "macro_f1_supported": 0.17240531695336228
+    },
+    "Subflow Fwd Bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.8992537269449248,
+     "macro_f1_seen": 0.5850684373463606,
+     "macro_f1_supported": 0.5850684373463606
+    },
+    "Subflow Bwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8180878388493414,
+     "macro_f1_seen": 0.23254001976994124,
+     "macro_f1_supported": 0.23254001976994124
+    },
+    "Subflow Bwd Bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.9047479280343349,
+     "macro_f1_seen": 0.5185346301401949,
+     "macro_f1_supported": 0.5185346301401949
+    },
+    "Init_Win_bytes_forward": {
+     "kind": "behavioural",
+     "accuracy": 0.8830434172728441,
+     "macro_f1_seen": 0.46549166408859705,
+     "macro_f1_supported": 0.46549166408859705
+    },
+    "Init_Win_bytes_backward": {
+     "kind": "behavioural",
+     "accuracy": 0.9037730933849158,
+     "macro_f1_seen": 0.5853832712927284,
+     "macro_f1_supported": 0.5853832712927284
+    },
+    "act_data_pkt_fwd": {
+     "kind": "behavioural",
+     "accuracy": 0.803051574293127,
+     "macro_f1_seen": 0.13835191058630958,
+     "macro_f1_supported": 0.13835191058630958
+    },
+    "min_seg_size_forward": {
+     "kind": "behavioural",
+     "accuracy": 0.8184061040915944,
+     "macro_f1_seen": 0.2313456640359298,
+     "macro_f1_supported": 0.2313456640359298
+    },
+    "Active Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8529249165143119,
+     "macro_f1_seen": 0.24611936741515977,
+     "macro_f1_supported": 0.24611936741515977
+    },
+    "Active Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8037211100620145,
+     "macro_f1_seen": 0.12956059226955732,
+     "macro_f1_supported": 0.12956059226955732
+    },
+    "Active Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8530581164119956,
+     "macro_f1_seen": 0.24600270253191353,
+     "macro_f1_supported": 0.24600270253191353
+    },
+    "Active Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8520184499539695,
+     "macro_f1_seen": 0.2454775487430161,
+     "macro_f1_supported": 0.2454775487430161
+    },
+    "Idle Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8525111716993832,
+     "macro_f1_seen": 0.2669111352197035,
+     "macro_f1_supported": 0.2669111352197035
+    },
+    "Idle Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8074471709166864,
+     "macro_f1_seen": 0.15572476266010288,
+     "macro_f1_supported": 0.15572476266010288
+    },
+    "Idle Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8541413969958118,
+     "macro_f1_seen": 0.27712227263768924,
+     "macro_f1_supported": 0.27712227263768924
+    },
+    "Idle Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8524958478173488,
+     "macro_f1_seen": 0.26213778091262474,
+     "macro_f1_supported": 0.26213778091262474
+    }
+   },
+   "best_behavioural": {
+    "column": "Average Packet Size",
+    "macro_f1_seen": 0.6752164015852415
+   }
+  },
+  "P3_time_dedup": {
+   "n_train": 1319001,
+   "n_test": 659504,
+   "columns": {
+    "id:Destination Port": {
+     "kind": "identifier",
+     "accuracy": 0.8427803318857808,
+     "macro_f1_seen": 0.19214659821375996,
+     "macro_f1_supported": 0.19214659821375996
+    },
+    "Flow Duration": {
+     "kind": "behavioural",
+     "accuracy": 0.8730409519881608,
+     "macro_f1_seen": 0.24513328224764133,
+     "macro_f1_supported": 0.24513328224764133
+    },
+    "Total Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8433443921492516,
+     "macro_f1_seen": 0.17269480094649953,
+     "macro_f1_supported": 0.17269480094649953
+    },
+    "Total Backward Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.853098692350615,
+     "macro_f1_seen": 0.20120289364581587,
+     "macro_f1_supported": 0.20120289364581587
+    },
+    "Total Length of Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9216229166161236,
+     "macro_f1_seen": 0.3970046734739609,
+     "macro_f1_supported": 0.3970046734739609
+    },
+    "Total Length of Bwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.9345856886387346,
+     "macro_f1_seen": 0.36654586184718846,
+     "macro_f1_supported": 0.36654586184718846
+    },
+    "Fwd Packet Length Max": {
+     "kind": "behavioural",
+     "accuracy": 0.9030953565103472,
+     "macro_f1_seen": 0.3340483701852987,
+     "macro_f1_supported": 0.3340483701852987
+    },
+    "Fwd Packet Length Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8392701181493971,
+     "macro_f1_seen": 0.13564043764702702,
+     "macro_f1_supported": 0.13564043764702702
+    },
+    "Fwd Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8839961546859458,
+     "macro_f1_seen": 0.2564545439377878,
+     "macro_f1_supported": 0.2564545439377878
+    },
+    "Fwd Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8935427230160848,
+     "macro_f1_seen": 0.32315572643567686,
+     "macro_f1_supported": 0.32315572643567686
+    },
+    "Bwd Packet Length Max": {
+     "kind": "behavioural",
+     "accuracy": 0.9049437152769354,
+     "macro_f1_seen": 0.3380885544244157,
+     "macro_f1_supported": 0.3380885544244157
+    },
+    "Bwd Packet Length Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8471502826366482,
+     "macro_f1_seen": 0.1312527866156531,
+     "macro_f1_supported": 0.1312527866156531
+    },
+    "Bwd Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9324871418520585,
+     "macro_f1_seen": 0.37488735111680865,
+     "macro_f1_supported": 0.37488735111680865
+    },
+    "Bwd Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.9338578689439336,
+     "macro_f1_seen": 0.3461862289758128,
+     "macro_f1_supported": 0.3461862289758128
+    },
+    "Flow Bytes/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8730773429729008,
+     "macro_f1_seen": 0.2504841062200199,
+     "macro_f1_supported": 0.2504841062200199
+    },
+    "Flow Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8777672311312744,
+     "macro_f1_seen": 0.2275640210455532,
+     "macro_f1_supported": 0.2275640210455532
+    },
+    "Flow IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8793760159149907,
+     "macro_f1_seen": 0.22608512313767415,
+     "macro_f1_supported": 0.22608512313767415
+    },
+    "Flow IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8760113661175671,
+     "macro_f1_seen": 0.25100344427316224,
+     "macro_f1_supported": 0.25100344427316224
+    },
+    "Flow IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8770939979135836,
+     "macro_f1_seen": 0.27544812121256157,
+     "macro_f1_supported": 0.27544812121256157
+    },
+    "Flow IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8468864479972829,
+     "macro_f1_seen": 0.14129429485970854,
+     "macro_f1_supported": 0.14129429485970854
+    },
+    "Fwd IAT Total": {
+     "kind": "behavioural",
+     "accuracy": 0.8932243018996094,
+     "macro_f1_seen": 0.2858235715475143,
+     "macro_f1_supported": 0.2858235715475143
+    },
+    "Fwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8878263058298358,
+     "macro_f1_seen": 0.2666900872953702,
+     "macro_f1_supported": 0.2666900872953702
+    },
+    "Fwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8909089254955239,
+     "macro_f1_seen": 0.27265285087213126,
+     "macro_f1_supported": 0.27265285087213126
+    },
+    "Fwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8989437516679202,
+     "macro_f1_seen": 0.2960665344582319,
+     "macro_f1_supported": 0.2960665344582319
+    },
+    "Fwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8493928770712535,
+     "macro_f1_seen": 0.20937597998163662,
+     "macro_f1_supported": 0.20937597998163662
+    },
+    "Bwd IAT Total": {
+     "kind": "behavioural",
+     "accuracy": 0.8682100487639196,
+     "macro_f1_seen": 0.245710688383989,
+     "macro_f1_supported": 0.245710688383989
+    },
+    "Bwd IAT Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8647680681239235,
+     "macro_f1_seen": 0.24874496906937513,
+     "macro_f1_supported": 0.24874496906937513
+    },
+    "Bwd IAT Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8696459763701205,
+     "macro_f1_seen": 0.26256063282017267,
+     "macro_f1_supported": 0.26256063282017267
+    },
+    "Bwd IAT Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8779143113612654,
+     "macro_f1_seen": 0.28148290131613285,
+     "macro_f1_supported": 0.28148290131613285
+    },
+    "Bwd IAT Min": {
+     "kind": "behavioural",
+     "accuracy": 0.867680863194158,
+     "macro_f1_seen": 0.24281715577588112,
+     "macro_f1_supported": 0.24281715577588112
+    },
+    "Fwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Bwd PSH Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Fwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Bwd URG Flags": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Fwd Header Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8784343991848419,
+     "macro_f1_seen": 0.3087802374041137,
+     "macro_f1_supported": 0.3087802374041137
+    },
+    "Bwd Header Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8818976078992697,
+     "macro_f1_seen": 0.295527715927809,
+     "macro_f1_supported": 0.295527715927809
+    },
+    "Fwd Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8729575559814648,
+     "macro_f1_seen": 0.22317667725818727,
+     "macro_f1_supported": 0.22317667725818727
+    },
+    "Bwd Packets/s": {
+     "kind": "behavioural",
+     "accuracy": 0.8907042262063611,
+     "macro_f1_seen": 0.23522512395625736,
+     "macro_f1_supported": 0.23522512395625736
+    },
+    "Min Packet Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8386135641330454,
+     "macro_f1_seen": 0.13520519302378414,
+     "macro_f1_supported": 0.13520519302378414
+    },
+    "Max Packet Length": {
+     "kind": "behavioural",
+     "accuracy": 0.8989331376307043,
+     "macro_f1_seen": 0.31870312935749967,
+     "macro_f1_supported": 0.31870312935749967
+    },
+    "Packet Length Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.9077715980494432,
+     "macro_f1_seen": 0.3690425975712138,
+     "macro_f1_supported": 0.3690425975712138
+    },
+    "Packet Length Std": {
+     "kind": "behavioural",
+     "accuracy": 0.9133318372595163,
+     "macro_f1_seen": 0.38667515666768215,
+     "macro_f1_supported": 0.38667515666768215
+    },
+    "Packet Length Variance": {
+     "kind": "behavioural",
+     "accuracy": 0.9129982532327324,
+     "macro_f1_seen": 0.3860135757444922,
+     "macro_f1_supported": 0.3860135757444922
+    },
+    "FIN Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8685269535893642,
+     "macro_f1_seen": 0.19657991444216652,
+     "macro_f1_supported": 0.19657991444216652
+    },
+    "SYN Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "RST Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "PSH Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "ACK Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "URG Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "CWE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "ECE Flag Count": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Down/Up Ratio": {
+     "kind": "behavioural",
+     "accuracy": 0.8501267619301778,
+     "macro_f1_seen": 0.16617265472715287,
+     "macro_f1_supported": 0.16617265472715287
+    },
+    "Average Packet Size": {
+     "kind": "behavioural",
+     "accuracy": 0.9190361241175187,
+     "macro_f1_seen": 0.36880868295207697,
+     "macro_f1_supported": 0.36880868295207697
+    },
+    "Avg Fwd Segment Size": {
+     "kind": "behavioural",
+     "accuracy": 0.8839961546859458,
+     "macro_f1_seen": 0.2564545439377878,
+     "macro_f1_supported": 0.2564545439377878
+    },
+    "Avg Bwd Segment Size": {
+     "kind": "behavioural",
+     "accuracy": 0.9324871418520585,
+     "macro_f1_seen": 0.37488735111680865,
+     "macro_f1_supported": 0.37488735111680865
+    },
+    "Fwd Avg Bytes/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Fwd Avg Packets/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Fwd Avg Bulk Rate": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Bwd Avg Bytes/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Bwd Avg Packets/Bulk": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Bwd Avg Bulk Rate": {
+     "kind": "behavioural",
+     "accuracy": 0.8471002450326306,
+     "macro_f1_seen": 0.13103167632010077,
+     "macro_f1_supported": 0.13103167632010077
+    },
+    "Subflow Fwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.8433443921492516,
+     "macro_f1_seen": 0.17269480094649953,
+     "macro_f1_supported": 0.17269480094649953
+    },
+    "Subflow Fwd Bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.9216229166161236,
+     "macro_f1_seen": 0.3970046734739609,
+     "macro_f1_supported": 0.3970046734739609
+    },
+    "Subflow Bwd Packets": {
+     "kind": "behavioural",
+     "accuracy": 0.853098692350615,
+     "macro_f1_seen": 0.20120289364581587,
+     "macro_f1_supported": 0.20120289364581587
+    },
+    "Subflow Bwd Bytes": {
+     "kind": "behavioural",
+     "accuracy": 0.9345856886387346,
+     "macro_f1_seen": 0.36654586184718846,
+     "macro_f1_supported": 0.36654586184718846
+    },
+    "Init_Win_bytes_forward": {
+     "kind": "behavioural",
+     "accuracy": 0.8862023581358112,
+     "macro_f1_seen": 0.32910168297845477,
+     "macro_f1_supported": 0.32910168297845477
+    },
+    "Init_Win_bytes_backward": {
+     "kind": "behavioural",
+     "accuracy": 0.9476303403770105,
+     "macro_f1_seen": 0.36888278005627867,
+     "macro_f1_supported": 0.36888278005627867
+    },
+    "act_data_pkt_fwd": {
+     "kind": "behavioural",
+     "accuracy": 0.8470850821223223,
+     "macro_f1_seen": 0.13690384979002515,
+     "macro_f1_supported": 0.13690384979002515
+    },
+    "min_seg_size_forward": {
+     "kind": "behavioural",
+     "accuracy": 0.8388622358621024,
+     "macro_f1_seen": 0.13081405605566068,
+     "macro_f1_supported": 0.13081405605566068
+    },
+    "Active Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8948952546155899,
+     "macro_f1_seen": 0.2522608407873737,
+     "macro_f1_supported": 0.2522608407873737
+    },
+    "Active Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8470517237196439,
+     "macro_f1_seen": 0.13107657632633263,
+     "macro_f1_supported": 0.13107657632633263
+    },
+    "Active Max": {
+     "kind": "behavioural",
+     "accuracy": 0.896745129673209,
+     "macro_f1_seen": 0.25136042124431957,
+     "macro_f1_supported": 0.25136042124431957
+    },
+    "Active Min": {
+     "kind": "behavioural",
+     "accuracy": 0.8921901914165797,
+     "macro_f1_seen": 0.2527123118817372,
+     "macro_f1_supported": 0.2527123118817372
+    },
+    "Idle Mean": {
+     "kind": "behavioural",
+     "accuracy": 0.8776004391178825,
+     "macro_f1_seen": 0.2536600272978188,
+     "macro_f1_supported": 0.2536600272978188
+    },
+    "Idle Std": {
+     "kind": "behavioural",
+     "accuracy": 0.8420889031757199,
+     "macro_f1_seen": 0.13785463408773924,
+     "macro_f1_supported": 0.13785463408773924
+    },
+    "Idle Max": {
+     "kind": "behavioural",
+     "accuracy": 0.8764146995317693,
+     "macro_f1_seen": 0.2580509473518501,
+     "macro_f1_supported": 0.2580509473518501
+    },
+    "Idle Min": {
+     "kind": "behavioural",
+     "accuracy": 0.883257720953929,
+     "macro_f1_seen": 0.2600775585898047,
+     "macro_f1_supported": 0.2600775585898047
+    }
+   },
+   "best_behavioural": {
+    "column": "Total Length of Fwd Packets",
+    "macro_f1_seen": 0.3970046734739609
+   }
+  }
+ },
+ "unit": {
+  "stage": "audit",
+  "dataset": "cic2017",
+  "key": "probes",
+  "runtime_s": 123.1,
+  "quick": false,
+  "device": "cuda"
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "dataset": "lan",
+ "variant": "P2_ident",
+ "seed": 0,
+ "hp": {
+  "max_features": 0.3,
+  "min_samples_leaf": 1
+ },
+ "hp_source": "tuned",
+ "features": [
+  "fw_packets",
+  "bk_packets",
+  "fw_bytes",
+  "bk_bytes",
+  "packet_size_max",
+  "packet_size_min",
+  "packets",
+  "bytes_total",
+  "arp_opcode",
+  "interarrival_time_mean",
+  "interarrival_time_stddev",
+  "fw_bytes_mean",
+  "fw_bytes_median",
+  "fw_bytes_stddev",
+  "bk_bytes_mean",
+  "bk_bytes_median",
+  "bk_bytes_stddev",
+  "flow_reversals",
+  "active_time",
+  "idle_time",
+  "duration",
+  "packets_per_second",
+  "bytes_per_second",
+  "packet_size_range",
+  "forward_to_backward_packet_ratio",
+  "forward_to_backward_byte_ratio",
+  "OFqty",
+  "OFqty_packetin",
+  "OF_flow_mod",
+  "OFpredominant_qty",
+  "OF_first_seen_delay",
+  "OF_activity_per_s",
+  "OF_to_packet_ratio",
+  "OF_to_byte_ratio",
+  "OF_packetin_ratio",
+  "new_mac_ratio",
+  "last_layer=0x0006",
+  "last_layer=0x0007",
+  "last_layer=ARP",
+  "last_layer=Chargen",
+  "last_layer=DAYTIME",
+  "last_layer=DNS",
+  "last_layer=ECHO",
+  "last_layer=ENIP",
+  "last_layer=Elasticsearch",
+  "last_layer=FTP",
+  "last_layer=FTP-DATA",
+  "last_layer=HCrt",
+  "last_layer=HTTP",
+  "last_layer=ICMP",
+  "last_layer=LLDP",
+  "last_layer=MANOLITO",
+  "last_layer=PNIO",
+  "last_layer=RTP",
+  "last_layer=SSH",
+  "last_layer=SSHv2",
+  "last_layer=TCP",
+  "last_layer=TELNET",
+  "last_layer=TIME",
+  "last_layer=TZSP",
+  "last_layer=UDP",
+  "last_layer=XTACACS",
+  "eth_type=0x0800",
+  "eth_type=0x0806",
+  "eth_type=0x88cc",
+  "OFpredominant_type=BARRIER_REPLY",
+  "OFpredominant_type=BARRIER_REQUEST",
+  "OFpredominant_type=FLOW_MOD",
+  "OFpredominant_type=NONE",
+  "OFpredominant_type=PACKET_IN",
+  "OFpredominant_type=PACKET_OUT",
+  "OFpredominant_type=QUEUE_GET_CONFIG_REPLY",
+  "OFpredominant_type=QUEUE_GET_CONFIG_REQUEST",
+  "topology"
+ ],
+ "input": "raw feature values (no transform)",
+ "split": {
+  "protocol": "P2",
+  "seed": 0,
+  "seed_changes_split": true,
+  "n_train": 662134,
+  "n_val": 110356,
+  "n_test": 331068,
+  "val_carved_from_train": false,
+  "per_class": {
+   "Normal": {
+    "train": 637555,
+    "val": 106183,
+    "test": 318863,
+    "test_clusters": 166,
+    "in_train": true
+   },
+   "DDoS": {
+    "train": 4099,
+    "val": 691,
+    "test": 2037,
+    "test_clusters": 39,
+    "in_train": true
+   },
+   "PortScan": {
+    "train": 2875,
+    "val": 458,
+    "test": 1404,
+    "test_clusters": 46,
+    "in_train": true
+   },
+   "Hijack": {
+    "train": 4988,
+    "val": 878,
+    "test": 2537,
+    "test_clusters": 31,
+    "in_train": true
+   },
+   "Injection": {
+    "train": 7573,
+    "val": 1258,
+    "test": 3867,
+    "test_clusters": 40,
+    "in_train": true
+   },
+   "Linkfab": {
+    "train": 5044,
+    "val": 888,
+    "test": 2360,
+    "test_clusters": 32,
+    "in_train": true
+   }
+  },
+  "cluster": "block",
+  "test_clusters": 166
+ },
+ "metrics": {
+  "n_test": 331068,
+  "seen_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "supported_classes": [
+   "Normal",
+   "DDoS",
+   "PortScan",
+   "Hijack",
+   "Injection",
+   "Linkfab"
+  ],
+  "unseen_classes": [],
+  "macro_f1_seen": 0.9613839417468558,
+  "macro_f1_supported": 0.9613839417468558,
+  "accuracy_seen": 0.995103724914519,
+  "balanced_accuracy_seen": 0.9541430936189906,
+  "per_class": {
+   "Normal": {
+    "support": 318863,
+    "f1": 0.9974786768773202,
+    "precision": 0.996805452028538,
+    "recall": 0.9981528117091039,
+    "in_train": true
+   },
+   "DDoS": {
+    "support": 2037,
+    "f1": 0.9970457902511078,
+    "precision": 1.0,
+    "recall": 0.9941089837997055,
+    "in_train": true
+   },
+   "PortScan": {
+    "support": 1404,
+    "f1": 0.9957446808510638,
+    "precision": 0.9915254237288136,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Hijack": {
+    "support": 2537,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "in_train": true
+   },
+   "Injection": {
+    "support": 3867,
+    "f1": 0.7839868834540238,
+    "precision": 0.8311123986095017,
+    "recall": 0.7419188001034394,
+    "in_train": true
+   },
+   "Linkfab": {
+    "support": 2360,
+    "f1": 0.9940476190476191,
+    "precision": 0.9974402730375427,
+    "recall": 0.9906779661016949,
+    "in_train": true
+   }
+  },
+  "binary": {
+   "detection_rate": 0.9164276935682097,
+   "false_alarm_rate": 0.0018471882908960902
+  }
+ },
+ "forest": {
+  "trees": 200,
+  "mean_nodes": 1777.88,
+  "max_nodes": 2057
+ },
+ "top_importances": [
+  {
+   "feature": "fw_packets",
+   "importance": 0.13442530193446955
+  },
+  {
+   "feature": "fw_bytes",
+   "importance": 0.10037123969755331
+  },
+  {
+   "feature": "fw_bytes_median",
+   "importance": 0.09338664617922443
+  },
+  {
+   "feature": "packet_size_min",
+   "importance": 0.06805777346225449
+  },
+  {
+   "feature": "fw_bytes_mean",
+   "importance": 0.06611229215214617
+  },
+  {
+   "feature": "bytes_total",
+   "importance": 0.06418361928054955
+  },
+  {
+   "feature": "packet_size_max",
+   "importance": 0.05164787997682265
+  },
+  {
+   "feature": "packets",
+   "importance": 0.046104720146096775
+  },
+  {
+   "feature": "arp_opcode",
+   "importance": 0.037171745465198434
+  },
+  {
+   "feature": "active_time",
+   "importance": 0.03339041929302377
+  },
+  {
+   "feature": "last_layer=ARP",
+   "importance": 0.03110302547509455
+  },
+  {
+   "feature": "eth_type=0x0806",
+   "importance": 0.030933623768305468
+  },
+  {
+   "feature": "duration",
+   "importance": 0.02927888120068717
+  },
+  {
+   "feature": "bk_bytes_median",
+   "importance": 0.022694087016000935
+  },
+  {
+   "feature": "last_layer=LLDP",
+   "importance": 0.021634829801392454
+  }
+ ],
+ "unit": {
+  "stage": "audit",
+  "dataset": "lan",
+  "key": "ladder|P2_ident|s0",
+  "runtime_s": 14.3,
+  "quick": false,
+  "device": "cpu (no torch)"
+ }
+}
